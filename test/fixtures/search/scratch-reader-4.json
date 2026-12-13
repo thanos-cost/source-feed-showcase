@@ -1,0 +1,108 @@
+{
+  "recordedAt": "2026-11-29T02:31:25.195Z",
+  "request": {
+    "objective": "Find recent projects and articles on feed readers that rank or filter articles with local embedding models.",
+    "search_queries": [
+      "RSS reader semantic ranking local embeddings"
+    ],
+    "mode": "fast",
+    "max_chars_total": 6000,
+    "advanced_settings": {
+      "max_results": 10
+    }
+  },
+  "reply": {
+    "search_id": "search_a6ea156e281e0b3e8100169dd651b7fe",
+    "results": [
+      {
+        "url": "https://github.com/M4n1shG/semantic-relevance",
+        "title": "GitHub - M4n1shG/semantic-relevance: Semantic signal detection for content feeds. Filter high-volume feeds to surface what matters using local embeddings. · GitHub",
+        "publish_date": "2025-12-16",
+        "excerpts": [
+          "The Solution\n\nsemantic-relevance treats \"signal\" as the intersection of three things:\n1. Relevance — Does this match your context? (semantic similarity using local embeddings)\n2. Novelty — Is this actually new to you? (decay-based tracking, not just \"seen before\")\n3. Classification — Why is this a signal? (competitive, opportunity, technical, trend, thesis-challenging)\nAnything that fails relevance or novelty is noise, even if it's popular globally.\n\nFeatures\n\n* Local embeddings — No API costs. Uses @xenova/transformers (all-MiniLM-L6-v2, ~23MB)\n* Semantic matching — Catches related content without exact keyword matches\n* Decay-based novelty — Items lose novelty over time (configurable half-life)\n* Signal classification — Explainable labels with matched keywords\n* Composite scoring — Relevance (45%) + Recency (35%) + Engagement (20%)\n* Pluggable storage — In-memory, file-based, localStorage, or bring your own adapter\n* Browser & Node.js — Works in both environments\n\nInstallation"
+        ]
+      },
+      {
+        "url": "https://github.com/Pls-1q43/Dibao/blob/main/README.en.md",
+        "title": "Dibao/README.en.md at main · Pls-1q43/Dibao · GitHub",
+        "publish_date": null,
+        "excerpts": [
+          "## English\n\nDibao is a **self-hosted RSS reader, AI RSS reader, personal news reader, OPML reader, local-first recommendation system, and PWA reading app** for people who still want to own their sources.\n\nYou choose the RSS / Atom feeds. Dibao ranks, deduplicates, searches, and explains articles only inside those feeds. It does not become another content platform, social network, or cloud reading service.\n\nQuick links:\n\n- Why Dibao\n- What You Get\n- Support Dibao\n- Quick Install\n- [Windows / macOS desktop installers](github.com/Pls-1q43/Dibao/blob/main/./docs/desktop-install.md)"
+        ]
+      },
+      {
+        "url": "https://dev.to/mikevu/tracking-vietnamese-news-trends-with-embeddings-hdbscan-and-an-llm-h",
+        "title": "Tracking Vietnamese news trends with embeddings, HDBSCAN and an LLM - DEV Community",
+        "publish_date": "2026-11-05",
+        "excerpts": [
+          "(\"What's in the news today?\"), a system that reads about 95 Vietnamese RSS feeds, groups articles about the same thing into topics , tracks each topic's lifecycle, and has an LLM summarize what is driving it. This post covers how it works and the numbers I picked along the way.\n\n Architecture at a glance\n\nIt's a single TypeScript service running on Bun , with its data in one SQLite file ( bun:sqlite ). The pipeline runs in passes, and each pass goes through these stages:\n1. Ingest : read the RSS feeds and drop duplicates.\n2. Embed : turn each article's title and description into a vector.\n\n...\n\n* Rule | Cosine threshold\n* New cluster joins an existing topic | ≥ 0.75\n* Merge two clusters in the same pass | ≥ 0.82\n* Merge two topics across passes | ≥ 0.78"
+        ]
+      },
+      {
+        "url": "https://rfrenoy.github.io/blog/ai-assisted-rss-reader",
+        "title": "RSS Reader with short summary and novelty score, using a local LLM — Rémy Frenoy",
+        "publish_date": null,
+        "excerpts": [
+          "1. Fetch all feeds and parse new articles (GUID-based deduplication)\n2. Extract full article content via Readability\n3. Embed each article for novelty scoring and deduplication\n4. Deduplicate articles too similar to existing ones (cosine similarity ≥ 85%)\n5. Summarize each article and generate tags via LLM\n6. Output a markdown digest sorted by novelty\nAt the end of this pipeline, I am currently pushing the output file as a new entry to a daily feed section on my blog , which makes it possible for me to read it on any platform."
+        ]
+      },
+      {
+        "url": "https://news.lavx.hu/article/self-hosted-ai-news-feed-trains-on-your-upvotes",
+        "title": "Self-hosted AI news feed trains on your upvotes | LavX News",
+        "publish_date": "2026-07-03",
+        "excerpts": [
+          "Featured image\nThe delirehberi/news project gives developers a self-hosted route to AI-curated news without handing their reading profile to a central platform.\nThe idea has a clear shape: pull links from Hacker News, Lobsters and Reddit, turn each article into an embedding, compare those embeddings with a user’s upvote history and produce a ranked feed.\n\n...\n\nThe system then sends article text through Cloudflare’s @cf/baai/bge-base-en-v1.5 embedding model, which maps each item into a 768-dimension vector. A vector search compares new items against the profile built from past upvotes.\nA developer who has used semantic search will recognize the pattern. The system does not need exact keyword matches. It can rank an article about SQLite durability near a past upvote about local-first software because the embedding model places related ideas near each other in vector space. Cosine similarity gives the backend a score, and the feed uses that score to surface links.\nThe project’s strongest choice comes from the training signal."
+        ]
+      },
+      {
+        "url": "https://dev.to/dmytrovoytko/smart-feed-filter-tuning-my-rss-digest-with-a-local-jev-like-model-in-ollama-827",
+        "title": "Smart Feed Filter: Tuning My RSS Digest with a Local JEV-like model in Ollama - DEV Community",
+        "publish_date": "2026-10-25",
+        "excerpts": [
+          "You define a profile: a small set of categories, each with a name, description, criteria, and weight. A local decision model scores every feed item against those categories. The app shows the last 72 hours grouped by category, ranked inside each category, with tags and (optionally) a one-line reason.\nIt's a filtering engine, not a summarizer."
+        ]
+      },
+      {
+        "url": "https://blog.kirillov.cc/posts/personalized-news-briefing",
+        "title": "RSS, Embeddings, and Coffee: My Personal News Briefing Setup | Roman's blog",
+        "publish_date": "2025-10-23",
+        "excerpts": [
+          "It starts with a collection of feeds in OPML format, pulls articles, runs them through Readability, then through embeddings, using cosine similarity to score them against pre-computed embeddings of the queries I actually care about. Everything below a threshold (experimentally defined at 0.5) gets tossed out. The rest goes to Gemini Flash Lite for summarization."
+        ]
+      },
+      {
+        "url": "https://github.com/sjarmak/code-intelligence-digest",
+        "title": "GitHub - sjarmak/code-intelligence-digest: Aggregates Inoreader feeds into curated weekly and monthly digests of code-intelligence and AI-agent news, ranked with hybrid LLM + BM25 + recency scoring. Next.js frontend, server-side ranking API. · GitHub",
+        "publish_date": "2025-12-23",
+        "excerpts": [
+          "README.md\n\nCode Intelligence Digest\n\nFetches items from Inoreader (plus NASA ADS for research papers) → normalizes → categorizes into 9 categories → scores with a hybrid LLM + BM25 + recency + engagement pipeline → ranks → serves via a JSON API and a Next.js/shadcn UI. GTM agents retrieve, rank, and write structured reports (competitive intel, market briefs, content ideas) over the same corpus plus live web search."
+        ]
+      },
+      {
+        "url": "https://ijsrem.com/download/source-intelligence-app-a-secure-user-controlled-rss-atom-aggregator-with-transparent-signal-based-ranking/fulltext.pdf",
+        "title": "Source Intelligence App: A Secure, User-Controlled RSS/Atom Aggregator with Transparent Signal-Based Ranking",
+        "publish_date": "2026-11-18",
+        "excerpts": [
+          "Articles can be ordered by recency or by a transparent 0 – 100 Signal Score that adds publication freshness (0 – 80 points) to cross-source corroboration (0 – 20 points) obtained from conservative lexical story clustering. Failures are isolated per feed and shown as refresh-health information. An optional, explicit and cost-bounded AI summarisation service is implemented at the backend.\n\n...\n\nis made."
+        ]
+      },
+      {
+        "url": "https://blogs.mausamadhikari.com.np/2026/11/from-rss-to-insight-building.html",
+        "title": "From RSS to Insight: Building a Production‑Ready RAG System with the Stripe Blog Feed",
+        "publish_date": "2026-11-03",
+        "excerpts": [
+          "Mausam \nWhen my data‑science team needed instant answers about Stripe’s latest product moves, we hit a wall: pulling the entire blog dump every time we answered a query was both slow and costly, yet a static snapshot quickly went stale. I built a pipeline that watches the Stripe Blog RSS, chunks new articles, updates embeddings in FAISS on the fly, and serves answers with sub‑200 ms latency. If you’re a data‑centric team that wants a live knowledge base without the overhead of full re‑embedding, follow along.\n\n...\n\nin a production setting."
+        ]
+      }
+    ],
+    "warnings": null,
+    "usage": [
+      {
+        "name": "sku_search",
+        "count": 1
+      }
+    ],
+    "metadata": null,
+    "session_id": "session_a6ea156e281e0b3e8100169dd651b7fe"
+  }
+}

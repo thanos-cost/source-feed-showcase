@@ -1,0 +1,39 @@
+{
+  "recordedAt": "2026-11-29T02:31:22.377Z",
+  "request": null,
+  "reply": {
+    "model": "claude-sonnet-5-5",
+    "id": "msg_011ChWS9QEoqaJNrapTHdFb4",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"queries\":[{\"kind\":\"specific\",\"query\":\"feed fetch timeout slow servers Node.js\",\"objective\":\"Find ways to stop one slow feed server from stalling a fetch run in Node, such as per-request timeouts and concurrency limits.\",\"answers\":\"Feed fetch hangs on slow servers\"}]}"
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 883,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 96,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  },
+  "derivedFrom": "queries-written.json",
+  "derivation": "A top-up reply (#68) for one new open issue, \"Feed fetch hangs on slow servers\". The text is hand-written in the shape of the real reply and output_tokens lowered to 96; no real top-up reply has been recorded, because the owner has not approved a live request for #68."
+}

@@ -1,0 +1,26 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "design/today.html"
+        ],
+        "createdAt": "2026-11-29T01:37:48.219Z",
+        "reason": "user confirmed: owner pinned a warm background with a library/research feel on the decision page, 2026-11-29"
+      },
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "web/index.html"
+        ],
+        "createdAt": "2026-11-29T02:03:15.799Z",
+        "reason": "Sanctioned by DESIGN.md: Buff Ground #EEE5D3 and Card Stock #FFFDF7 are the documented palette from the owner's design steer of 2026-11-29 (warm library feel)"
+      }
+    ]
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "recordedAt": "2026-11-29T02:31:23.172Z",
+  "request": {
+    "objective": "Find approaches for merging the same story from several feeds, using embeddings or title similarity with practical thresholds.",
+    "search_queries": [
+      "near-duplicate news article clustering embeddings feed reader"
+    ],
+    "mode": "fast",
+    "max_chars_total": 6000,
+    "advanced_settings": {
+      "max_results": 10
+    }
+  },
+  "reply": {
+    "search_id": "search_c0d57b35b1cc40b274524906b6c62a09",
+    "results": [
+      {
+        "url": "https://aclanthology.org/2025.naacl-industry.73.pdf",
+        "title": "Improved Near-Duplicate Detection for Aggregated and Paywalled News-Feeds",
+        "publish_date": "2025-04-25",
+        "excerpts": [
+          "There is very little work that focuses on this varia- tion of the near-duplicate detection problem in which only headline and a small text blurb is available for each news article. We pro- pose N ear- D uplicate D etection Using M etadata A ugmented C ommunities (NDD-MAC) ap- proach that combines embeddings from pre- trained language model and latent metadata of a news article followed by community detection to identify clusters of near-duplicates. We show the efficacy of proposed approach using 2 dif- ferent real-world datasets."
+        ]
+      },
+      {
+        "url": "https://blog.newsblur.com/2026/03/18/story-clustering",
+        "title": "Story clustering: automatically group duplicate stories across your feeds | The NewsBlur Blog",
+        "publish_date": "2026-03-18",
+        "excerpts": [
+          "Two layers of detection\n\nClustering uses two complementary approaches to catch duplicates:\nTitle matching is the fast, obvious check. NewsBlur normalizes story titles (lowercasing, stripping punctuation) and groups exact matches. But it also does fuzzy matching using significant-word overlap – so “Apple Announces New iPhone” and “Apple Reveals the New iPhone at WWDC” will still cluster together, even though the titles aren’t identical.\nSemantic matching goes deeper. NewsBlur sends each story’s title to Elasticsearch’s more_like_this query, searching across all your subscribed feeds for articles covering the same topic."
+        ]
+      },
+      {
+        "url": "https://feedly.com/engineering/posts/reducing-clustering-latency",
+        "title": "Optimizing News Aggregation: Clustering & Deduplication | Feedly",
+        "publish_date": "2024-07-25",
+        "excerpts": [
+          "One algorithm in particular, called Locality Sensitive Hashing (LSH), matches together articles even if they don’t have the exact same content, as long as they are more than 80% similar.\nFor instance the first two articles here are duplicates in the LSH sense, even though they don’t have the exact same title or content.\nA list of 3 articles. in Feedly."
+        ]
+      },
+      {
+        "url": "https://yingjiezhao.com/en/articles/Cross-Lingual-News-Dedup-at-100-Dollar-a-Month",
+        "title": "Cross-Lingual News Dedup at $100/month: Why MinHash+LSH Fails and What Actually Works | Yingjie's Blog",
+        "publish_date": "2026-03-04",
+        "excerpts": [
+          "Pass 1: Match Against Existing Stories\n\nMost incoming articles belong to events we're already tracking. A new Reuters update about an ongoing crisis should merge into the existing story cluster, not create a new one.\nFor each unassigned article, I run a KNN query against existing story embeddings:\nSELECT  item_src . item_id ,        story_cand . story_id ,        1  -  ( story_cand . embedding_vec  <=>  item_src .\n\n...\n\nembedding_vec  <=>  item_src . embedding_vec     LIMIT  10 ) story_cand  ON  true WHERE  item_src . item_id  =  ANY($batch_ids)   AND  item_src . embedding_vec  IS NOT NULL\nKey constraints:\n* Similarity threshold: 0.7 — tuned through experimentation. Lower catches more but introduces false merges.\n* Time gap ≤ 18 hours — prevents merging \"same topic, different month\" (e.g., two separate earthquake events)."
+        ]
+      },
+      {
+        "url": "https://github.com/ArdurAI/ardur-news-aggregator/blob/main/docs/spec.md",
+        "title": "ardur-news-aggregator/docs/spec.md at main · ArdurAI/ardur-news-aggregator · GitHub",
+        "publish_date": null,
+        "excerpts": [
+          "* Similarity: token-overlap over title (markup-stripped, stopworded) with a 1.5× boost for \"important entity\" tokens (e.g. openai, kubernetes, nvidia); merge threshold ≈ 0.82 (ported from build-news-digests.mjs).\n* Corroboration: a cluster's distinctDomains and tierHistogram quantify how widely/credibly a story is reported — the primary cross-source signal the ranking engine consumes.\n* Interaction projection: crossSourceMentions and velocity are cluster-level signals projected onto member items so downstream stages can read either granularity."
+        ]
+      },
+      {
+        "url": "https://github.com/jackson-marcus/Trend-Scout",
+        "title": "GitHub - jackson-marcus/Trend-Scout: Real-Time News Intelligence & Trend Discovery: Streaming RSS Ingestion, MinHash Deduplication, Single-Pass Story Clustering, Burst Detection, and Synthesized Daily Briefings · GitHub",
+        "publish_date": null,
+        "excerpts": [
+          "Methodology\n\nNear-duplicate collapse and story clustering\n\nTitles are embedded with sentence-transformers/all-MiniLM-L6-v2 (via fastembed ) and L2-normalised, so cosine similarity is a dot product. Articles are processed in publication order:\n* Dedup — if a new article's cosine similarity to any already-seen article is >= dedup.similarity_threshold (default 0.92 ), it is folded into that earliest copy.\n* Clustering — otherwise it joins the story whose running centroid is closest, if that similarity is >= stories.cluster_threshold (default 0.72 ); else it starts a new story. Centroids update incrementally, so the same greedy algorithm serves both batch and streaming ingestion.\nThis is deliberately a single-pass, order-dependent method — fast and incremental, at the cost of order sensitivity."
+        ]
+      },
+      {
+        "url": "https://github.com/nvkudva/Smart-News",
+        "title": "GitHub - nvkudva/Smart-News: A highly optimized news reader that clusters one story across outlets and writes a single neutral AI summary running on cloudflare for free · GitHub",
+        "publish_date": null,
+        "excerpts": [
+          "* src/lib/cluster.ts builds a TF-IDF vector per article from the title (weighted 3x) and lead, then does single-link agglomeration inside a 48-hour window, requiring a shared named entity so two unrelated stories cannot merge on vocabulary alone.\n* source_count counts newsrooms , not URLs. A wire story carried by five outlets is one piece of reporting, so near-identical bodies collapse — compared by Jaccard over five-word shingles, not the clustering's cosine, because IDF over a handful of documents discounts precisely the shared text that identifies a copy.\nSummarising"
+        ]
+      },
+      {
+        "url": "https://www.bigiron.cc/guides/near-duplicate-detection-for-llm-assisted-content-pipelines",
+        "title": "Near-Duplicate Detection for LLM-Assisted Content Pipelines - Big Iron",
+        "publish_date": "2026-09-24",
+        "excerpts": [
+          "Layer 1: the embedding gate with two thresholds\n\nEmbed every published article once. When a new topic or draft arrives, embed it and compute cosine similarity against the archive. Then apply two thresholds:\n* Similarity to nearest existing piece | Action\n* 0.92 or above | Hard reject. This is the same article.\n* 0.80 to 0.92 | Stop. Compare structurally before deciding."
+        ]
+      },
+      {
+        "url": "https://systemdesignschool.io/problems/news-aggregator/solution",
+        "title": "News Aggregator System Design | System Design Interview",
+        "publish_date": "2024-01-15",
+        "excerpts": [
+          "Incremental clustering is the assign-or-open decision applied per article as it streams in: look up LSH candidates, and if the closest cluster is within the similarity threshold, assign the article to it and update that cluster's lead article, source count, and timestamps; otherwise open a new cluster (the animation in Key Concepts above shows exactly this decision running article by article)."
+        ]
+      },
+      {
+        "url": "https://dev.to/promptcloud_services/news-scraping-at-scale-deduplicating-syndicated-stories-and-extracting-clean-articles-2h6g",
+        "title": "News Scraping at Scale: Deduplicating Syndicated Stories and Extracting Clean Articles - DEV Community",
+        "publish_date": "2026-10-28",
+        "excerpts": [
+          "Syndicated copies need near-duplicate detection, because outlets add a line, change the headline or append a credit. Comparing every article with every other is quadratic and impractical at scale. MinHash with locality-sensitive hashing (LSH) solves it: each article becomes a short signature, and only articles whose signatures collide in at least one band are compared.\n\n...\n\nWith 16 bands of 4 rows, pairs above roughly 0.5 similarity are likely to become candidates; confirm each candidate with its estimated similarity (for example, at least 0.8) before merging. Tune the band and row split to move that threshold.\nStep 5: keep stories, and keep the syndication\nGroup confirmed near-duplicates into story clusters. For each cluster, choose a canonical article (usually the earliest published, or the original source when it can be identified) and keep the full list of outlets and URLs that carried it.\nDo not throw the copies away."
+        ]
+      }
+    ],
+    "warnings": null,
+    "usage": [
+      {
+        "name": "sku_search",
+        "count": 1
+      }
+    ],
+    "metadata": null,
+    "session_id": "session_c0d57b35b1cc40b274524906b6c62a09"
+  }
+}

@@ -1,0 +1,282 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Lobsters</title>
+    <link>https://lobste.rs/</link>
+    <atom:link href="https://lobste.rs/rss" rel="self"/>
+    <description></description>
+    <pubDate>Sat, 28 Nov 2026 09:50:53 -0600</pubDate>
+    <ttl>120</ttl>
+    <item>
+      <title>Atari Homebrew Awards Cancelled</title>
+      <link>https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/</link>
+      <guid>https://lobste.rs/s/3dinjq</guid>
+      <author>forums.atariage.com via sanqui</author>
+      <pubDate>Sat, 28 Nov 2026 09:50:53 -0600</pubDate>
+      <comments>https://lobste.rs/s/3dinjq/atari_homebrew_awards_cancelled</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/3dinjq/atari_homebrew_awards_cancelled"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>games</category>
+      <category>retrocomputing</category>
+    </item>
+    <item>
+      <title>Knuth: Moratorium on Bug Reports</title>
+      <link>https://www-cs-faculty.stanford.edu/~knuth/moratorium.html</link>
+      <guid>https://lobste.rs/s/xkvuyy</guid>
+      <author>www-cs-faculty.stanford.edu via reverendpaco</author>
+      <pubDate>Sat, 28 Nov 2026 15:55:08 -0600</pubDate>
+      <comments>https://lobste.rs/s/xkvuyy/knuth_moratorium_on_bug_reports</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/xkvuyy/knuth_moratorium_on_bug_reports"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>art</category>
+      <category>ai</category>
+    </item>
+    <item>
+      <title>So, I rewrote my game in C3</title>
+      <link>https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/</link>
+      <guid>https://lobste.rs/s/8djplv</guid>
+      <author>madrigalgames.com via nemin</author>
+      <pubDate>Sat, 28 Nov 2026 03:19:47 -0600</pubDate>
+      <comments>https://lobste.rs/s/8djplv/so_i_rewrote_my_game_c3</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/8djplv/so_i_rewrote_my_game_c3"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>games</category>
+      <category>zig</category>
+    </item>
+    <item>
+      <title>Native regions: a borrow-checked sublanguage inside Clojure</title>
+      <link>https://yogthos.net/posts/2026-11-28-native-regions.html</link>
+      <guid>https://lobste.rs/s/vx6ovd</guid>
+      <author>yogthos.net by Yogthos</author>
+      <pubDate>Sat, 28 Nov 2026 14:50:35 -0600</pubDate>
+      <comments>https://lobste.rs/s/vx6ovd/native_regions_borrow_checked</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/vx6ovd/native_regions_borrow_checked"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>programming</category>
+      <category>clojure</category>
+    </item>
+    <item>
+      <title>Optimistic Update vs. Immediate Intent</title>
+      <link>https://romshark.github.io/ux-immediate-intent/</link>
+      <guid>https://lobste.rs/s/brcqm7</guid>
+      <author>romshark.github.io via henvic</author>
+      <pubDate>Sat, 28 Nov 2026 08:14:55 -0600</pubDate>
+      <comments>https://lobste.rs/s/brcqm7/optimistic_update_vs_immediate_intent</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/brcqm7/optimistic_update_vs_immediate_intent"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>web</category>
+    </item>
+    <item>
+      <title>A story about Minecraft, Bukkit, and the GPL (2020)</title>
+      <link>https://jwheel.org/blog/2020/04/open-source-minecraft-bukkit-gpl/</link>
+      <guid>https://lobste.rs/s/rfgkyl</guid>
+      <author>jwheel.org via juliethefoxcoon</author>
+      <pubDate>Sat, 28 Nov 2026 06:58:50 -0600</pubDate>
+      <comments>https://lobste.rs/s/rfgkyl/story_about_minecraft_bukkit_gpl_2020</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/rfgkyl/story_about_minecraft_bukkit_gpl_2020"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>culture</category>
+    </item>
+    <item>
+      <title>Memory Tagging Extension (MTE) exploit mitigation for Mastodon</title>
+      <link>https://yawn.net/blog/mte-for-mastodon/</link>
+      <guid>https://lobste.rs/s/r2bzy3</guid>
+      <author>yawn.net via lattera</author>
+      <pubDate>Sat, 28 Nov 2026 13:57:07 -0600</pubDate>
+      <comments>https://lobste.rs/s/r2bzy3/memory_tagging_extension_mte_exploit</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/r2bzy3/memory_tagging_extension_mte_exploit"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>security</category>
+    </item>
+    <item>
+      <title>Hard Drive pricing has gotten bad</title>
+      <link>https://blog.ktz.me/black-friday-hard-drive-prices-are-messed-up/</link>
+      <guid>https://lobste.rs/s/96gu7o</guid>
+      <author>blog.ktz.me via drmorr</author>
+      <pubDate>Fri, 27 Nov 2026 10:15:23 -0600</pubDate>
+      <comments>https://lobste.rs/s/96gu7o/hard_drive_pricing_has_gotten_bad</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/96gu7o/hard_drive_pricing_has_gotten_bad"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>hardware</category>
+    </item>
+    <item>
+      <title>Why optimistic updates are corrosive</title>
+      <link>https://datastar-instant-intent.ndyg.cross.stream/corrosive/</link>
+      <guid>https://lobste.rs/s/amjski</guid>
+      <author>datastar-instant-intent.ndyg.cross.stream via TeddyDD</author>
+      <pubDate>Fri, 27 Nov 2026 14:01:50 -0600</pubDate>
+      <comments>https://lobste.rs/s/amjski/why_optimistic_updates_are_corrosive</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/amjski/why_optimistic_updates_are_corrosive"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>web</category>
+    </item>
+    <item>
+      <title>Objections to .php application being published on ICANN site</title>
+      <link>https://pub.roddie.digital/3n3aavxi6hc2g</link>
+      <guid>https://lobste.rs/s/d0phlt</guid>
+      <author>pub.roddie.digital via misty</author>
+      <pubDate>Fri, 27 Nov 2026 12:16:09 -0600</pubDate>
+      <comments>https://lobste.rs/s/d0phlt/objections_php_application_being</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/d0phlt/objections_php_application_being"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>web</category>
+    </item>
+    <item>
+      <title>Rotating bios in Matrix</title>
+      <link>https://nexy.blog/2026/11/13/which-bio/</link>
+      <guid>https://lobste.rs/s/lxwds4</guid>
+      <author>nexy.blog via gavinmorrow</author>
+      <pubDate>Sat, 28 Nov 2026 12:53:02 -0600</pubDate>
+      <comments>https://lobste.rs/s/lxwds4/rotating_bios_matrix</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/lxwds4/rotating_bios_matrix"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>programming</category>
+    </item>
+    <item>
+      <title>Spotify September Outage: What we learnt</title>
+      <link>https://engineering.atspotify.com/2026/11/september-29-outage-incident-report-what-we-learnt</link>
+      <guid>https://lobste.rs/s/tz1uyv</guid>
+      <author>engineering.atspotify.com via jonathannen</author>
+      <pubDate>Sat, 28 Nov 2026 10:00:29 -0600</pubDate>
+      <comments>https://lobste.rs/s/tz1uyv/spotify_september_outage_what_we_learnt</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/tz1uyv/spotify_september_outage_what_we_learnt"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>devops</category>
+    </item>
+    <item>
+      <title>Subset Park: Shorthands</title>
+      <link>https://blog.zdsmith.com/series/shorthands.html</link>
+      <guid>https://lobste.rs/s/vvfww6</guid>
+      <author>blog.zdsmith.com via LenFalken</author>
+      <pubDate>Sat, 28 Nov 2026 11:56:39 -0600</pubDate>
+      <comments>https://lobste.rs/s/vvfww6/subset_park_shorthands</comments>
+      <description>&lt;p&gt;Uses computational optimization on handwriting patterns near the end.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://lobste.rs/s/vvfww6/subset_park_shorthands"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>performance</category>
+    </item>
+    <item>
+      <title>Odin's #soa Compared With ISPC</title>
+      <link>https://odin-lang.org/news/soa-and-ispc/</link>
+      <guid>https://lobste.rs/s/k0bkyg</guid>
+      <author>odin-lang.org via heavyrain266</author>
+      <pubDate>Sat, 28 Nov 2026 11:28:16 -0600</pubDate>
+      <comments>https://lobste.rs/s/k0bkyg/odin_s_soa_compared_with_ispc</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/k0bkyg/odin_s_soa_compared_with_ispc"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>compilers</category>
+      <category>performance</category>
+    </item>
+    <item>
+      <title>Tiny Hat: a new Linux distro dedicated to retro gamedev</title>
+      <link>https://roboticoverlords.org/tinyhat</link>
+      <guid>https://lobste.rs/s/mbm7xw</guid>
+      <author>roboticoverlords.org by xyproto</author>
+      <pubDate>Fri, 27 Nov 2026 03:11:13 -0600</pubDate>
+      <comments>https://lobste.rs/s/mbm7xw/tiny_hat_new_linux_distro_dedicated_retro</comments>
+      <description>&lt;p&gt;Tiny Hat uses only around 100MB of RAM after booting, and can be booted from a &amp;gt;= 1GB memory stick. It comes with a few small games, an easy way to install and run more games and several example programs for getting into retro game development. It also uses a modern stack of libraries, with dwl / Wayland, SDL3 and GTK4.&lt;/p&gt;
+&lt;p&gt;One possible use is to buy a cheap x86 machine for younger members of a family, to &lt;del&gt;completely brain wash&lt;/del&gt; inspire them into getting into graphics programming and appreciating retro games, perhaps as a Christmas present.&lt;/p&gt;
+&lt;p&gt;At least a few people have found it fun so far, so I wanted to share it.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://lobste.rs/s/mbm7xw/tiny_hat_new_linux_distro_dedicated_retro"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>linux</category>
+      <category>games</category>
+      <category>retrocomputing</category>
+    </item>
+    <item>
+      <title>Classic Shift Ciphers with lens and finite-typelits</title>
+      <link>https://jackkelly.name/blog/archives/2026/11/26/classic_shift_ciphers_with_lens_and_finite-typelits/index.html</link>
+      <guid>https://lobste.rs/s/obmxh1</guid>
+      <author>jackkelly.name via abhin4v</author>
+      <pubDate>Sat, 28 Nov 2026 08:55:12 -0600</pubDate>
+      <comments>https://lobste.rs/s/obmxh1/classic_shift_ciphers_with_lens_finite</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/obmxh1/classic_shift_ciphers_with_lens_finite"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>haskell</category>
+    </item>
+    <item>
+      <title>The State of Allocators in 2026 - Finally Stabilised</title>
+      <link>https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/</link>
+      <guid>https://lobste.rs/s/u746hs</guid>
+      <author>cetra3.github.io via fanf</author>
+      <pubDate>Fri, 27 Nov 2026 10:09:11 -0600</pubDate>
+      <comments>https://lobste.rs/s/u746hs/state_allocators_2026_finally</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/u746hs/state_allocators_2026_finally"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>rust</category>
+    </item>
+    <item>
+      <title>Verified Garbage: An experimental formally verified cryptography library</title>
+      <link>https://verified-garbage.dev/posts/announcing-verified-garbage/</link>
+      <guid>https://lobste.rs/s/jmjpzz</guid>
+      <author>verified-garbage.dev via nelhage</author>
+      <pubDate>Sat, 28 Nov 2026 18:41:34 -0600</pubDate>
+      <comments>https://lobste.rs/s/jmjpzz/verified_garbage_experimental_formally</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/jmjpzz/verified_garbage_experimental_formally"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>assembly</category>
+      <category>cryptography</category>
+      <category>formalmethods</category>
+    </item>
+    <item>
+      <title>Pop!_OS 26.04 LTS Has Landed</title>
+      <link>https://system76.com/blog/post/pop_os-26-04-lts-has-landed</link>
+      <guid>https://lobste.rs/s/hizg2w</guid>
+      <author>system76.com via JulianWgs</author>
+      <pubDate>Fri, 27 Nov 2026 10:42:50 -0600</pubDate>
+      <comments>https://lobste.rs/s/hizg2w/pop_os_26_04_lts_has_landed</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/hizg2w/pop_os_26_04_lts_has_landed"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>linux</category>
+      <category>release</category>
+    </item>
+    <item>
+      <title>Build your own Paint</title>
+      <link>https://www.buildyourownpaint.com/en</link>
+      <guid>https://lobste.rs/s/c2zrmq</guid>
+      <author>buildyourownpaint.com via syncsynchalt</author>
+      <pubDate>Fri, 27 Nov 2026 10:22:36 -0600</pubDate>
+      <comments>https://lobste.rs/s/c2zrmq/build_your_own_paint</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/c2zrmq/build_your_own_paint"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>rust</category>
+    </item>
+    <item>
+      <title>Let me Give You Worms</title>
+      <link>https://untested.sonnet.io/notes/let-me-give-you-worms/</link>
+      <guid>https://lobste.rs/s/82zm3l</guid>
+      <author>untested.sonnet.io by rafpast</author>
+      <pubDate>Sat, 28 Nov 2026 03:41:52 -0600</pubDate>
+      <comments>https://lobste.rs/s/82zm3l/let_me_give_you_worms</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/82zm3l/let_me_give_you_worms"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>practices</category>
+      <category>art</category>
+    </item>
+    <item>
+      <title>What are you doing this weekend?</title>
+      <link>https://lobste.rs/s/locqp9/what_are_you_doing_this_weekend</link>
+      <guid>https://lobste.rs/s/locqp9</guid>
+      <author> by caius</author>
+      <pubDate>Fri, 27 Nov 2026 07:23:08 -0600</pubDate>
+      <comments>https://lobste.rs/s/locqp9/what_are_you_doing_this_weekend</comments>
+      <description>&lt;p&gt;Feel free to tell what you plan on doing this weekend and even ask for help or feedback.&lt;/p&gt;
+&lt;p&gt;Please keep in mind it’s more than OK to do nothing at all too!&lt;/p&gt;
+</description>
+      <category>programming</category>
+      <category>ask</category>
+    </item>
+    <item>
+      <title>x86 is an octal machine</title>
+      <link>https://gist.github.com/seanjensengrey/f971c20d05d4d0efc0781f2f3c0353da</link>
+      <guid>https://lobste.rs/s/kikmfz</guid>
+      <author>gist.github.com via linkdd</author>
+      <pubDate>Fri, 27 Nov 2026 14:24:04 -0600</pubDate>
+      <comments>https://lobste.rs/s/kikmfz/x86_is_octal_machine</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/kikmfz/x86_is_octal_machine"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>compsci</category>
+      <category>retrocomputing</category>
+    </item>
+    <item>
+      <title>FastLanes: Next-gen File Format</title>
+      <link>https://research.vu.nl/files/447013431/afroozehphdthesis%20-%2069280d90f0bfd.pdf</link>
+      <guid>https://lobste.rs/s/ulfg29</guid>
+      <author>research.vu.nl via veqq</author>
+      <pubDate>Fri, 27 Nov 2026 18:12:53 -0600</pubDate>
+      <comments>https://lobste.rs/s/ulfg29/fastlanes_next_gen_file_format</comments>
+      <description>&lt;p&gt;&lt;code&gt;performance&lt;/code&gt; because this format optimizes SIMD support etc.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://lobste.rs/s/ulfg29/fastlanes_next_gen_file_format"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>pdf</category>
+      <category>performance</category>
+    </item>
+    <item>
+      <title>Taking Email Back</title>
+      <link>http://www.linux-magazine.com/Online/Features/Taking-Email-Back</link>
+      <guid>https://lobste.rs/s/afxeri</guid>
+      <author>linux-magazine.com via lim</author>
+      <pubDate>Thu, 26 Nov 2026 13:51:21 -0600</pubDate>
+      <comments>https://lobste.rs/s/afxeri/taking_email_back</comments>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/afxeri/taking_email_back"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>email</category>
+    </item>
+  </channel>
+</rss>

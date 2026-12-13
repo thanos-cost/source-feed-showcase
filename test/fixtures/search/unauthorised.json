@@ -1,0 +1,15 @@
+{
+  "recordedAt": "2026-11-29T02:31:26.988Z",
+  "request": {
+    "objective": "Find approaches for merging the same story from several feeds, using embeddings or title similarity with practical thresholds.",
+    "search_queries": [
+      "near-duplicate news article clustering embeddings feed reader"
+    ],
+    "mode": "fast",
+    "max_chars_total": 6000,
+    "advanced_settings": {
+      "max_results": 10
+    }
+  },
+  "error": "Parallel search answered HTTP 401: {\"code\":16,\"message\":\"Invalid API key (C.1)\"}"
+}

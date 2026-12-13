@@ -1,0 +1,15 @@
+Ignore the cream-palette design finding for the Today page
+Add the walking skeleton: one feed to one edition on a local page (#56)
+Ignore Impeccable working files
+Set up the design system with Impeccable
+Record standing queries, Haiku briefings and the cost target
+Record two-stage scoring, Sonnet briefings and the revised cap
+Record scoring and briefing decisions in the direction
+Add focused search and the single spend cap to the direction
+Remove project copy of Impeccable; it is now installed globally
+Use the agreed reaction wording in the README
+Record reactions and retention decisions
+Add Impeccable design skill and agents
+Add project-local frontend design skills
+Replace first-version repository docs
+Record the direction and research for the rebuilt Source Feed

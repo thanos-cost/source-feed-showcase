@@ -1,0 +1,30 @@
+{
+  "recordedAt": "2026-11-29",
+  "since": "2026-11-28T08:00:00.000Z",
+  "urls": {
+    "https://export.arxiv.org/api/query?search_query=(all%3Anear-duplicate%20OR%20all%3Anews%20OR%20all%3Aarticle%20OR%20all%3Aclustering%20OR%20all%3Aembeddings%20OR%20all%3Afeed%20OR%20all%3Areader)&sortBy=relevance&max_results=10": "free-search/arxiv-1.xml",
+    "https://export.arxiv.org/api/query?search_query=(all%3Areduce%20OR%20all%3Aembedding%20OR%20all%3Amodel%20OR%20all%3Acold%20OR%20all%3Astart%20OR%20all%3ANode.js%20OR%20all%3AONNX)&sortBy=relevance&max_results=10": "free-search/arxiv-2.xml",
+    "https://export.arxiv.org/api/query?search_query=(all%3Asmall%20OR%20all%3Asentence%20OR%20all%3Aembedding%20OR%20all%3Amodels%20OR%20all%3ACPU%20OR%20all%3Abenchmark)&sortBy=relevance&max_results=10": "free-search/arxiv-3.xml",
+    "https://export.arxiv.org/api/query?search_query=(all%3ARSS%20OR%20all%3Areader%20OR%20all%3Asemantic%20OR%20all%3Aranking%20OR%20all%3Alocal%20OR%20all%3Aembeddings)&sortBy=relevance&max_results=10": "free-search/arxiv-4.xml",
+    "https://export.arxiv.org/api/query?search_query=(all%3ARSS%20OR%20all%3Areader%20OR%20all%3Asemantic%20OR%20all%3Aranking%20OR%20all%3Alocal%20OR%20all%3Aembeddings)%20AND%20submittedDate%3A%5B202611280800%20TO%20999912312359%5D&sortBy=relevance&max_results=10": "free-search/arxiv-4-since.xml",
+    "https://export.arxiv.org/api/query?search_query=(all%3ASQLite%20OR%20all%3AFTS5%20OR%20all%3Avector%20OR%20all%3Asearch%20OR%20all%3Anew)&sortBy=relevance&max_results=10": "free-search/arxiv-5.xml",
+    "https://export.arxiv.org/api/query?search_query=(all%3ASQLite%20OR%20all%3AFTS5%20OR%20all%3Avector%20OR%20all%3Asearch%20OR%20all%3Anew)%20AND%20submittedDate%3A%5B202611280800%20TO%20999912312359%5D&sortBy=relevance&max_results=10": "free-search/arxiv-5-since.xml",
+    "https://api.github.com/search/repositories?q=near-duplicate%20OR%20news%20OR%20article%20OR%20clustering%20OR%20embeddings%20OR%20feed&per_page=10": "free-search/github-1.json",
+    "https://api.github.com/search/repositories?q=reduce%20OR%20embedding%20OR%20model%20OR%20cold%20OR%20start%20OR%20Node.js&per_page=10": "free-search/github-2.json",
+    "https://api.github.com/search/repositories?q=small%20OR%20sentence%20OR%20embedding%20OR%20models%20OR%20CPU%20OR%20benchmark&per_page=10": "free-search/github-3.json",
+    "https://api.github.com/search/repositories?q=RSS%20OR%20reader%20OR%20semantic%20OR%20ranking%20OR%20local%20OR%20embeddings&per_page=10": "free-search/github-4.json",
+    "https://api.github.com/search/repositories?q=RSS%20OR%20reader%20OR%20semantic%20OR%20ranking%20OR%20local%20OR%20embeddings%20created%3A%3E%3D2026-11-28&per_page=10": "free-search/github-4-since.json",
+    "https://api.github.com/search/repositories?q=SQLite%20OR%20FTS5%20OR%20vector%20OR%20search%20OR%20new&per_page=10": "free-search/github-5.json",
+    "https://api.github.com/search/repositories?q=SQLite%20OR%20FTS5%20OR%20vector%20OR%20search%20OR%20new%20created%3A%3E%3D2026-11-28&per_page=10": "free-search/github-5-since.json",
+    "https://hn.algolia.com/api/v1/search?query=near-duplicate%20news%20article%20clustering%20embeddings%20feed%20reader&tags=story&hitsPerPage=10&optionalWords=near-duplicate%20news%20article%20clustering%20embeddings%20feed%20reader": "free-search/hn-1.json",
+    "https://hn.algolia.com/api/v1/search?query=reduce%20embedding%20model%20cold%20start%20Node.js%20ONNX&tags=story&hitsPerPage=10&optionalWords=reduce%20embedding%20model%20cold%20start%20Node.js%20ONNX": "free-search/hn-2.json",
+    "https://hn.algolia.com/api/v1/search?query=small%20sentence%20embedding%20models%20CPU%20benchmark&tags=story&hitsPerPage=10&optionalWords=small%20sentence%20embedding%20models%20CPU%20benchmark": "free-search/hn-3.json",
+    "https://hn.algolia.com/api/v1/search?query=RSS%20reader%20semantic%20ranking%20local%20embeddings&tags=story&hitsPerPage=10&optionalWords=RSS%20reader%20semantic%20ranking%20local%20embeddings": "free-search/hn-4.json",
+    "https://hn.algolia.com/api/v1/search?query=RSS%20reader%20semantic%20ranking%20local%20embeddings&tags=story&hitsPerPage=10&optionalWords=RSS%20reader%20semantic%20ranking%20local%20embeddings&numericFilters=created_at_i%3E1795852800": "free-search/hn-4-since.json",
+    "https://hn.algolia.com/api/v1/search?query=SQLite%20FTS5%20vector%20search%20new&tags=story&hitsPerPage=10&optionalWords=SQLite%20FTS5%20vector%20search%20new": "free-search/hn-5.json",
+    "https://hn.algolia.com/api/v1/search?query=SQLite%20FTS5%20vector%20search%20new&tags=story&hitsPerPage=10&optionalWords=SQLite%20FTS5%20vector%20search%20new&numericFilters=created_at_i%3E1795852800": "free-search/hn-5-since.json",
+    "https://export.arxiv.org/api/query?search_query=(all%3Afeed%20OR%20all%3Afetch%20OR%20all%3Atimeout%20OR%20all%3Aslow%20OR%20all%3Aservers%20OR%20all%3ANode.js)&sortBy=relevance&max_results=10": "free-search/arxiv-6.xml",
+    "https://api.github.com/search/repositories?q=feed%20OR%20fetch%20OR%20timeout%20OR%20slow%20OR%20servers%20OR%20Node.js&per_page=10": "free-search/github-6.json",
+    "https://hn.algolia.com/api/v1/search?query=feed%20fetch%20timeout%20slow%20servers%20Node.js&tags=story&hitsPerPage=10&optionalWords=feed%20fetch%20timeout%20slow%20servers%20Node.js": "free-search/hn-6.json"
+  }
+}

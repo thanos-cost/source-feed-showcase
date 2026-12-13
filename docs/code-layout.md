@@ -1,0 +1,140 @@
+# Code layout and conventions
+
+## Modules
+
+```
+src/cli.ts                     entry point; the only place that builds the real clock, network, command runner and environment
+src/engine/run.ts              runDay(): the run command; does all due work, safe to repeat, resumes an interrupted run
+src/engine/run-log.ts          the readable run log: <data>/logs/YYYY-MM-DD.log, one line per event
+src/engine/backup.ts           backup() and restore() of the data folder
+src/engine/clock.ts            Clock type, systemClock, localDate()
+src/engine/net/fetcher.ts      Fetcher type: the engine's only way out to the network
+src/engine/net/guarded-fetcher.ts  production Fetcher: public http(s) only, redirect checks, size limit, timeout
+src/engine/config.ts           reads and writes config.json in the data folder (`setEditionSize()` writes `profiles.<id>.editionSize`)
+src/engine/profile.ts          the profile file: its four parts, parse, read, formatProfile(), formatRewrittenProfile(), needsProfile(), write, rankingText(), otherText(), updateProfileText()
+src/engine/profile-prompt.ts   the profile-writing requests (first profile, rewrite; project material and current profile as escaped JSON data in tags) and the checked reading of the reply
+src/engine/projects/discover.ts        finds the projects in the projects folder: the visible folders whose `.git` entry is a folder (linked worktrees are ignored)
+src/engine/projects/switches.ts        the owner's feed on/off switch per profile id
+src/engine/projects/project-material.ts  gathers a project's material with no AI: README and context document excerpts, dependency names, commit and issue titles (git, gh)
+src/engine/projects/write-profile.ts   the paid step: a model writes a missing or empty profile, rewrites one whose project changed a lot while keeping custom sections and free text, approves what it writes, and stops after three failed days in a row
+src/engine/projects/profile-upkeep.ts  approvals of summary and search terms (approvedParts()), the daily check for a big change (changedALot()), failed-day tracking (`isProfileWriteStopped()`), the replaced texts (profile_history), storeProfile()
+src/engine/projects/command-runner.ts  CommandRunner: the engine's only way to run local tools (git, gh)
+src/engine/db.ts               openDb(): node:sqlite database and append-only migrations
+src/engine/sources.ts          followed sources: add, follow, unfollow, health, retry delay, dropLongFailing() after a month of failures
+src/engine/starter-sources.ts  free feeds followed when config.json has no "feeds" key
+src/engine/collect.ts          Collect stage: due followed sources into the shared item pool
+src/engine/repository-search.ts  GitHub repository search per approved search term (user story 20): followed address, dated request, today's searches
+src/engine/feeds/parse-feed.ts lenient RSS/Atom parser; ItemType; audio or video enclosures mark podcast and video entries
+src/engine/feeds/source-kinds.ts  sourceKind(url): how to read a followed address, its item type, its rate-limited service; MIN_INTERVAL_MS
+src/engine/feeds/hf-daily-papers.ts, hn-algolia.ts  JSON adapters for Hugging Face daily papers and Hacker News Algolia search
+src/engine/pace.ts             createPacer(): keeps requests to one service its published interval apart
+src/engine/canonical-url.ts    the keys that merge one item seen from two sources: canonicalUrl() and titleKey()
+src/engine/candidates.ts       isCandidate(): the one rule for which items a profile may be shown (focused-search finds stay with their own profile)
+src/engine/rank.ts             Rank stage: closeness of every candidate item to each profile, lifted by its questions and lowered by its things to avoid, stored in scores with its parts; keepScoreHistory() and scoreHistory()
+src/engine/learn.ts            Learn: per-profile logistic classifier over item vectors, trained on learningReactions(); adjusts closeness
+src/engine/replay.ts           replay(): the stored reactions run back through the ranking, day by day; prints a quality number (`cli.ts replay`)
+src/engine/embed/embedder.ts   Embedder type: the local scorer's one interface
+src/engine/embed/local-embedder.ts  production Embedder (transformers.js, bge-small-en-v1.5) loaded from <data>/models, never downloads
+src/engine/editions.ts         Select stage (selection rules: size, variety, exploration pick, thin and empty days) and edition reads
+src/engine/age.ts              age labels
+src/engine/saved.ts            saved entries: save, remove, list and text search (a bookmark, never a reaction)
+src/engine/reactions.ts        thumbs up/down per profile; learningReactions() is what learning reads
+src/engine/plain-text.ts       source summaries (often HTML) to short plain text
+src/engine/secrets.ts          reads the owner's private secrets file (NAME='value' lines); presence only for the page
+src/engine/model/model-client.ts   ModelClient type: the engine's only way to reach a language model
+src/engine/model/anthropic-client.ts  production ModelClient (official Anthropic SDK); built only in src/cli.ts
+src/engine/paid/prices.ts      cost of a reply from its token usage (null when unknown); worst-case cost of a request
+src/engine/paid/ledger.ts      paid_requests ledger, this month's spend, and the one monthly cap check
+src/engine/score/scorer.ts     Scorer type: the second ranking stage's one interface (prepare, send, read a batch of ratings)
+src/engine/score/jev-scorer.ts the Jev scorer: one yes/no question per candidate, the noul probability is the rating; JevClient type
+src/engine/score/jev-client.ts production JevClient (POST to TypeSafe System One); built only in src/cli.ts
+src/engine/score/usefulness.ts Rank stage two: rate the leading candidates under the cap and daily limit, then combine with the local score
+src/engine/prompt-data.ts      asData(): outside text as escaped JSON for model requests (notes, query writing, briefings, profile writing)
+src/engine/notes-prompt.ts     the two-line note request (outside text as escaped JSON data in tags) and reply reading
+src/engine/search/search-client.ts   SearchClient type: the engine's only way to reach a web search service
+src/engine/search/parallel-client.ts production SearchClient (Parallel Search API, POST /v1/search); built only in src/cli.ts
+src/engine/focused-search-prompt.ts  the query-writing requests (weekly full set, top-up for a brief change; brief as escaped JSON data in tags), the search request, and reading both replies
+src/engine/focused-search.ts   Focused search stage: per switched-on profile, a standing query set (rewritten weekly, topped up when the brief changes), due searches run on Parallel and the free endpoints, results join the pool tagged with query and what they answer
+src/engine/search/free-search.ts     the free search endpoints (arXiv API, GitHub repository search, Hacker News Algolia): request URLs with a "newer than" bound, and reading their responses
+src/engine/projects/brief.ts   the brief for query writing: approved profile parts, questions, open issue titles, recent commit titles
+src/engine/notes.ts            Explain stage, first level: notes for today's selected edition entries, under the cap; reads the approved summary via parseProfile()
+src/engine/briefings/gather.ts      reads an item before a briefing, free: its page, its Hacker News thread (HN search API) and GitHub repository facts
+src/engine/briefings/briefing-prompt.ts  the briefing request (outside text as escaped JSON data in tags; Haiku, or Sonnet for a rewrite) and reply reading
+src/engine/briefings/briefings.ts   Explain stage, second level: a briefing written on request, kept, under the cap; a failure returns a plain message
+src/server/server.ts           HTTP server bound to 127.0.0.1; answers loopback names and config.json's allowedHosts (Tailscale)
+src/server/api.ts              what each JSON route returns
+src/server/profiles-api.ts     one profile on the Profiles page: read, edit, approve
+src/server/refresh.ts          refresh on open: starts a run when the last finished run is over six hours old
+src/schedule/launchd.ts        launchd agents, each off until switched on: the daily schedule and the page server at login
+web/api-types.ts               response shapes and the edition-size range (`MIN_EDITION_SIZE`, `MAX_EDITION_SIZE`, `isEditionSize`) shared by server, engine and page
+web/main.tsx, web/styles.css, web/index.html   the React page (bundled to dist/web/app.js by scripts/build-web.ts); main.tsx picks the page from location.pathname
+web/rail.tsx                   the oak rail: page selector with counts, date, last run, paid use, key legend
+web/today.tsx                  the Today page: drawers, reactions and saves held in state, keyboard triage, end line
+web/card.tsx                   the Entry: one card row (call number, stamps, item, age, your view) and its Read more and Why shown panels
+web/triage.ts                  keyboard triage: key to action, and the shortcut list the overlay shows
+web/shortcuts.tsx              the shortcut overlay (a native dialog)
+web/catalogue.ts               call numbers and stamp dates
+web/states.tsx, web/http.ts    designed loading and error states; JSON reads with errors in words
+web/profiles.tsx               the Profiles page: feed and focused-search switches, Items per day box, stopped profile writing state, Search results panel
+web/saved.tsx, web/save-button.tsx, web/saved-api.ts   the Saved page, the Save button and their calls
+web/sources.tsx                the Sources page
+web/profile-editor.tsx         one profile's editor, at /profiles?project=ID
+web/manifest.webmanifest, web/icons/   the home screen install on the iPhone: web app manifest and the 180, 192 and 512 PNG icons
+design/assets/icon/icon.svg    the icon's source; the PNGs are rendered from it in headless Chromium at each size, with Tinos 700 loaded from design/assets/fonts as a data URL
+test/                          tests at the two seams, plus the network adapter
+test/fixtures/                 real recorded responses (feeds/ is read by scripts/record-embeddings.ts; sources/ holds the other source types; tokenizer/ is bge-small's real tokenizer, copied from the installed model, for token-count tests)
+test/support/world.ts          fixed clock, recorded fetcher, recorded embedder, temporary data folder
+scripts/record-embeddings.ts   runs the real local model over fixture feeds and profiles to record test vectors
+test/support/no-network.ts     loaded before every test; refuses any non-loopback connection
+scripts/record-note-replies.ts records real model replies as fixtures; makes paid requests, owner approval only
+scripts/record-jev-replies.ts  records real Jev replies by running the real run command; makes paid requests, owner approval only
+scripts/record-briefing-replies.ts  records real briefing replies from the recorded pages; paid, owner approval only
+test/support/briefing-pages.ts the recorded pages a briefing reads (URL to file in test/fixtures/pages)
+scripts/record-profile-replies.ts  records real profile-writing replies (`profile-written`, `profile-rewritten`, `profile-hostile`) for the fixture projects; paid, owner approval only
+scripts/record-focused-search.ts records a real Sonnet query-writing reply, a top-up reply and Parallel searches for the scratch project; paid, owner approval only
+scripts/record-free-searches.ts  records the free search endpoints' real responses for the recorded queries into test/fixtures/free-search/ (free, keyless; keeps URLs already recorded)
+```
+
+## The two test seams
+
+1. **The run command.** Call `runDay({ dataDir, clock, fetcher, embedder, commands })` with a temporary data folder from `tempSetup()`, a `fixedClock()`, a `recordedFetcher()` that maps URLs to files in `test/fixtures/`, a `recordedEmbedder()` that serves real vectors from `test/fixtures/embeddings/`, and optionally `recordedCommands()` that maps `git`/`gh` command lines to recorded output. `tempSetup()` makes a projects folder with one switched-on project, kb-llm-web; `addFixtureProject()` and `switchProject()` add and switch more. Then check the edition with `readEdition()` and the returned run report.
+2. **The page interface.** After a run, `startServer({ dataDir, clock, port: 0 })` and request routes over HTTP on 127.0.0.1, as the browser does. Work started from the page that reads the web or calls a model (briefings) takes `fetcher` and `model` in `startServer` too; pass `secretsFile` from `tempSetup()` so key presence never reads the owner's real file.
+
+The network adapter has its own tests with injected DNS lookup and transport.
+
+## Conventions
+
+- The engine never reads the clock or the network directly. Every stage takes a `Clock` and a `Fetcher` (or the `RunDeps` that carry them). Local tools (git, gh) run only through a `CommandRunner`; without one, `runDay` uses `noCommands`. Only `src/cli.ts` builds the real ones.
+- New outside services get their own adapter type beside `Fetcher`, passed in the same way, with a recorded-response double in `test/support/`.
+- Embeddings are recorded too. If a test embeds new text (a new feed fixture, a search fixture in `test/fixtures/search/`, a new profile in `test/fixtures/profiles/`, or a change to `embeddingText()`), rerun `node scripts/record-embeddings.ts [--only feeds,search,profiles]` and commit the JSON. It keeps vectors already recorded, whose last digits golden editions depend on, and adds only missing texts. A profile's embedded text is `rankingText()`: the title, approved summary, approved search terms, then any free text or sections the owner added, because bge-small reads only the first 512 tokens. A "Private description" section left in an older file is skipped. It reads the file as it stands, approved or not, since local ranking never leaves the Mac. Its questions and things to avoid are embedded with `QUERY_PREFIX`; `recordedEmbedder()` throws on unrecorded text. Golden editions in `test/ranking.test.ts` then show whether ranking changed. The script runs offline when the model is already in the models folder: `node --import ./test/support/no-network.ts scripts/record-embeddings.ts --only profiles`. A profile file the run writes in a test is also kept in `test/fixtures/profiles/` (`source-feed-written.md`), so its text is recorded. The Jev tests use `embedderAsWhenJevWasRecorded()`: Jev's recorded ratings are by position in the local order of 2026-11-29, when ranking text still included the private description, so those tests serve the profile that day's vector until Jev is recorded again.
+- Fixtures are real recordings. Malformed, refusal and hostile-obeyed or planted fixtures are derived from real ones (for example, truncated or hand-written) and say so in their name (`-derived`). For profile writing, `profile-written`, `profile-rewritten` and `profile-hostile` are real recordings made with `scripts/record-profile-replies.ts`, while the malformed, refusal and hostile-obeyed or planted cases are `-derived` fixtures.
+- Schema changes are new entries appended to `MIGRATIONS` in `src/engine/db.ts`. Never edit a shipped entry. `PRAGMA user_version` records how many have run.
+- The `sources` table is the followed list. config.json `feeds` (or the starter set when the key is absent) only adds URLs the table has never seen, so a source removed on the page stays removed. Collect reads followed sources from the table, never from config.
+- A failed source gets `next_attempt_at` = now + 1h, doubling per consecutive failure, capped at 7 days; success resets it. Collect skips sources before that time and lists them in `RunReport.deferredSources`.
+- A source's kind comes from its address alone (`sourceKind()`): arXiv hosts, `huggingface.co/api/daily_papers`, `hn.algolia.com/api/v1/search*`, `api.github.com/search/repositories?q=<term>`, `news.ycombinator.com`, `github.com/<owner>/<repo>/releases.atom`, `youtube.com/feeds/videos.xml`, else a plain feed. The sources table has no kind column. Item types: article, paper, discussion, release, video, podcast, repository. A kind may give `request()`, the address actually fetched (a repository search adds `created:>=` the day of its last success, or 7 days back).
+- Repository search (user story 20): `runDay` follows one GitHub repository search per approved search term of each switched-on profile (`approvedParts()`), named `GitHub repositories: <term>`, and fetches only those whose term is approved today. Unfollowing one on the page keeps it removed. `config.json` `repositorySearch: false` turns it off; `tempSetup()` turns it off unless given `{ repositorySearch: true }`, because the second request would wait 6 s for real.
+- Candidates: items from followed sources are shared by every profile. An item only focused search brought in (`items.search_only` = 1) is a candidate only for the profiles whose own searches found it (`search_results` joined to `searches.profile_id`). Collect clears the mark when a followed source brings the same item in (by canonical link or title key), so it becomes shared. `isCandidate()` in candidates.ts is used by `rank()` (no score for other profiles, stale ones deleted), the Jev candidates in usefulness.ts and `makeEdition()` (selection and thin-day fill). Anything new that chooses candidates uses it too.
+- An item is merged, not added, when its canonical link or its normalised title (`items.title_key`) is already in the pool; the first copy and its source are kept. A paper's arXiv, PDF and Hugging Face pages share one canonical link.
+- Requests to arXiv (3 s), Hugging Face (600 ms) and Hacker News Algolia (360 ms) are paced by `runDay`'s pacer through the injected `wait`; tests pass a recording `wait`.
+- Entry links are resolved against the feed URL; anything that is not http(s) is dropped before it reaches the pool.
+- A profile is identified by an id and has a `kind` and a `location`; nothing outside `profile.ts`, `projects/`, `run.ts`, the projects view in `src/server/api.ts` and `src/server/profiles-api.ts` may assume it is a folder. The feed switch (`feed_switches`) is keyed by profile id.
+- Paid work: every paid feature is off until switched on in `config.json` (`paid: { notes, briefings, focusedSearch, scoring, profiles, monthlyCapUsd }`, cap default 5). Focused search also needs the per-profile switch (`focused_search_switches`, set on the Profiles page); only then is the richer context sent. Before each paid request, call `fitsUnderCap()` with the request's worst-case cost; after it, `recordPaidRequest()` with the request, reply or error, and the cost (`null` when the provider reports no usage, never 0). Unknown costs are held against the cap at their worst case.
+- Search work: take a `SearchClient` (absent when there is no key) and test with `recordedSearch([...])`, which replays `test/fixtures/search/<name>.json` (`{recordedAt, request, reply}`) in order, or throws a given `Error`. The free endpoints go through the `Fetcher`; test with `freeSearchFetcher(routes, { anyDate })`, which serves `test/fixtures/free-search/index.json` by URL (`anyDate` serves a later day's date-bounded URL the recording made with the recorded bound). Pass `wait: async () => {}` to `runDay` in focused search tests, or the pacer really waits 3 to 6 s between free requests.
+- Focused search keeps a standing query set per profile (`standing_queries`; `retired_on` null = active). `query_sets.kind` is `full` (weekly, every `REWRITE_DAYS` = 7) or `top-up` (new open issues or questions, or edited summary, search terms or things to avoid; commit titles do not count). At most one model request per profile per day. Each row in `searches` is one run of a standing query on one service (`parallel`, `arxiv`, `github`, `hn`) on one `date`; broad queries run daily (the newest `searchesPerDay`) with `since` = their last done run on that service, specific ones when written and then after 7 days. Per-profile settings: `config.json` `profiles.<id>.focusedSearch` `{ searchesPerDay (4), resultsPerSearch (10), tier ("fast") }`, read through `focusedSearchSettings()`.
+- Model work: take a `ModelClient` (absent when there is no key) and test with `recordedModel([...])` from `test/support/world.ts`, which replays real recorded replies from `test/fixtures/model/` in order, or throws a given `Error`. Read replies leniently; a failed, refused or malformed reply must never remove an item.
+- Second-stage scoring: take a `Scorer` (`RunDeps.scorer`, absent when there is no key) and test with `createJevScorer(recordedJev([...]))`, which replays real Jev replies from `test/fixtures/scorer/`. Jev gets `ScoringContext`: the approved summary, plus the profile's questions and interests only when `paid.focusedSearch` and the project's focused-search switch are both on (owner decision); the rating hash covers the questions when they are sent. Focused-search results go first, so the cap cuts the other candidates. Ratings live in `usefulness`; `applyUsefulness()` recombines them after every `rank()`. An unrated item keeps its local score, with the profile's average rating standing in so both kinds sort on one scale. Settings: `config.paid.scoring` (off by default) and `config.scoring = { dailyLimit (200), weight (0.7) }`.
+- Keys live in the owner's secrets file (`--secrets FILE`, `SOURCE_FEED_SECRETS`, default `~/Library/Application Support/Source Feed/config/secrets.env`). Only `src/cli.ts` reads values; the server reports presence only, through `secretNames()`, which reads names and never captures a value. Never print, log or store a value.
+- `scores` holds the latest score per profile and item and is what every read uses. After stage two, `keepScoreHistory()` copies it into `score_history` (one row per profile, item and run date; a same-day rerun replaces that date). Breakdowns are kept indefinitely.
+- A score is `combine(closeness, question, avoid) + learning.adjustment` (`ScoreParts` in rank.ts): the owner's questions lift an item by half of any lead they have over closeness, things to avoid lower it by their whole lead. Learning is off for a profile until it has `MIN_REACTIONS` (5) reactions with at least one up and one down; its adjustment is at most `LEARNING_WEIGHT` (0.1) either way. A later score (stage two, #61) should combine with this sum, keeping `closeness` plain.
+- The profile file is the source of a profile's text; the page reads it on every request and writes only the parts the owner changed. Anything sent off the Mac reads the summary and search terms through `approvedParts()`, which withholds text that is not approved in exactly its current form. Two things call `approve()`: the page's approve action, and profile writing for the text the model has just written (owner decision 2026-11-30). An edit by the owner is therefore never approved without the owner.
+- Profile writing (`paid.profiles`, model `PROFILE_MODEL`, ledger feature `profiles`): `runDay` asks the model once for a switched-on project with no profile file or an empty existing profile (`needsProfile()` calls `writeFirstProfile()`, which keeps any questions and things to avoid the owner already wrote), and once when `changedALot()` finds that the project's material differs from the kept base by `BIG_CHANGE` (half its lines) or more (`rewriteProfile()`, checked once a day per profile). A rewrite replaces the four standard parts, drops any retired `Private description` section, and keeps any custom sections and free text the owner added (`formatRewrittenProfile()`); the text it replaced goes to `profile_history` first, committed before the file is written. `profile_drafts` holds the material text each profile was written from (status `base`); its other statuses are from the retired redraft offers, and an `offered` row is closed as `superseded` when the profile is next written. When the switch is off, the key is missing, the cap is reached or the request or reply fails, nothing is written and no draft is made without the model: a project with no profile or an empty profile is left out of that run, an existing profile stays as it is, and the run log says why. `commitTitles()` and `openIssueTitles()` return `undefined` when git or gh could not be asked, which is not "no titles": `changedALot()` then compares nothing that day and leaves the base alone, and a first profile written on such a day records no base (the check sets one on the first day both tools work). A profile request that was sent and gave nothing usable is tried at most once per local day, and stops after three consecutive failed days (`profile_write_attempts`, migration 21) until the project's files or the profile change; the switch, the key and the cap send nothing and are not limited. Each completed profile check is recorded as `profile <id>` in `run_steps`, so resuming an interrupted run does not repeat a paid request. A rewrite reads the file again before writing and writes nothing if the owner changed it meanwhile (`edited`); it commits the `profile_history` row before it touches the file. `readProfileReply()` drops a search term that is not a short plain phrase (over 60 characters or 6 words, or holding a web address, a domain name or an @, while allowing single-dot `.js`, `.ts`, `.py` and `.rs` technology names) and refuses a summary with a web address. Test with the real recorded fixtures (`profile-written`, `profile-rewritten`, `profile-hostile`) and the `-derived` malformed, refusal and hostile fixtures in `test/fixtures/model/`.
+- Learning reads reactions only through `learningReactions()` (the `reactions` table: current up/down per profile and item; no row means neutral; undo deletes the row). `reaction_events` is the append-only history and must not feed learning.
+- Write routes accept only no `Origin`, an `http://` loopback origin, or the `https://` origin of a name in `allowedHosts`, so another website cannot write to the page server. The Host and Origin checks read `allowedHosts` once, when the server starts. A `POST` accepts only `application/json`; every POST route reads its body through `readJsonPost()` in server.ts, which makes both checks. `PUT` and `DELETE` (Save) need no body check, because a browser must preflight them and the server never answers a preflight.
+- Per-profile settings live in `config.json` under `profiles.<id>` (for now `editionSize`, default 5). Read them through a helper in `config.ts`, such as `editionSize()`; the Profiles page writes `editionSize` through `setEditionSize()`.
+- Selection rules sit in `editions.ts` (`makeEdition`, `selectEntries`). An edition stores its `size` and, when empty, its `empty_reason`; its plain-words `notice` is built on read. Each entry's `why.exploration` and `fromEarlierDay` are stored with the edition, so they never change.
+- A page route such as `/saved` is an entry in `STATIC` in `server.ts` that serves `web/index.html`, plus a `PAGES` entry in `web/rail.tsx` and a branch in `web/main.tsx`. A static file (stylesheet, script, manifest, icon) is a `STATIC` entry with its own path and content type.
+- Page logic that can be checked without a browser (keyboard triage, call numbers) is a plain module tested in `test/page-keys.test.ts`. A new keyboard action goes in `KEY_ACTIONS` and `SHORTCUTS` in `web/triage.ts`, and a card action is handled in `Card`'s triage handler.
+- A new card panel goes beside `BriefingPanel` (#69, opened by Read more) and `WhyPanel` in `web/card.tsx`, opened from a link in the card's `.more` row.
+- A run records its progress in `runs` and `run_steps`. A new step in `runDay` that is slow or calls out should be recorded as a step (`run_steps.step`, for example `collect <url>`) and skipped when an interrupted run resumes.
+- Notable run events go to the run log through `openRunLog(...).write(message)`, one plain sentence per line.
+- TypeScript is run by Node's type stripping: use `import type` for types, include the `.ts` extension in relative imports, and avoid enums, namespaces and parameter properties.

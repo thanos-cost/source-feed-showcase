@@ -1,0 +1,288 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/gkPP5zaVWCN5SQY2KvQ4ntYMow4</id>
+  <title>arXiv Query: search_query=abs:"retrieval augmented generation"&amp;id_list=&amp;start=0&amp;max_results=10</title>
+  <updated>2026-11-29T02:23:55Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=abs:%22retrieval+augmented+generation%22&amp;start=0&amp;max_results=10&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>6231</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2611.34188v1</id>
+    <title>MINE: A Training-Free Defense against Indirect Prompt Injection via Mutual Information and Embedding Variance</title>
+    <updated>2026-11-25T11:16:43Z</updated>
+    <link href="https://arxiv.org/abs/2611.34188v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.34188v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Existing defenses against indirect prompt injection in retrieval-augmented generation (RAG) are inherently reactive: prompt-engineering methods are often overridden by the injected instructions, while supervised detectors must be retrained for each new attack style. We propose a different paradigm: defend by maximizing relevance, not by detecting attacks. Our method, MINE, is training-free and attack-agnostic, and it also serves as a query-conditioned reranker. To evaluate defenses under realistic conditions, we introduce LC-Inj-SQuAD, a long-context benchmark with an average of 4,032 words per context. We evaluate on four datasets spanning short-context QA (Inj-SQuAD, Inj-TriviaQA), long-context QA (LC-Inj-SQuAD), and agent tool-call injection (InjecAgent). Across all four, MINE achieves the best accuracy--security trade-off among training-free defenses. It is also the only defense that stays usable against a fully adaptive attacker, generalizes to agent tool-call injection, and achieves the lowest inference latency on long contexts.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-25T11:16:43Z</published>
+    <arxiv:comment>To appear in Proceedings of EACL 2027 (Main conference paper)</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Truong Phan</name>
+    </author>
+    <author>
+      <name>Ngoc-Quan Pham</name>
+    </author>
+    <author>
+      <name>Dat Quoc Nguyen</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.33890v1</id>
+    <title>Privacy-Aware Adaptive Client Selection for Federated Retrieval-Augmented Generation</title>
+    <updated>2026-11-25T07:05:49Z</updated>
+    <link href="https://arxiv.org/abs/2611.33890v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.33890v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Federated retrieval-augmented generation retrieves evidence from distributed corpora. However, broadcasting queries to all clients increases the retrieval burden and query exposure. We present Privacy-Aware Adaptive Client Selection for Federated Retrieval-Augmented Generation (PACS-FedRAG), an online selector that takes into account perturbed semantic profiles along with evidence feedback, latency, payload cost, and exploration. In a ten-client setting where three clients are chosen, the archived end-to-end benchmark reports an evidence overlap of 0.372 and an answer accuracy of 0.287. The retrieval-only evaluation, on the other hand, reuses a full-broadcast baseline with a different fusion tie-breaking policy. Rank fusion across disjoint client corpora imposes an overlap ceiling of 0.375, limiting its interpretation as a relevance measure. Answer accuracy is below the fixed-label diagnostic of 0.645, and raw generator responses are unavailable for parser verification. Corrected baselines and a new answer-level evaluation are needed to assess whether quality is preserved. Selecting three clients reduces the number of query recipients by 70%. Profile perturbation does not provide confidentiality of queries or passages.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-25T07:05:49Z</published>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Ali Shams Saryazd</name>
+    </author>
+    <author>
+      <name>Abolfazl Gandomi</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.33497v1</id>
+    <title>CA-RAG: Constraint-Aligned Retrieval for Structurally Faithful Long-Form Generation</title>
+    <updated>2026-11-24T22:18:26Z</updated>
+    <link href="https://arxiv.org/abs/2611.33497v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.33497v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Retrieval-augmented generation (RAG) typically optimises evidence selection for semantic relevance, whereas compliance-sensitive long-form generation also requires evidence supporting explicit structural obligations. Semantically relevant retrieval may therefore omit information needed for mandatory downstream clauses. We propose Constraint-Aligned RAG (CA-RAG), a retrieval-conditioning framework that augments section-specific queries with ontology-derived structural constraints and policy-grounded knowledge-graph relations before evidence selection. Retrieval-only evaluation with manually annotated evidence shows consistent improvements across retrieval budgets. At $k=6$, CA-RAG increases Precision@$k$ from $0.5268$ to $0.5692$, pooled Recall@$k$ from $0.5402$ to $0.5950$, and F1@$k$ from $0.5389$ to $0.5672$ over standard RAG. Generation experiments further show improvements in compliance and reliability in several model--domain settings, while generation-only constraints achieve higher clause coverage but lower overall compliance and reliability. These results indicate that structurally aligned retrieval can improve evidence sufficiency in compliance-sensitive long-form generation.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-24T22:18:26Z</published>
+    <arxiv:comment>18 pages (including appendix), 5 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Vimal Kumar Kumar</name>
+    </author>
+    <author>
+      <name>Meghana Kshirsagar</name>
+    </author>
+    <author>
+      <name>Conor Ryan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.32938v1</id>
+    <title>Efficient Video Retrieval Augmented Generation via Token Allocation</title>
+    <updated>2026-11-24T16:43:31Z</updated>
+    <link href="https://arxiv.org/abs/2611.32938v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.32938v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Efficient long-video understanding requires identifying relevant evidence while minimizing the tokens processed by vision-language models (VLMs). Existing video retrieval-augmented generation (RAG) methods rely on frame selection and token compression, but overlook how much each additional token is worth. We introduce Lembas, a plug-and-play framework that formulates video RAG as a token allocation problem over frames and subtitles under a shared budget. Our key insight is that the value of a token diminishes within each item and decreases further as similar evidence receives more tokens. Lembas captures both effects in a single objective and solves it with an efficient iterative water-filling algorithm that has a provable convergence guarantee. For multi-turn conversations, Lembas reuses the tokens processed in earlier turns and refines relevance with the VLM's attention at no extra cost. Our evaluations show that Lembas improves accuracy by up to 7.2 percentage points over state-of-the-art baselines at comparable compute. On multi-turn video understanding, Lembas achieves up to 1.5 percentage points higher accuracy with 1.7-17.3x fewer TFLOPs.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="eess.IV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-24T16:43:31Z</published>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Ayush Barik</name>
+    </author>
+    <author>
+      <name>Fan Lai</name>
+    </author>
+    <author>
+      <name>Francis Y. Yan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.32374v1</id>
+    <title>Validating Multi-Model AI-Generated Acceptance Criteria in Requirements Engineering</title>
+    <updated>2026-11-24T10:41:13Z</updated>
+    <link href="https://arxiv.org/abs/2611.32374v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.32374v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language models (LLMs) are increasingly used in software engineering to generate artifacts such as requirements, user stories, acceptance criteria, documentation, and code. Their use in requirements engineering raises important questions about correctness, traceability, and hallucination, especially because flawed specifications can affect later design, implementation, and verification activities. While much recent work on AI-assisted software engineering has focused on code generation and code-level validation, the validation of AI-generated specifications has received less attention. This paper addresses this gap by presenting a validation-oriented approach for AI-generated acceptance criteria. The approach combines retrieval-augmented generation (RAG), multi-model generation, and an explicitly structured human-in-the-loop workflow. We describe a working prototype that allows users to prepare or enter user stories, generate acceptance criteria using several LLMs, optionally augment generation with retrieved requirements-related examples, compare outputs side by side, inspect retrieved context, and select, edit, or regenerate candidate criteria before explicitly submitting a reviewer-finalized version. The system also records model outputs, user interventions, retrieval settings, and final criteria as part of a logged decision process. Rather than claiming that generation accuracy is already improved, the contribution of this work is to operationalize validation as an explicit, inspectable, and accountable process for AI-generated requirements artifacts.</summary>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-24T10:41:13Z</published>
+    <arxiv:comment>Accepted for publication in the proceedings of VeriFAI 2026, Springer Lecture Notes in Computer Science (LNCS). Official publication forthcoming</arxiv:comment>
+    <arxiv:primary_category term="cs.SE"/>
+    <author>
+      <name>Mateen Ahmed Abbasi</name>
+    </author>
+    <author>
+      <name>Petri Ihantola</name>
+    </author>
+    <author>
+      <name>Tommi Mikkonen</name>
+    </author>
+    <author>
+      <name>Niko Mäkitalo</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.32266v1</id>
+    <title>Unjamming Deferrals: Supporting Students Through JAMN Bot, a Mobile RAG-Grounded Policy Assistant</title>
+    <updated>2026-11-24T09:37:55Z</updated>
+    <link href="https://arxiv.org/abs/2611.32266v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.32266v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In some educational institutions, workflows such as the exam deferral process can be slow, inconvenient, and inconsistent, which creates the need to implement novel digital systems. This paper presents Schedulater, a mobile app for managing university exam deferrals. JAMN Bot is a Large Language Model (LLM)-powered chatbot integrated into Schedulater that provides context-aware support to help users understand the deferral process. The system features a Retrieval-Augmented Generation (RAG) pipeline using Ollama (Llama 3.2 3B) for self-hosted inference which enables policy-grounded responses without sacrificing privacy. We evaluate the system using a 43-item benchmark spanning Exam Deferral, Privacy, Scheduling, Cross-Policy, and Adversarial &amp; Out-of-Scope questions, and report inter-rater agreement among our human evaluators alongside retrieval hit-rate metrics. Subsequently, we utilize an LLM-as-a-judge approach with GPT-5.4, revealing slight-to-moderate alignment with our raters that improves with answer quality, and check the ranking against a panel including Gemini 3.5 Flash and Qwen3.5 397B. The results of our study display trade-offs between open-weight and frontier models, as well as LLM-human evaluation alignment with answer quality. Schedulater demonstrates the feasibility of integrating lightweight LLMs into university administrative workflows with structured retrieval.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CY" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-24T09:37:55Z</published>
+    <arxiv:comment>Extended version of a paper published in the proceedings of IEEE SmartEdu 2026 (2026 IEEE Smart World Congress), pp. 810-817. 12 pages, 4 figures, 7 tables. Benchmark and code: https://github.com/JAMNSoftware/jamn-rag-benchmark</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <arxiv:journal_ref>2026 IEEE Smart World Congress (SWC), pp. 810-817</arxiv:journal_ref>
+    <author>
+      <name>Mark Farinas</name>
+    </author>
+    <author>
+      <name>Alesandra Garcia</name>
+    </author>
+    <author>
+      <name>Maria Reyes</name>
+    </author>
+    <author>
+      <name>Jethro Nueva</name>
+    </author>
+    <author>
+      <name>Nawaf Qureshi</name>
+    </author>
+    <author>
+      <name>Mahmoud Elsaadany</name>
+    </author>
+    <author>
+      <name>Shokry Shamseldin</name>
+    </author>
+    <arxiv:doi>10.1109/SWC69865.2026.11763986</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/SWC69865.2026.11763986" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.31679v1</id>
+    <title>Rethinking Document Indexing for LLM-based Analysis</title>
+    <updated>2026-11-23T23:10:00Z</updated>
+    <link href="https://arxiv.org/abs/2611.31679v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.31679v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Documents such as clinical records, legal contracts, and scientific papers are increasingly analyzed with large language models (LLMs). The naïve approach of prompting the model with the full text for every question is slow, expensive, prone to hallucination on long inputs, and reuses no work across questions. Retrieval-augmented generation (RAG) systems build reusable state to address this, but they store it as embedded chunks: slicing text into fragments can lose the meaning that spans them, and the resulting index is tied to one embedding model, so it must be rebuilt whenever that model changes. Answering many questions over a large body of data without a full rescan, however, is not a new problem: it is the problem database indexes have been solving for decades, and we argue that this accumulated index design knowledge is waiting to be revisited for LLM access.
+  As a concrete starting point, we propose Periplus, a hierarchical plain-text index inspired by the classic B+ tree. It arranges a document into pages running from general summaries at the root to specific ones at the leaves, so that each level guides the search into the next. But it departs from the B+ tree in three ways suited to LLM access: content lives at every level, the pages are plain text rather than attribute values, and navigation follows the relevance of a page summary to the question rather than a key comparison. The structure itself is discovered per document by the LLM rather than hand-designed in advance. In a preliminary evaluation on narrative and contract corpora, Periplus comes within 0.1--0.9 percentage points of the strongest baseline's accuracy while consuming 70--72\% fewer total tokens. These early results are encouraging, and they offer only a glimpse of what index design can bring to LLM-based analysis.</summary>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-23T23:10:00Z</published>
+    <arxiv:comment>7 pages, 4 figures. Accepted at CIDR 2027</arxiv:comment>
+    <arxiv:primary_category term="cs.DB"/>
+    <author>
+      <name>Donna Pham</name>
+    </author>
+    <author>
+      <name>Zhongwei Xu</name>
+    </author>
+    <author>
+      <name>Siyuan Dong</name>
+    </author>
+    <author>
+      <name>Haotian Gong</name>
+    </author>
+    <author>
+      <name>Lin Ma</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.31656v1</id>
+    <title>BRAG: Bayesian Retrieval Augmented Generation</title>
+    <updated>2026-11-23T22:41:00Z</updated>
+    <link href="https://arxiv.org/abs/2611.31656v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.31656v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Retrieval-augmented generation (RAG) ranks memory chunks by semantic similarity to the query. Many methods improve on this by learning from feedback on what was retrieved, but each is a separate heuristic, with no account of when it is the right choice. We introduce BRAG, a generative model of retrieval with use. Each chunk generates the queries it answers from a mixture of von Mises-Fisher components anchored at its original embedding, and each chunk has a latent utility that drifts over time. The model gives the optimal inference, a closed-form filter that stores a few keys and two scalars per chunk and updates them online from the labels of a curator, and it frames retrieval as a control problem. It also shows when existing methods are optimal. Query averaging, Rocchio-style feedback and frequency reranking are special cases with fixed parameters, NUDGE is the case of one key per chunk with no dynamics, and LADER the limit of one key per past query. On two public long-term memory benchmarks, BRAG matches these methods on queries asked before, as expected, because when nothing changes over time the assumptions behind these special cases hold. On harder problems, where a new chunk makes an old one obsolete, BRAG outscores them. They all stay at plain-search level (Recall@5 0.67-0.71), while BRAG retrieves the new chunk 0.80-0.86 of the time. We also ran BRAG on three of NUDGE's seven text benchmarks, and it matches or beats NUDGE on all three. On nine months of a personal agent's memory (20,640 chunks), BRAG raises Recall@5 on held-out queries from 0.75 to 0.98 and Recall@1 from 0.44 to 0.97, with little change on chunks never queried.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-23T22:41:00Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Javier Movellan</name>
+    </author>
+    <author>
+      <name>Manjot Bilkhu</name>
+    </author>
+    <author>
+      <name>Young-mok Jung</name>
+    </author>
+    <author>
+      <name>Sirajul Salekin</name>
+    </author>
+    <author>
+      <name>Henry Tran</name>
+    </author>
+    <author>
+      <name>Zhao Huang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.31063v1</id>
+    <title>From Local Errors to System Failures: Modeling and Benchmarking Error Propagation in Multi-Agent LLM Systems</title>
+    <updated>2026-11-23T17:20:43Z</updated>
+    <link href="https://arxiv.org/abs/2611.31063v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.31063v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In multi-agent systems (MAS) built on large language models (LLMs), errors can propagate through intermediate messages and compromise final answers. However, outcome-based evaluation obscures how agents amplify, attenuate, or correct these errors. We propose Response-Aware Error Propagation among Agents (REPA), a structural model that connects measured local responses to system-level error propagation. REPA separately estimates input assembly and agent processing across multiple error channels, while theoretical analysis relates local modeling errors to endpoint prediction error. Experiments span three Qwen base models, six MAS workflows, and ten knowledge and reasoning settings in ErrPropBench-10. REPA achieves a mean condition-level Spearman correlation of 0.84 across base models, compared with 0.47 for direct regression. Controlled experiments also demonstrate its utility for targeted recovery. REPA-guided retrieval-augmented generation (RAG) improves accuracy over no retrieval by an average of 19 percentage points with 16% additional tokens. By linking local agent behavior to system susceptibility, REPA provides an interpretable foundation for studying error propagation and developing targeted optimization in MAS.</summary>
+    <category term="cs.MA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-23T17:20:43Z</published>
+    <arxiv:primary_category term="cs.MA"/>
+    <author>
+      <name>Wenlong Yu</name>
+    </author>
+    <author>
+      <name>Bingxu Lu</name>
+    </author>
+    <author>
+      <name>Qilong Wang</name>
+    </author>
+    <author>
+      <name>Qinghua Hu</name>
+    </author>
+    <author>
+      <name>Qianru Sun</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2611.31051v1</id>
+    <title>Automatic Occupational Coding through Retrieval-Augmented Generation</title>
+    <updated>2026-11-23T17:15:08Z</updated>
+    <link href="https://arxiv.org/abs/2611.31051v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.31051v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Annually 1.9 million deaths and 89.7 million disability-adjusted life years are caused by exposure to agents during work (e.g., welding fumes, silica dust, and noise pollution). To improve worker health, high-quality exposure assessments are crucial. Therefore, free-text job descriptions from large-scale occupational cohorts are manually standardized through occupational classifications and linked to hazardous exposures using Job Exposure Matrices (JEM). However, manual coding is slow, unreliable (i.e., 44-89% inter-coder reliability), and costly, due to i) short, ambiguous free-text job descriptions, ii) classifications containing hundreds to thousands of categories, and iii) the absence of gold standards. With 46%-79% accuracy, state-of-the-art automatic occupational coding tools achieve classification performance on human level. However, their performance drops to 17-26% on out-of-distribution datasets. Furthermore, their supervised architectures limit them to occupational classifications present in the training set. Consequently, JEM using other classifications are incompatible, leaving vital exposure-response associations unexplored. Our Retrieval-Augmented Generation framework, OPERAG, enables classification into any occupational classification without expert-labelled databases. It retrieves coding index information and combines this with Large Language Model-based classification. Validated on AsiaLymph's 36,062 real-world job descriptions, OPERAG achieved 42.6% occupational classification accuracy on the 4th coding level, substantially outperforming existing tools and approaching human coders' 51-56% inter-coder reliability. Using two JEM named ALOHA+ and SHOCK, 89.9-98.6% accuracy was achieved on exposure assessment. OPERAG approaches human-level, universal occupational classification, enabling efficient and effective large-scale exposure assessment to improve worker health.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-23T17:15:08Z</published>
+    <arxiv:comment>57 pages, 3 figures, 5 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Mathijs A. Langezaal</name>
+    </author>
+    <author>
+      <name>Egon L. van den Broek</name>
+    </author>
+    <author>
+      <name>Lukas P. A. Arts</name>
+    </author>
+    <author>
+      <name>Marcel Goldberg</name>
+    </author>
+    <author>
+      <name>Grégoire Rey</name>
+    </author>
+    <author>
+      <name>Melissa C. Friesen</name>
+    </author>
+    <author>
+      <name>Sarah J. Locke</name>
+    </author>
+    <author>
+      <name>Nathaniel Rothman</name>
+    </author>
+    <author>
+      <name>Qing Lan</name>
+    </author>
+    <author>
+      <name>Roel C. H. Vermeulen</name>
+    </author>
+    <author>
+      <name>Susan Peters</name>
+    </author>
+  </entry>
+</feed>

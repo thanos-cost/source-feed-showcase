@@ -1,0 +1,12 @@
+# Impeccable working files (mock-ups, interview answers, review captures, cache)
+.impeccable/mocks/
+.impeccable/questions/
+.impeccable/review/
+.impeccable/hook.cache.json
+
+# macOS
+.DS_Store
+
+# Node
+node_modules/
+dist/

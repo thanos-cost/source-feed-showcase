@@ -1,0 +1,514 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-29T01:40:48+00:00",
+  "title": "Design System: Source Feed",
+  "extensions": {
+    "colorMeta": {
+      "catalogue-red": {
+        "role": "primary",
+        "displayName": "Catalogue Red",
+        "canonical": "#B8342B",
+        "oklch": "oklch(52.4% 0.170 28.3)",
+        "tonalRamp": [
+          "#250000",
+          "#4D0001",
+          "#791813",
+          "#A83028",
+          "#D05549",
+          "#ED8275",
+          "#FFAEA1",
+          "#FFDACF"
+        ]
+      },
+      "oak": {
+        "role": "secondary",
+        "displayName": "Oak",
+        "canonical": "#3B2A1E",
+        "oklch": "oklch(30.1% 0.033 56.3)",
+        "tonalRamp": [
+          "#100905",
+          "#2D231B",
+          "#4D3F35",
+          "#6F5D51",
+          "#917E71",
+          "#B2A196",
+          "#D4C6BC",
+          "#F7ECE4"
+        ]
+      },
+      "oak-raised": {
+        "role": "secondary",
+        "displayName": "Raised Oak",
+        "canonical": "#4A3627",
+        "oklch": "oklch(35.1% 0.038 58.0)",
+        "tonalRamp": [
+          "#110904",
+          "#2E2219",
+          "#4E3E33",
+          "#715D4E",
+          "#937E6E",
+          "#B4A193",
+          "#D6C6BA",
+          "#F9ECE3"
+        ]
+      },
+      "oak-ink": {
+        "role": "secondary",
+        "displayName": "Rail Cream",
+        "canonical": "#EADBC8",
+        "oklch": "oklch(89.8% 0.030 73.9)",
+        "tonalRamp": [
+          "#0F0A05",
+          "#2B241B",
+          "#4A4034",
+          "#6B5F50",
+          "#8D8070",
+          "#AEA395",
+          "#D1C8BC",
+          "#F5EDE4"
+        ]
+      },
+      "oak-muted": {
+        "role": "secondary",
+        "displayName": "Rail Pencil",
+        "canonical": "#C2AB91",
+        "oklch": "oklch(75.4% 0.045 70.5)",
+        "tonalRamp": [
+          "#110903",
+          "#2E2316",
+          "#4E3F2D",
+          "#715D47",
+          "#937E68",
+          "#B4A28E",
+          "#D5C6B6",
+          "#F8ECDF"
+        ]
+      },
+      "buff-ground": {
+        "role": "neutral",
+        "displayName": "Buff Ground",
+        "canonical": "#EEE5D3",
+        "oklch": "oklch(92.4% 0.026 84.6)",
+        "tonalRamp": [
+          "#0E0B06",
+          "#29251C",
+          "#474136",
+          "#686052",
+          "#898172",
+          "#ABA497",
+          "#CEC9BD",
+          "#F2EEE5"
+        ]
+      },
+      "card-stock": {
+        "role": "neutral",
+        "displayName": "Card Stock",
+        "canonical": "#FFFDF7",
+        "oklch": "oklch(99.4% 0.008 91.5)",
+        "tonalRamp": [
+          "#0C0B09",
+          "#262522",
+          "#43423E",
+          "#63615C",
+          "#84827D",
+          "#A6A5A1",
+          "#CAC9C5",
+          "#EFEEEB"
+        ]
+      },
+      "card-stock-lit": {
+        "role": "neutral",
+        "displayName": "Lit Card Stock",
+        "canonical": "#FBF3E2",
+        "oklch": "oklch(96.6% 0.024 85.8)",
+        "tonalRamp": [
+          "#0D0B06",
+          "#28251D",
+          "#464137",
+          "#676153",
+          "#888274",
+          "#AAA498",
+          "#CEC9BE",
+          "#F2EEE6"
+        ]
+      },
+      "saved-wash": {
+        "role": "neutral",
+        "displayName": "Saved Wash",
+        "canonical": "#F3EADB",
+        "oklch": "oklch(94.0% 0.022 80.7)",
+        "tonalRamp": [
+          "#0E0B06",
+          "#29241D",
+          "#474138",
+          "#676054",
+          "#898175",
+          "#ABA499",
+          "#CEC8BF",
+          "#F2EEE6"
+        ]
+      },
+      "button-face": {
+        "role": "neutral",
+        "displayName": "Button Face",
+        "canonical": "#FFFFFF",
+        "oklch": "oklch(100.0% 0.000 89.9)",
+        "tonalRamp": [
+          "#0B0B0B",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#A5A5A5",
+          "#C9C9C9",
+          "#EEEEEE"
+        ]
+      },
+      "button-face-hover": {
+        "role": "neutral",
+        "displayName": "Button Face Hover",
+        "canonical": "#FFFBF2",
+        "oklch": "oklch(98.9% 0.013 86.8)",
+        "tonalRamp": [
+          "#0C0B08",
+          "#272521",
+          "#44423C",
+          "#64615A",
+          "#85827B",
+          "#A8A59E",
+          "#CBC9C3",
+          "#F0EEEA"
+        ]
+      },
+      "iron-ink": {
+        "role": "neutral",
+        "displayName": "Iron Ink",
+        "canonical": "#1F1A16",
+        "oklch": "oklch(22.2% 0.011 60.9)",
+        "tonalRamp": [
+          "#0D0B09",
+          "#282422",
+          "#45413D",
+          "#66605B",
+          "#87817C",
+          "#A9A4A0",
+          "#CDC8C5",
+          "#F1EEEB"
+        ]
+      },
+      "iron-ink-soft": {
+        "role": "neutral",
+        "displayName": "Soft Iron Ink",
+        "canonical": "#3A3029",
+        "oklch": "oklch(31.8% 0.019 57.0)",
+        "tonalRamp": [
+          "#0E0A08",
+          "#2A241F",
+          "#48403A",
+          "#695F58",
+          "#8B8078",
+          "#ADA39C",
+          "#D0C7C2",
+          "#F4EDE9"
+        ]
+      },
+      "pencil": {
+        "role": "neutral",
+        "displayName": "Pencil",
+        "canonical": "#6A5D4F",
+        "oklch": "oklch(48.7% 0.027 69.2)",
+        "tonalRamp": [
+          "#0F0A06",
+          "#2B241C",
+          "#4A4036",
+          "#6B5F52",
+          "#8D8072",
+          "#AEA397",
+          "#D1C7BD",
+          "#F5EDE5"
+        ]
+      },
+      "card-rule": {
+        "role": "neutral",
+        "displayName": "Card Rule",
+        "canonical": "#DDD0BB",
+        "oklch": "oklch(86.3% 0.032 79.9)",
+        "tonalRamp": [
+          "#0F0A05",
+          "#2A241A",
+          "#494133",
+          "#6A604F",
+          "#8C816F",
+          "#ADA494",
+          "#D0C8BB",
+          "#F4EEE3"
+        ]
+      },
+      "card-rule-faint": {
+        "role": "neutral",
+        "displayName": "Faint Card Rule",
+        "canonical": "#ECE3D2",
+        "oklch": "oklch(91.8% 0.025 83.4)",
+        "tonalRamp": [
+          "#0E0B06",
+          "#29241C",
+          "#474136",
+          "#686053",
+          "#898173",
+          "#ABA498",
+          "#CEC8BE",
+          "#F2EEE6"
+        ]
+      },
+      "brass-rule": {
+        "role": "neutral",
+        "displayName": "Brass Rule",
+        "canonical": "#B9A58C",
+        "oklch": "oklch(73.3% 0.042 73.3)",
+        "tonalRamp": [
+          "#100A03",
+          "#2D2316",
+          "#4D3F2F",
+          "#6F5E49",
+          "#917F69",
+          "#B2A28F",
+          "#D4C7B7",
+          "#F7EDE0"
+        ]
+      },
+      "button-rule-hover": {
+        "role": "neutral",
+        "displayName": "Button Rule Hover",
+        "canonical": "#C7B79E",
+        "oklch": "oklch(78.6% 0.039 79.0)",
+        "tonalRamp": [
+          "#0F0A03",
+          "#2C2417",
+          "#4B4030",
+          "#6C5F4A",
+          "#8E806A",
+          "#AFA390",
+          "#D2C8B8",
+          "#F6EDE1"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Page heading."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "End line heading; brand name at 700."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Card titles."
+      },
+      "title-strong": {
+        "displayName": "Title Strong",
+        "purpose": "Project name on a guide-card tab."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Two-line note, age column, end paragraph; max 68ch."
+      },
+      "body-panel": {
+        "displayName": "Panel Body",
+        "purpose": "Briefing text and status lines; max 72ch."
+      },
+      "meta": {
+        "displayName": "Meta",
+        "purpose": "Type · source, cards left, button labels, panel footer."
+      },
+      "small": {
+        "displayName": "Small",
+        "purpose": "Rail counts, keyboard legend, sample label."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Uppercase column-header labels and briefing section headings only."
+      },
+      "callno": {
+        "displayName": "Call Number",
+        "purpose": "Call numbers and score figures (Courier Prime)."
+      },
+      "stamp": {
+        "displayName": "Stamp",
+        "purpose": "Typed state stamps (Courier Prime, uppercase)."
+      }
+    },
+    "shadows": [
+      {
+        "name": "drawer-rest",
+        "value": "0 1px 2px rgba(59,42,30,.06)",
+        "purpose": "Under each drawer body only; the sole resting shadow."
+      },
+      {
+        "name": "card-focus-ring",
+        "value": "inset 0 0 0 2px #B8342B",
+        "purpose": "Keyboard focus on a card row, inside the lit wash. Red here sits outside the owner's three reserved uses; provisional."
+      }
+    ],
+    "motion": [
+      {
+        "name": "control-tint",
+        "value": "background-color .15s ease, border-color .15s ease",
+        "purpose": "Button hover; the only transition. Removed under prefers-reduced-motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "compact",
+        "value": "1100px"
+      },
+      {
+        "name": "narrow",
+        "value": "760px"
+      }
+    ],
+    "focus": {
+      "value": "outline: 2px solid #B8342B; outline-offset: 2px",
+      "note": "Shipped globally in catalogue red, outside the owner's three reserved red marks; provisional until the owner rules."
+    },
+    "fonts": {
+      "self-hosted": "design/assets/fonts",
+      "files": [
+        "Tinos 400/700 latin + latin-ext",
+        "Courier Prime 400 latin + latin-ext (700 present, unused)"
+      ]
+    }
+  },
+  "components": [
+    {
+      "name": "Reaction Button",
+      "kind": "button",
+      "refersTo": "button",
+      "description": "Up / Down reaction and Save; white face, hairline border, SVG line icon beside a word. Pressed Up/Down turns solid oak.",
+      "html": "<div style=\"display:flex;gap:6px\"><button class=\"ds-btn\" aria-pressed=\"true\"><svg viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path d=\"M5 7v7H2.5V7H5Zm0 0 3-5c1 0 1.8.8 1.6 1.8L9.2 6.5h3.6c.9 0 1.5.8 1.3 1.6l-1.2 4.8c-.2.6-.7 1.1-1.4 1.1H5\"/></svg>Up</button><button class=\"ds-btn\" aria-pressed=\"false\"><svg viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path d=\"M11 9V2h2.5v7H11Zm0 0-3 5c-1 0-1.8-.8-1.6-1.8l.4-2.7H3.2c-.9 0-1.5-.8-1.3-1.6l1.2-4.8C3.3 2.5 3.8 2 4.5 2H11\"/></svg>Down</button></div>",
+      "css": ":host{--oak:#3B2A1E;--oak-2:#4A3627;--oak-ink:#EADBC8;--oak-muted:#C2AB91;--ground:#EEE5D3;--card:#FFFDF7;--card-focus:#FBF3E2;--ink:#1F1A16;--ink-2:#3A3029;--muted:#6A5D4F;--red:#B8342B;--line:#DDD0BB;--line-2:#ECE3D2;--serif:Tinos,'Times New Roman',Times,serif;--mono:'Courier Prime','Courier New',monospace} .ds-btn{display:inline-flex;align-items:center;gap:5px;height:32px;padding:0 10px;border:1px solid var(--line);border-radius:4px;background:#fff;font-family:var(--serif);font-size:.875rem;color:var(--ink-2);cursor:pointer;transition:background-color .15s ease,border-color .15s ease} .ds-btn svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round} .ds-btn:hover{border-color:#C7B79E;background:#FFFBF2} .ds-btn:focus-visible{outline:2px solid var(--red);outline-offset:2px} .ds-btn[aria-pressed=true]{background:var(--oak);border-color:var(--oak);color:#fff} .ds-btn:disabled{opacity:.45;cursor:not-allowed}"
+    },
+    {
+      "name": "Save Button",
+      "kind": "button",
+      "refersTo": "button-save-pressed",
+      "description": "Save toggles to Saved: saved-wash face, oak border and label, bookmark filled oak.",
+      "html": "<div style=\"display:flex;gap:6px\"><button class=\"ds-btn ds-save\" aria-pressed=\"false\"><svg viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path d=\"M4 2h8v12l-4-3-4 3V2Z\"/></svg>Save</button><button class=\"ds-btn ds-save\" aria-pressed=\"true\"><svg viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path d=\"M4 2h8v12l-4-3-4 3V2Z\"/></svg>Saved</button></div>",
+      "css": ":host{--oak:#3B2A1E;--oak-2:#4A3627;--oak-ink:#EADBC8;--oak-muted:#C2AB91;--ground:#EEE5D3;--card:#FFFDF7;--card-focus:#FBF3E2;--ink:#1F1A16;--ink-2:#3A3029;--muted:#6A5D4F;--red:#B8342B;--line:#DDD0BB;--line-2:#ECE3D2;--serif:Tinos,'Times New Roman',Times,serif;--mono:'Courier Prime','Courier New',monospace} .ds-btn{display:inline-flex;align-items:center;gap:5px;height:32px;padding:0 10px;border:1px solid var(--line);border-radius:4px;background:#fff;font-family:var(--serif);font-size:.875rem;color:var(--ink-2);cursor:pointer;transition:background-color .15s ease,border-color .15s ease} .ds-btn svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round} .ds-btn:hover{border-color:#C7B79E;background:#FFFBF2} .ds-btn:focus-visible{outline:2px solid var(--red);outline-offset:2px} .ds-btn[aria-pressed=true]{background:var(--oak);border-color:var(--oak);color:#fff} .ds-btn:disabled{opacity:.45;cursor:not-allowed} .ds-save[aria-pressed=true]{background:#F3EADB;color:var(--oak);border-color:var(--oak)} .ds-save[aria-pressed=true] svg{fill:var(--oak)}"
+    },
+    {
+      "name": "Text Links",
+      "kind": "button",
+      "refersTo": "link-catalogue",
+      "description": "Underlined-word buttons: catalogue red for Read more / Show less only; quiet for Why shown; oak for Undo and Rewrite.",
+      "html": "<div style=\"display:flex;gap:18px\"><button class=\"ds-link\">Read more</button><button class=\"ds-link quiet\">Why shown</button><button class=\"ds-link oak\">Undo</button></div>",
+      "css": ":host{--oak:#3B2A1E;--oak-2:#4A3627;--oak-ink:#EADBC8;--oak-muted:#C2AB91;--ground:#EEE5D3;--card:#FFFDF7;--card-focus:#FBF3E2;--ink:#1F1A16;--ink-2:#3A3029;--muted:#6A5D4F;--red:#B8342B;--line:#DDD0BB;--line-2:#ECE3D2;--serif:Tinos,'Times New Roman',Times,serif;--mono:'Courier Prime','Courier New',monospace} .ds-link{background:none;border:0;padding:0;font-family:var(--serif);font-size:.9375rem;color:var(--red);text-decoration:underline;text-decoration-color:#D9B2A7;text-underline-offset:3px;cursor:pointer} .ds-link:hover{text-decoration-color:var(--red)} .ds-link:focus-visible{outline:2px solid var(--red);outline-offset:2px} .ds-link.quiet{color:var(--muted);text-decoration-color:var(--line)} .ds-link.oak{color:var(--oak);text-decoration-color:#B9A58C} .ds-link.oak:hover{text-decoration-color:var(--oak)}"
+    },
+    {
+      "name": "Rail",
+      "kind": "nav",
+      "refersTo": "rail",
+      "description": "Oak page selector: brand, Today / Saved / Sources / Profiles with counts, current page in a white wash.",
+      "html": "<aside class=\"ds-rail\"><div class=\"ds-brand\">Source Feed</div><nav><a href=\"#\" aria-current=\"page\">Today <span>14</span></a><a href=\"#\">Saved <span>8</span></a><a href=\"#\">Sources</a><a href=\"#\">Profiles</a></nav><p class=\"ds-when\"><strong>Sunday 29 November</strong>Next edition tomorrow, 07:30</p></aside>",
+      "css": ":host{--oak:#3B2A1E;--oak-2:#4A3627;--oak-ink:#EADBC8;--oak-muted:#C2AB91;--ground:#EEE5D3;--card:#FFFDF7;--card-focus:#FBF3E2;--ink:#1F1A16;--ink-2:#3A3029;--muted:#6A5D4F;--red:#B8342B;--line:#DDD0BB;--line-2:#ECE3D2;--serif:Tinos,'Times New Roman',Times,serif;--mono:'Courier Prime','Courier New',monospace} .ds-rail{width:232px;background:var(--oak);color:var(--oak-ink);padding:28px 18px 24px;display:flex;flex-direction:column;gap:28px;font-family:var(--serif)} .ds-brand{font-size:1.375rem;font-weight:700;color:#fff;padding:0 10px;letter-spacing:.005em} .ds-rail nav{display:flex;flex-direction:column;gap:2px} .ds-rail nav a{display:flex;justify-content:space-between;align-items:baseline;padding:9px 10px;border-radius:4px;text-decoration:none;font-size:1.0625rem;color:var(--oak-ink)} .ds-rail nav a:hover{background:var(--oak-2)} .ds-rail nav a:focus-visible{outline:2px solid var(--red);outline-offset:2px} .ds-rail nav a[aria-current=page]{background:rgba(255,255,255,.1);color:#fff;font-weight:700} .ds-rail nav span{font-size:.8125rem;color:var(--oak-muted);font-weight:400} .ds-when{margin:0;padding:0 10px;font-size:.875rem;line-height:1.5;color:var(--oak-muted)} .ds-when strong{display:block;color:var(--oak-ink);font-weight:400}"
+    },
+    {
+      "name": "Drawer with Card Row",
+      "kind": "card",
+      "refersTo": "card-row",
+      "description": "Guide-card tab, red-ruled column header and one catalogue card: call number, serif title, facts, note, links, age, your view.",
+      "html": "<section class=\"ds-drawer\"><div class=\"ds-tab\"><h2>SynthesisKB</h2><span>5 left</span></div><div class=\"ds-cards\"><div class=\"ds-cols\"><span>Call no.</span><span>Item</span><span>Age</span><span>Your view</span></div><article class=\"ds-card\" tabindex=\"0\"><div><span class=\"ds-callno\">SKB 118</span></div><div><h3 class=\"ds-title\"><a href=\"#\">Citation-faithful summarisation for personal knowledge bases</a></h3><p class=\"ds-facts\">Paper · arXiv</p><p class=\"ds-note\">Measures how often generated wiki pages cite the wrong source.</p><div class=\"ds-more\"><button class=\"ds-link\">Read more</button><button class=\"ds-link quiet\">Why shown</button></div></div><span class=\"ds-age\">2 days</span><div class=\"ds-view\"><button class=\"ds-btn\" aria-pressed=\"false\"><svg viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path d=\"M5 7v7H2.5V7H5Zm0 0 3-5c1 0 1.8.8 1.6 1.8L9.2 6.5h3.6c.9 0 1.5.8 1.3 1.6l-1.2 4.8c-.2.6-.7 1.1-1.4 1.1H5\"/></svg>Up</button><button class=\"ds-btn\" aria-pressed=\"false\"><svg viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path d=\"M11 9V2h2.5v7H11Zm0 0-3 5c-1 0-1.8-.8-1.6-1.8l.4-2.7H3.2c-.9 0-1.5-.8-1.3-1.6l1.2-4.8C3.3 2.5 3.8 2 4.5 2H11\"/></svg>Down</button></div></article></div></section>",
+      "css": ":host{--oak:#3B2A1E;--oak-2:#4A3627;--oak-ink:#EADBC8;--oak-muted:#C2AB91;--ground:#EEE5D3;--card:#FFFDF7;--card-focus:#FBF3E2;--ink:#1F1A16;--ink-2:#3A3029;--muted:#6A5D4F;--red:#B8342B;--line:#DDD0BB;--line-2:#ECE3D2;--serif:Tinos,'Times New Roman',Times,serif;--mono:'Courier Prime','Courier New',monospace} .ds-btn{display:inline-flex;align-items:center;gap:5px;height:32px;padding:0 10px;border:1px solid var(--line);border-radius:4px;background:#fff;font-family:var(--serif);font-size:.875rem;color:var(--ink-2);cursor:pointer;transition:background-color .15s ease,border-color .15s ease} .ds-btn svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round} .ds-btn:hover{border-color:#C7B79E;background:#FFFBF2} .ds-btn:focus-visible{outline:2px solid var(--red);outline-offset:2px} .ds-btn[aria-pressed=true]{background:var(--oak);border-color:var(--oak);color:#fff} .ds-btn:disabled{opacity:.45;cursor:not-allowed} .ds-link{background:none;border:0;padding:0;font-family:var(--serif);font-size:.9375rem;color:var(--red);text-decoration:underline;text-decoration-color:#D9B2A7;text-underline-offset:3px;cursor:pointer} .ds-link:hover{text-decoration-color:var(--red)} .ds-link:focus-visible{outline:2px solid var(--red);outline-offset:2px} .ds-link.quiet{color:var(--muted);text-decoration-color:var(--line)} .ds-link.oak{color:var(--oak);text-decoration-color:#B9A58C} .ds-link.oak:hover{text-decoration-color:var(--oak)} .ds-drawer{font-family:var(--serif);color:var(--ink)} .ds-tab{display:inline-flex;align-items:baseline;gap:12px;background:var(--card);border:1px solid var(--line);border-bottom:0;border-radius:8px 8px 0 0;padding:10px 20px 8px;position:relative;top:1px} .ds-tab h2{margin:0;font-size:1.1875rem;font-weight:700} .ds-tab span{font-size:.875rem;color:var(--muted)} .ds-cards{background:var(--card);border:1px solid var(--line);border-radius:0 6px 6px 6px;padding:4px 24px 6px;box-shadow:0 1px 2px rgba(59,42,30,.06);position:relative;z-index:0} .ds-cols,.ds-card{display:grid;grid-template-columns:96px minmax(0,1fr) 84px 180px;gap:0 24px} .ds-cols{font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);padding:12px 0 7px;border-bottom:2px solid var(--red)} .ds-card{padding:16px 0 15px;align-items:start;position:relative;outline:none} .ds-card:focus-visible::before{content:'';position:absolute;inset:0 -24px;background:var(--card-focus);box-shadow:inset 0 0 0 2px var(--red);z-index:-1} .ds-callno{font-family:var(--mono);font-size:.875rem;color:var(--red);display:block;padding-top:3px} .ds-title{margin:0;font-size:1.1875rem;line-height:1.3;font-weight:400;text-wrap:balance} .ds-title a{color:inherit;text-decoration:none} .ds-title a:hover{text-decoration:underline;text-decoration-color:#C9A99B;text-underline-offset:3px} .ds-facts{margin:3px 0 0;font-size:.875rem;color:var(--muted)} .ds-note{margin:7px 0 0;font-size:1rem;line-height:1.5;color:var(--ink-2);max-width:68ch} .ds-more{display:flex;gap:18px;margin-top:6px} .ds-age{font-size:1rem;color:var(--muted);padding-top:2px;font-variant-numeric:tabular-nums} .ds-view{display:flex;gap:6px;flex-wrap:wrap}"
+    },
+    {
+      "name": "Stamps",
+      "kind": "chip",
+      "refersTo": "stamp",
+      "description": "Typed state stamps filed under the call number after a reaction or save.",
+      "html": "<div style=\"display:flex;flex-direction:column;gap:3px\"><span class=\"ds-callno\">SSY 072</span><span class=\"ds-stamp\">UP · 29 NOV</span><span class=\"ds-stamp\">SAVED</span></div>",
+      "css": ":host{--oak:#3B2A1E;--oak-2:#4A3627;--oak-ink:#EADBC8;--oak-muted:#C2AB91;--ground:#EEE5D3;--card:#FFFDF7;--card-focus:#FBF3E2;--ink:#1F1A16;--ink-2:#3A3029;--muted:#6A5D4F;--red:#B8342B;--line:#DDD0BB;--line-2:#ECE3D2;--serif:Tinos,'Times New Roman',Times,serif;--mono:'Courier Prime','Courier New',monospace} .ds-stamp{font-family:var(--mono);font-size:.6875rem;letter-spacing:.06em;color:var(--oak);border:1px solid #B9A58C;border-radius:2px;padding:1px 4px;width:max-content;display:block} .ds-callno{font-family:var(--mono);font-size:.875rem;color:var(--red)}"
+    },
+    {
+      "name": "Briefing Panel",
+      "kind": "custom",
+      "refersTo": "panel",
+      "description": "In-place expandable briefing; shown here in the written state, with the none-state status line above it for comparison.",
+      "html": "<div class=\"ds-panel\"><p class=\"ds-status\">No briefing yet. One is written only when you ask. <span class=\"ds-cost\">About 1¢, from this month’s $5.00 limit.</span></p><div class=\"ds-actions\"><button class=\"ds-btn ds-write\">Write briefing</button></div></div><div class=\"ds-panel\"><h3>What it would solve</h3><p>A repeatable way to catch wiki pages that cite the wrong Source.</p><h3>Risks</h3><p>English-only test set; grading uses a model, so results can drift.</p><div class=\"ds-foot\"><span>Written on request by the small model · cost 1¢</span><button class=\"ds-link oak\">Rewrite with the stronger model · about 4¢</button></div></div>",
+      "css": ":host{--oak:#3B2A1E;--oak-2:#4A3627;--oak-ink:#EADBC8;--oak-muted:#C2AB91;--ground:#EEE5D3;--card:#FFFDF7;--card-focus:#FBF3E2;--ink:#1F1A16;--ink-2:#3A3029;--muted:#6A5D4F;--red:#B8342B;--line:#DDD0BB;--line-2:#ECE3D2;--serif:Tinos,'Times New Roman',Times,serif;--mono:'Courier Prime','Courier New',monospace} .ds-btn{display:inline-flex;align-items:center;gap:5px;height:32px;padding:0 10px;border:1px solid var(--line);border-radius:4px;background:#fff;font-family:var(--serif);font-size:.875rem;color:var(--ink-2);cursor:pointer;transition:background-color .15s ease,border-color .15s ease} .ds-btn svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round} .ds-btn:hover{border-color:#C7B79E;background:#FFFBF2} .ds-btn:focus-visible{outline:2px solid var(--red);outline-offset:2px} .ds-btn[aria-pressed=true]{background:var(--oak);border-color:var(--oak);color:#fff} .ds-btn:disabled{opacity:.45;cursor:not-allowed} .ds-link{background:none;border:0;padding:0;font-family:var(--serif);font-size:.9375rem;color:var(--red);text-decoration:underline;text-decoration-color:#D9B2A7;text-underline-offset:3px;cursor:pointer} .ds-link:hover{text-decoration-color:var(--red)} .ds-link:focus-visible{outline:2px solid var(--red);outline-offset:2px} .ds-link.quiet{color:var(--muted);text-decoration-color:var(--line)} .ds-link.oak{color:var(--oak);text-decoration-color:#B9A58C} .ds-link.oak:hover{text-decoration-color:var(--oak)} .ds-panel{font-family:var(--serif);margin-top:12px;padding:12px 0 2px;border-top:1px solid var(--line);max-width:72ch} .ds-status,.ds-panel p{margin:0;font-size:.9688rem;line-height:1.55;color:var(--ink-2)} .ds-cost{color:var(--muted)} .ds-actions{display:flex;gap:8px 16px;margin-top:10px} .ds-write{height:30px} .ds-panel h3{font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:400;margin:12px 0 3px} .ds-panel h3:first-child{margin-top:0} .ds-foot{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline;margin-top:14px;padding-top:10px;border-top:1px solid var(--line-2);font-size:.875rem;color:var(--muted)}"
+    },
+    {
+      "name": "End Line",
+      "kind": "custom",
+      "refersTo": "end-line",
+      "description": "The page close: 2px oak rule, regular-weight headline, Pencil paragraph.",
+      "html": "<footer class=\"ds-end\"><h2>That is everything for today.</h2><p>Each drawer holds up to five of the best finds and nothing more. The next edition arrives tomorrow at 07:30.</p></footer>",
+      "css": ":host{--oak:#3B2A1E;--oak-2:#4A3627;--oak-ink:#EADBC8;--oak-muted:#C2AB91;--ground:#EEE5D3;--card:#FFFDF7;--card-focus:#FBF3E2;--ink:#1F1A16;--ink-2:#3A3029;--muted:#6A5D4F;--red:#B8342B;--line:#DDD0BB;--line-2:#ECE3D2;--serif:Tinos,'Times New Roman',Times,serif;--mono:'Courier Prime','Courier New',monospace} .ds-end{font-family:var(--serif);border-top:2px solid var(--oak);padding-top:18px;max-width:68ch;color:var(--ink)} .ds-end h2{margin:0;font-size:1.375rem;font-weight:400} .ds-end p{margin:6px 0 0;color:var(--muted);line-height:1.5}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Card Catalogue",
+    "overview": "Each day's finds are filed as catalogue cards, one drawer per project, and the owner works each drawer card by card. The room is a library reading desk: an oak rail down the left edge, a warm buff ground, drawers of cream card stock, iron-black serif type, and one catalogue red that marks the ruled header line and the call number on every card. Everything readable is set in a Times-metric serif. A typewriter face appears only where the page carries data: call numbers, date stamps, key caps and score figures.\n\nThe density is that of a working index, not a magazine. Rows sit in fixed columns (call number, item, age, your view) so the eye runs down titles and ages without hunting, and the note opens in place below the subtitle instead of sending the reader away. Depth is almost nil: card stock sits on buff with a hairline border and a one-pixel shadow, the way a drawer sits in a cabinet. Reacting to a card fades it and files a small typed stamp under its call number; the drawer counts down to \"done\" and the page ends on a ruled closing line, because an edition is never padded.\n\nThe world refuses the category default of a neutral sans-serif feed list with thumbnails and a hover toolbar. The owner also refused a busy dashboard, gamification, a news-site look and a bland template. Light only for now: morning desk use in daylight; dark mode is unresolved, not ruled out.",
+    "keyCharacteristics": [
+      "Oak rail, buff ground, cream card stock, iron ink, one catalogue red.",
+      "Tinos (a Times New Roman metric match) for all reading text; Courier Prime only for data.",
+      "Fixed four-column card rows under a 2px red ruled header.",
+      "Guide-card tabs, staggered across drawers, name each project.",
+      "Hairline rules and small radii (2px to 8px); almost no shadow.",
+      "State is shown by fading and typed stamps, not by badges or colour fills."
+    ],
+    "rules": [
+      {
+        "name": "The Three Red Marks Rule",
+        "body": "Catalogue red marks the ruled header line, the call number and \"Read more\" / \"Show less\". Nothing else is red: not headings, not buttons, not errors, not counts. If a new page wants red for anything else, it is wrong.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Surface Rule",
+        "body": "Card stock on buff is the only surface pairing. Panels open inside the card on the same stock, separated by a hairline, never as a nested card.",
+        "section": "colors"
+      },
+      {
+        "name": "The Typewriter-for-Data Rule",
+        "body": "Courier Prime sets only data: call numbers, stamps, key caps and score figures. Prose, labels and controls are always Tinos.",
+        "section": "typography"
+      },
+      {
+        "name": "The Two Weights Rule",
+        "body": "Tinos is used at 400 and 700 only. Bold is for names (brand, project tab, current page, the score total, \"from an earlier day\"), never for emphasis inside prose. The page heading is regular weight.",
+        "section": "typography"
+      },
+      {
+        "name": "The Fixed Columns Rule",
+        "body": "Every list of items is a ruled table of cards with stable columns, headed by labels in small caps-style uppercase over the red rule. Ages and numbers align; titles never share a line with controls.",
+        "section": "layout"
+      },
+      {
+        "name": "The Filed-Flat Rule",
+        "body": "Nothing lifts on hover. Hover changes a border or a fill tone; it never adds a shadow, a scale or an offset.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** keep Catalogue Red (#B8342B) to the ruled header line, call numbers and \"Read more\" / \"Show less\".",
+      "**Do** set every readable word in Tinos at 400 or 700, and use Courier Prime only for call numbers, stamps, key caps and score figures.",
+      "**Do** lay any list of items out as card rows in fixed columns under a 2px red ruled header, with ages in tabular figures.",
+      "**Do** open notes, briefings and score breakdowns in place below the subtitle, inside the card, separated by a hairline.",
+      "**Do** show state by fading to Pencil and filing a typed stamp, and give every reaction an Undo.",
+      "**Do** name each drawer with a guide-card tab on card stock, staggered left, 33%, 66% at desktop width.",
+      "**Do** keep corners on the 2 / 3 / 4 / 6 / 8px ladder and borders at 1px hairlines.",
+      "**Do** state cost before any paid action and state \"Nothing was charged\" when one fails.",
+      "**Do** label sample content as sample content."
+    ],
+    "donts": [
+      "**Don't** use a sans-serif face anywhere, or a system display face in place of the self-hosted Tinos.",
+      "**Don't** build the category-default feed: neutral sans list rows, thumbnails, or a toolbar that appears on hover.",
+      "**Don't** add dashboard furniture, streaks, scores-as-rewards or other gamification; the owner refused both.",
+      "**Don't** colour headings, buttons, error messages or counts red.",
+      "**Don't** nest a card inside a card, or float a panel above the page; panels open on the same stock.",
+      "**Don't** add shadows beyond the drawer's 0 1px 2px hairline, or lift, scale or offset anything on hover.",
+      "**Don't** pad a drawer with weaker items to reach five; say why it is short in a drawer note.",
+      "**Don't** use icons without text labels, or icon fonts; icons are inline SVG line drawings beside a word."
+    ]
+  }
+}

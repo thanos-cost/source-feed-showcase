@@ -1,0 +1,5 @@
+Add a near-duplicate check on normalised titles
+Cache embeddings between runs
+Embed titles with bge-small on first run
+Store items in SQLite with a unique link
+Parse Atom and RSS 2.0 feeds

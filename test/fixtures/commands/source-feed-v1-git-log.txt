@@ -1,0 +1,15 @@
+Record final failed Jev acceptance and handoff
+Remove free text from research decision receipts
+Retain research candidate decision evidence
+Record unsuccessful second Jev acceptance cycle
+Fix ChatGPT native provider routing
+Fail closed on native usage accounting errors
+Cover prelaunch native diagnostic receipts
+Redact public CI paths and retain Feed assessment evidence
+Retain bounded native research failure diagnostics
+Record unsuccessful first Jev acceptance cycle
+Preserve unknown source evidence and verify restart recovery
+Recover feed dispositions and retire replaced sources
+Rebind pending feed projections to current project
+Cover shared Feed projection recovery and reader
+Preserve deferred shared Feed projections

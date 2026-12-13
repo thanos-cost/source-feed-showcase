@@ -1,0 +1,32 @@
+{
+  "name": "source-feed",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "build": "node scripts/build-web.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test --disable-warning=ExperimentalWarning --import ./test/support/no-network.ts \"test/**/*.test.ts\"",
+    "run-day": "node --disable-warning=ExperimentalWarning src/cli.ts run",
+    "install-model": "node --disable-warning=ExperimentalWarning src/cli.ts install-model",
+    "serve": "npm run build && node --disable-warning=ExperimentalWarning src/cli.ts serve"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.14.0",
+    "@huggingface/transformers": "^3.8.1",
+    "fast-xml-parser": "^5.12.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "esbuild": "^0.28.2",
+    "typescript": "^7.0.2"
+  }
+}

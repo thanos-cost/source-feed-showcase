@@ -1,0 +1,260 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/mEjYBOCHoWNC9RHbZvgUF4VcNlc</id>
+  <title>arXiv Query: search_query=(all:near-duplicate OR all:news OR all:article OR all:clustering OR all:embeddings OR all:feed OR all:reader)&amp;id_list=&amp;start=0&amp;max_results=10</title>
+  <updated>2026-11-29T02:57:09Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:near-duplicate+OR+(all:news+OR+(all:article+OR+(all:clustering+OR+(all:embeddings+OR+(all:feed+OR+all:reader)))))&amp;start=0&amp;max_results=10&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>821693</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2205.15298v4</id>
+    <title>Recognition of near-duplicate periodic patterns by continuous metrics with approximation guarantees</title>
+    <updated>2025-10-29T17:59:44Z</updated>
+    <link href="https://arxiv.org/abs/2205.15298v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2205.15298v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper rigorously solves the challenging problem of recognizing periodic patterns under rigid motion in Euclidean geometry. The 3-dimensional case is practically important for justifying the novelty of solid crystalline materials (periodic crystals) and for patenting medical drugs in a solid tablet form. Past descriptors based on finite subsets fail when a unit cell of a periodic pattern discontinuously changes under almost any perturbation of atoms, which is inevitable due to noise and atomic vibrations. The major problem is not only to find complete invariants (descriptors with no false negatives and no false positives for all periodic patterns) but to design efficient algorithms for distance metrics on these invariants that should continuously behave under noise. The proposed continuous metrics solve this problem in any Euclidean dimension and are algorithmically approximated with small error factors in times that are explicitly bounded in the size and complexity of a given pattern. The proved Lipschitz continuity allows us to confirm all near-duplicates filtered by simpler invariants in major databases of experimental and simulated crystals. This practical detection of noisy duplicates will stop the artificial generation of `new' materials from slight perturbations of known crystals. Several such duplicates are under investigation by five journals for data integrity.</summary>
+    <category term="math.MG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-05-30T17:59:04Z</published>
+    <arxiv:comment>This is the extended 54-page version of the paper published in the journal Pattern Recognition. The final version is maintained at https://kurlin.org/projects/periodic-geometry/near-duplicate-periodic-patterns.pdf</arxiv:comment>
+    <arxiv:primary_category term="math.MG"/>
+    <arxiv:journal_ref>Pattern Recognition, v.171, 112108 (2025)</arxiv:journal_ref>
+    <author>
+      <name>Olga Anosova</name>
+    </author>
+    <author>
+      <name>Daniel Widdowson</name>
+    </author>
+    <author>
+      <name>Vitaliy Kurlin</name>
+    </author>
+    <arxiv:doi>10.1016/j.patcog.2025.112108</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.patcog.2025.112108" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2205.15812v2</id>
+    <title>GateNLP-UShef at SemEval-2022 Task 8: Entity-Enriched Siamese Transformer for Multilingual News Article Similarity</title>
+    <updated>2022-06-29T14:28:37Z</updated>
+    <link href="https://arxiv.org/abs/2205.15812v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2205.15812v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper describes the second-placed system on the leaderboard of SemEval-2022 Task 8: Multilingual News Article Similarity. We propose an entity-enriched Siamese Transformer which computes news article similarity based on different sub-dimensions, such as the shared narrative, entities, location and time of the event discussed in the news article. Our system exploits a Siamese network architecture using a Transformer encoder to learn document-level representations for the purpose of capturing the narrative together with the auxiliary entity-based features extracted from the news articles. The intuition behind using all these features together is to capture the similarity between news articles at different granularity levels and to assess the extent to which different news outlets write about "the same events". Our experimental results and detailed ablation study demonstrate the effectiveness and the validity of our proposed method.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CY" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-05-31T14:11:45Z</published>
+    <arxiv:comment>Accepted at SemEval-2022 Task 8: Multilingual News Article Similarity (co-located with NAACL 2022)</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Iknoor Singh</name>
+    </author>
+    <author>
+      <name>Yue Li</name>
+    </author>
+    <author>
+      <name>Melissa Thong</name>
+    </author>
+    <author>
+      <name>Carolina Scarton</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2506.00277v1</id>
+    <title>Hierarchical Level-Wise News Article Clustering via Multilingual Matryoshka Embeddings</title>
+    <updated>2025-05-30T22:17:18Z</updated>
+    <link href="https://arxiv.org/abs/2506.00277v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2506.00277v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Contextual large language model embeddings are increasingly utilized for topic modeling and clustering. However, current methods often scale poorly, rely on opaque similarity metrics, and struggle in multilingual settings. In this work, we present a novel, scalable, interpretable, hierarchical, and multilingual approach to clustering news articles and social media data. To do this, we first train multilingual Matryoshka embeddings that can determine story similarity at varying levels of granularity based on which subset of the dimensions of the embeddings is examined. This embedding model achieves state-of-the-art performance on the SemEval 2022 Task 8 test dataset (Pearson $ρ$ = 0.816). Once trained, we develop an efficient hierarchical clustering algorithm that leverages the hierarchical nature of Matryoshka embeddings to identify unique news stories, narratives, and themes. We conclude by illustrating how our approach can identify and cluster stories, narratives, and overarching themes within real-world news datasets.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.SI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-05-30T22:17:18Z</published>
+    <arxiv:comment>Accepted to The 63rd Annual Meeting of the Association for Computational Linguistics (ACL 2025)</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Hans W. A. Hanley</name>
+    </author>
+    <author>
+      <name>Zakir Durumeric</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1505.06997v1</id>
+    <title>A new tool in nuclear physics: Nuclear lattice simulations</title>
+    <updated>2015-05-26T15:17:55Z</updated>
+    <link href="https://arxiv.org/abs/1505.06997v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1505.06997v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In the last years, chiral effective field theory has been successfully developed for and applied to systems with few nucleons. Here, I present a new approach for ab initio calculations of nuclei that combines these precise and systematic forces with Monte Carlo simulation techniques that allow for exact solutions of the nuclear A-body problem. A short introduction of this method is given and a few assorted results concerning the spectrum and structure of 12C and 16O are presented. The framework further allows one to study the properties of nuclei in worlds that have fundamental parameters different from the ones in Nature. This allows for a physics test of the anthropic principle by addressing the question how strongly the generation of the life-relevant elements depends on the light quark masses and the electromagnetic fine structure constant.</summary>
+    <category term="nucl-th" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="hep-lat" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="hep-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="nucl-ex" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2015-05-26T15:17:55Z</published>
+    <arxiv:comment>commissioned article for Nuclear Physics News</arxiv:comment>
+    <arxiv:primary_category term="nucl-th"/>
+    <arxiv:journal_ref>Nucl. Phys. News 24, No. 4 (2014) 11-15</arxiv:journal_ref>
+    <author>
+      <name>Ulf-G. Meißner</name>
+    </author>
+    <arxiv:doi>10.1080/10619127.2014.972167</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1080/10619127.2014.972167" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2309.06192v2</id>
+    <title>Improving and Evaluating the Detection of Fragmentation in News Recommendations with the Clustering of News Story Chains</title>
+    <updated>2023-09-18T13:05:08Z</updated>
+    <link href="https://arxiv.org/abs/2309.06192v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2309.06192v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>News recommender systems play an increasingly influential role in shaping information access within democratic societies. However, tailoring recommendations to users' specific interests can result in the divergence of information streams. Fragmented access to information poses challenges to the integrity of the public sphere, thereby influencing democracy and public discourse. The Fragmentation metric quantifies the degree of fragmentation of information streams in news recommendations. Accurate measurement of this metric requires the application of Natural Language Processing (NLP) to identify distinct news events, stories, or timelines. This paper presents an extensive investigation of various approaches for quantifying Fragmentation in news recommendations. These approaches are evaluated both intrinsically, by measuring performance on news story clustering, and extrinsically, by assessing the Fragmentation scores of different simulated news recommender scenarios. Our findings demonstrate that agglomerative hierarchical clustering coupled with SentenceBERT text representation is substantially better at detecting Fragmentation than earlier implementations. Additionally, the analysis of simulated scenarios yields valuable insights and recommendations for stakeholders concerning the measurement and interpretation of Fragmentation.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CY" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-09-12T13:01:20Z</published>
+    <arxiv:comment>Cite published version: Polimeno et. al., Improving and Evaluating the Detection of Fragmentation in News Recommendations with the Clustering of News Story Chains, NORMalize 2023: The First Workshop on the Normative Design and Evaluation of Recommender Systems, September 19, 2023, co-located with the ACM Conference on Recommender Systems 2023 (RecSys 2023), Singapore</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <arxiv:journal_ref>NORMalize 2023: The First Workshop on the Normative Design and Evaluation of Recommender Systems, September 19, 2023, co-located with the ACM Conference on Recommender Systems 2023 (RecSys 2023), Singapore</arxiv:journal_ref>
+    <author>
+      <name>Alessandra Polimeno</name>
+    </author>
+    <author>
+      <name>Myrthe Reuver</name>
+    </author>
+    <author>
+      <name>Sanne Vrijenhoek</name>
+    </author>
+    <author>
+      <name>Antske Fokkens</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2506.03310v1</id>
+    <title>The Reader is the Metric: How Textual Features and Reader Profiles Explain Conflicting Evaluations of AI Creative Writing</title>
+    <updated>2025-06-03T18:50:22Z</updated>
+    <link href="https://arxiv.org/abs/2506.03310v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2506.03310v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recent studies comparing AI-generated and human-authored literary texts have produced conflicting results: some suggest AI already surpasses human quality, while others argue it still falls short. We start from the hypothesis that such divergences can be largely explained by genuine differences in how readers interpret and value literature, rather than by an intrinsic quality of the texts evaluated. Using five public datasets (1,471 stories, 101 annotators including critics, students, and lay readers), we (i) extract 17 reference-less textual features (e.g., coherence, emotional variance, average sentence length...); (ii) model individual reader preferences, deriving feature importance vectors that reflect their textual priorities; and (iii) analyze these vectors in a shared "preference space". Reader vectors cluster into two profiles: 'surface-focused readers' (mainly non-experts), who prioritize readability and textual richness; and 'holistic readers' (mainly experts), who value thematic development, rhetorical variety, and sentiment dynamics. Our results quantitatively explain how measurements of literary quality are a function of how text features align with each reader's preferences. These findings advocate for reader-sensitive evaluation frameworks in the field of creative text generation.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.HC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-06-03T18:50:22Z</published>
+    <arxiv:comment>Camera-ready version, 14 pages, 3 figures. Accepted to Findings of the Association for Computational Linguistics (ACL) 2025. Code &amp; data: https://github.com/grmarco/the-reader-is-the-metric</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Guillermo Marco</name>
+    </author>
+    <author>
+      <name>Julio Gonzalo</name>
+    </author>
+    <author>
+      <name>Víctor Fresno</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1906.11126v2</id>
+    <title>On the Coherence of Fake News Articles</title>
+    <updated>2020-08-15T08:45:35Z</updated>
+    <link href="https://arxiv.org/abs/1906.11126v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1906.11126v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The generation and spread of fake news within new and online media sources is emerging as a phenomenon of high societal significance. Combating them using data-driven analytics has been attracting much recent scholarly interest. In this study, we analyze the textual coherence of fake news articles vis-a-vis legitimate ones. We develop three computational formulations of textual coherence drawing upon the state-of-the-art methods in natural language processing and data science. Two real-world datasets from widely different domains which have fake/legitimate article labellings are then analyzed with respect to textual coherence. We observe apparent differences in textual coherence across fake and legitimate news articles, with fake news articles consistently scoring lower on coherence as compared to legitimate news ones. While the relative coherence shortfall of fake news articles as compared to legitimate ones form the main observation from our study, we analyze several aspects of the differences and outline potential avenues of further inquiry.</summary>
+    <category term="cs.SI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-06-26T14:33:18Z</published>
+    <arxiv:comment>8th International Workshop on News Recommendation and Analytics (INRA 2020) held in conjunction with ECML PKDD 2020 Conference</arxiv:comment>
+    <arxiv:primary_category term="cs.SI"/>
+    <author>
+      <name>Iknoor Singh</name>
+    </author>
+    <author>
+      <name>Deepak P</name>
+    </author>
+    <author>
+      <name>Anoop K</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2205.04917v1</id>
+    <title>Rich Screen Reader Experiences for Accessible Data Visualization</title>
+    <updated>2022-05-10T14:20:17Z</updated>
+    <link href="https://arxiv.org/abs/2205.04917v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2205.04917v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Current web accessibility guidelines ask visualization designers to support screen readers via basic non-visual alternatives like textual descriptions and access to raw data tables. But charts do more than summarize data or reproduce tables; they afford interactive data exploration at varying levels of granularity -- from fine-grained datum-by-datum reading to skimming and surfacing high-level trends. In response to the lack of comparable non-visual affordances, we present a set of rich screen reader experiences for accessible data visualization and exploration. Through an iterative co-design process, we identify three key design dimensions for expressive screen reader accessibility: structure, or how chart entities should be organized for a screen reader to traverse; navigation, or the structural, spatial, and targeted operations a user might perform to step through the structure; and, description, or the semantic content, composition, and verbosity of the screen reader's narration. We operationalize these dimensions to prototype screen-reader-accessible visualizations that cover a diverse range of chart types and combinations of our design dimensions. We evaluate a subset of these prototypes in a mixed-methods study with 13 blind and low vision readers. Our findings demonstrate that these designs help users conceptualize data spatially, selectively attend to data of interest at different levels of granularity, and experience control and agency over their data analysis process. An accessible HTML version of this paper is available at: http://vis.csail.mit.edu/pubs/rich-screen-reader-vis-experiences.</summary>
+    <category term="cs.HC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-05-10T14:20:17Z</published>
+    <arxiv:comment>An accessible HTML version of this paper is available at: http://vis.csail.mit.edu/pubs/rich-screen-reader-vis-experiences</arxiv:comment>
+    <arxiv:primary_category term="cs.HC"/>
+    <arxiv:journal_ref>Computer Graphics Forum (Proc. EuroVis), 2022</arxiv:journal_ref>
+    <author>
+      <name>Jonathan Zong</name>
+    </author>
+    <author>
+      <name>Crystal Lee</name>
+    </author>
+    <author>
+      <name>Alan Lundgard</name>
+    </author>
+    <author>
+      <name>JiWoong Jang</name>
+    </author>
+    <author>
+      <name>Daniel Hajas</name>
+    </author>
+    <author>
+      <name>Arvind Satyanarayan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2108.12802v1</id>
+    <title>Interpretable Propaganda Detection in News Articles</title>
+    <updated>2021-08-29T09:57:01Z</updated>
+    <link href="https://arxiv.org/abs/2108.12802v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2108.12802v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Online users today are exposed to misleading and propagandistic news articles and media posts on a daily basis. To counter thus, a number of approaches have been designed aiming to achieve a healthier and safer online news and media consumption. Automatic systems are able to support humans in detecting such content; yet, a major impediment to their broad adoption is that besides being accurate, the decisions of such systems need also to be interpretable in order to be trusted and widely adopted by users. Since misleading and propagandistic content influences readers through the use of a number of deception techniques, we propose to detect and to show the use of such techniques as a way to offer interpretability. In particular, we define qualitatively descriptive features and we analyze their suitability for detecting deception techniques. We further show that our interpretable features can be easily combined with pre-trained language models, yielding state-of-the-art results.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-08-29T09:57:01Z</published>
+    <arxiv:comment>propaganda, propaganda techniques, disinformation, misinformation, fake news, explainability, interpretability</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <arxiv:journal_ref>RANLP-2021</arxiv:journal_ref>
+    <author>
+      <name>Seunghak Yu</name>
+    </author>
+    <author>
+      <name>Giovanni Da San Martino</name>
+    </author>
+    <author>
+      <name>Mitra Mohtarami</name>
+    </author>
+    <author>
+      <name>James Glass</name>
+    </author>
+    <author>
+      <name>Preslav Nakov</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/astro-ph/9910261v1</id>
+    <title>Cluster environments around quasars at 0.5 &lt; z &lt; 0.8</title>
+    <updated>1999-10-14T13:43:32Z</updated>
+    <link href="https://arxiv.org/abs/astro-ph/9910261v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/astro-ph/9910261v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  We have observed the galaxy environments around two complete samples of radio-loud (steep-spectrum) and radio-quiet quasars (RLQ and RQQ) at 0.5 &lt; z &lt; 0.8 that are matched in B-luminosity, and find that the environments of both quasar populations are pratically indistinguishable. A few objects are found in relatively rich clusters, but on average, they seem to prefer galaxy groups or cluster of approximatly Abell class 0.
+  By combining the RLQ sample with samples from the literature, we detect a weak, but significant, positive correlation between environmental richness and quasar radio luminosity. This may give us clues about what determines a quasar's radio luminosity.</summary>
+    <category term="astro-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>1999-10-14T13:43:32Z</published>
+    <arxiv:comment>2 pages, to appear in the proceedings of the Marseille IGRAP conference 1999, "Clustering at high redshift"</arxiv:comment>
+    <arxiv:primary_category term="astro-ph"/>
+    <arxiv:journal_ref>"Clustering at high redshift", ASP.Conf.Ser. 200, 57</arxiv:journal_ref>
+    <author>
+      <name>M. Wold</name>
+    </author>
+    <author>
+      <name>M. Lacy</name>
+    </author>
+    <author>
+      <name>P. B. Lilje</name>
+    </author>
+    <author>
+      <name>S. Serjeant</name>
+    </author>
+  </entry>
+</feed>

@@ -1,0 +1,108 @@
+{
+  "recordedAt": "2026-11-29T02:31:24.618Z",
+  "request": {
+    "objective": "Find benchmarks comparing small embedding models for speed and quality on a laptop CPU.",
+    "search_queries": [
+      "small sentence embedding models CPU benchmark"
+    ],
+    "mode": "fast",
+    "max_chars_total": 6000,
+    "advanced_settings": {
+      "max_results": 10
+    }
+  },
+  "reply": {
+    "search_id": "search_5d4c5197d03fb620335ca518ee423ea5",
+    "results": [
+      {
+        "url": "https://resources.criodo.com/tested/fastembed-benchmark",
+        "title": "FastEmbed vs Sentence-Transformers: CPU Test | Crio.Do Resources",
+        "publish_date": "2026-11-22",
+        "excerpts": [
+          "### Fast: documents per second, same model, same batch\n\nSciFact abstracts embedded per second (32 abstracts, one batch, median of 5 passes; the thin line spans the slowest and fastest pass). Longer is faster.\n\n3 threads\n\nSentence-Transformers 3\\.32 docs/s\n\nFastEmbed default 2\\.57 docs/s\n\nFastEmbed fp32 1\\.29 docs/s\n\n1 thread\n\nSentence-Transformers 1\\.58 docs/s\n\nFastEmbed default 0\\.87 docs/s\n\n...\n\n### Data parallelism\n\nWith `parallel=3` , FastEmbed starts 3 worker processes and gives each one a share of the batches. On 96 abstracts (batch 32, so one batch per worker), median of 5 runs: one process with 3 threads took 37.9 s (range 36.7-38.7), three processes with 1 thread each took 37.8 s (37.6-38.9), 0.3% less wall time.\n\n...\n\n|Check |Result |\n| --- | --- |\n|nDCG@10, FastEmbed default |0\\.8710 |\n|nDCG@10, Sentence-Transformers |0\\.8709 |\n|Difference (pass mark: 0.01 or less) |0\\.0001 |\n|Cosine between the two libraries' vectors, 500 abstracts: mean / lowest |0\\.999995 / 0.999988 |\n|Same top-10 documents per question (average overlap) |99\\.5% |\n|FastEmbed fp32 vs Sentence-Transformers, cosine on the 32 speed abstracts: mean / lowest |1\\.000000 / 1.000000 |"
+        ]
+      },
+      {
+        "url": "https://www.bigiron.cc/guides/embedding-throughput-across-cpu-igpu-and-dgpu-in-a-homelab",
+        "title": "Embedding Throughput Across CPU, iGPU, and dGPU in a Homelab - Big Iron",
+        "publish_date": "2026-09-23",
+        "excerpts": [
+          "Documents per second, nomic-embed-text-v1.5, 512-token chunks (a dash means that batch size wasn’t run on that tier):\n* Batch size | CPU, Ollama | CPU, PyTorch fp32 | GPU, Ollama | GPU, PyTorch fp16\n* 1 | 1.8 | 0.5 | 54.0 | 80.6\n* 4 | - | - | 58.5 | 99.0\n* 8 | 1.8 | 1.8 | 58.9 | 106.1\n* 16 | 1.7 | 2.1 | 59.0 | 112.7\n* 32 | 1.7 | 2.3 | 58.9 | 113.1\n* 64 | - | - | 58.9 | 112.8\nDocuments per second, BGE-base-en-v1.5, 512-token chunks:\n* Batch size | CPU, PyTorch fp32 | CPU, OpenVINO | GPU, PyTorch fp16\n* 1 | 1.0 | 5.2 | 109.4\n* 4 | - | - | 146.3\n* 8 | 2.4 | 4.1 | 159.3\n* 16 | 3.0 | 3.9 | 166.1"
+        ]
+      },
+      {
+        "url": "https://lilting.ch/en/articles/qwen3-embedding-qdrant-cpu-benchmark",
+        "title": "Qwen3-Embedding + Qdrant on CPU: 1.1s/query, 1.5-1.7GB RAM | lilting channel",
+        "publish_date": "2026-09-08",
+        "excerpts": [
+          "RSS climbed more after the first real inference than it did after just loading the model.\n\n|Point |RSS |\n| --- | --- |\n|Before import |19\\.2 MB |\n|After importing sentence\\_transformers |404\\.9 MB |\n|After model load |529\\.1 MB |\n|After first inference |1386\\.5 MB |\n|After 100-item batch |1695\\.0 MB |\n\n...\n\n|Item |Time |\n| --- | --- |\n|Model load (including first download) |193\\.50s |\n|First inference (including lazy init) |1\\.22s |\n|Warm, 1 item |1\\.114s |\n|Warm, 10-item batch (per item) |1\\.0753s |\n|Warm, 100-item batch (per item) |1\\.1789s |\n|Warm, 1 item ( `truncate_dim=256` ) |1\\.1208s |\n\n...\n\n|Rank |Score |\n| --- | --- |\n|1st |0\\.4762 |\n|2nd |0\\.4692 |\n|3rd |0\\.4667 |"
+        ]
+      },
+      {
+        "url": "https://treeru.com/en/blog/cpu-embedding-benchmark-tool",
+        "title": "CPU Embedding Benchmark: 8 CPUs Tested (16-core to 4-core), 6 ...",
+        "publish_date": "2026-02-10",
+        "excerpts": [
+          "* Workstation | 24C/32T | 725.6 | 86%\n* Mobile APU | 8C/16T | 489.2 | 58%\n* Desktop C | 8C/16T | 421.5 | 50%\n* Mini PC A | 12C/16T | 356.8 | 42%\n* Laptop | 6C/12T | 218.4 | 26%\n* Mini PC B | 4C/4T | 123.7 | 15%\nTop Speed\n847.3\nsent/s (16-core desktop)\nMax Gap\n6.85x\n16-core vs 4-core\n4-core mini PC for 1,000 sent\n8.1s\nPractically usable\nThe low-power mini PC is surprisingly capable\nEven the slowest 4-core mini PC processes 123.7 sentences per second . Embedding 1,000 sentences in about 8 seconds is perfectly practical for small-scale RAG systems, and at just 6W TDP, power costs are negligible."
+        ]
+      },
+      {
+        "url": "https://lilting.ch/articles/qwen3-embedding-qdrant-cpu-benchmark",
+        "title": "Qwen3-EmbeddingとQdrantのコストを測った | lilting channel",
+        "publish_date": "2026-09-08",
+        "excerpts": [
+          "使ったテキストは前回記事のJSON例と同程度の長さで、 topic ・ summary ・ entities をまとめた137文字の日本語テキストを使った。これでモデルロード前後のRSS（プロセスが実際に使用中の物理メモリ量）差分と、1件・10件・100件の埋め込み処理時間を測った。\nRSSはモデルロード後よりも、実際に1回推論を通したあとの方が大きく伸びた。\n* 時点 | RSS\n* インポート前 | 19.2 MB\n* sentence_transformersインポート後 | 404.9 MB\n* モデルロード後 | 529.1 MB\n* 初回推論後 | 1386.5 MB\n* 100件バッチ後 | 1695.0 MB\n処理時間は、初回ダウンロードを含むロードだけ回線待ちで長い。ウォームアップ後は1件でもバッチでも大差がなかった。\n* 項目 | 時間\n* モデルロード（初回ダウンロード込み） | 193.50s\n* 初回推論（遅延初期化込み） | 1.22s\n* ウォームアップ後、1件 | 1.114s\n* ウォームアップ後、10件バッチ（1件あたり） | 1.0753s\n* ウォームアップ後、100件バッチ（1件あたり） | 1.1789s"
+        ]
+      },
+      {
+        "url": "https://medium.com/@janschachtschabel/multilingual-embedding-models-in-2026-what-actually-works-on-cpu-d4bf3fe3d335",
+        "title": "Multilingual Embedding Models in 2026: What Actually Works on CPU",
+        "publish_date": "2026-07-01",
+        "excerpts": [
+          "The one chart that tells the whole story\n\nEverything below is nuance. This is the headline: quality on the vertical axis, speed on the horizontal (log scale, batch of 32, CPU only).\nPress enter or click to view image in full size\nQuality vs. Speed on CPU\nRead it like this: top-right is heaven (accurate and fast). The three teal dots parked on the right edge are static models, running at 8,000–11,000 sentences/second while the best transformers crawl along at 6–70 S/s on the same CPU. That’s not a typo — it’s roughly a 150× speed difference ."
+        ]
+      },
+      {
+        "url": "https://huggingface.co/blog/intel-fast-embedding",
+        "title": "CPU Optimized Embeddings with 🤗 Optimum Intel and fastRAG",
+        "publish_date": "2024-03-15",
+        "excerpts": [
+          "encode_text()\n\n Latency performance\n\nIn this evaluation, we aim to measure how fast the models respond. This is an example use case for encoding queries in RAG pipelines. In this evaluation we set the batch size to 1 and we measure latency of different document lengths.\nWe can see that the quantized model has the best latency overall, under 10 ms for the small and base models and <20 ms for the large model. Compared to the original model, the quantized model shows up to 4.5x speedup in latency.\nlatency Figure 1. Latency for BGE models."
+        ]
+      },
+      {
+        "url": "https://blog.getzep.com/text-embedding-latency-a-semi-scientific-look/",
+        "title": "A Survey of Embedding Models (and why you should look beyond OpenAI)",
+        "publish_date": "2023-06-14",
+        "excerpts": [
+          "The open-source models we selected are representative of model families that score high on the MTEB benchmarks and perform well on CPUs. There are many other models and you should experiment for your use case, using benchmarks as guidance, not gospel .\n* Model | Deployment Type | MTEB Retrieval Score\n* OpenAI text-embedding-ada-002 | API Service | 49.25\n* Google Vertex AI textembedding-gecko@001 | API Service | Unknown - introduced May 2023\n* sentence-transformers/gtr-t5-xl | Local CPU execution | 47.96\n* sentence-transformers/all-MiniLM-L12-v2 | Local CPU execution | 42.69"
+        ]
+      },
+      {
+        "url": "https://blog.vespa.ai/bge-embedding-models-in-vespa-using-bfloat16",
+        "title": "Representing BGE embedding models in Vespa using bfloat16  | Vespa Blog",
+        "publish_date": "2023-08-10",
+        "excerpts": [
+          "* Model | Dimensionality | Model params (M) | Accuracy Average (56 datasets) | Accuracy Retrieval (15 datasets)\n* bge-small-en | 384 | 33 | 62.11 | 51.82\n* bge-base-en | 768 | 110 | 63.36 | 53"
+        ]
+      },
+      {
+        "url": "https://sbert.net/docs/sentence_transformer/usage/efficiency.html",
+        "title": "Speeding up Inference — Sentence Transformers  documentation",
+        "publish_date": null,
+        "excerpts": [
+          "The CPU quality bars cover both tasks for MiniLM, BGE-base and mxbai-large, giving six ratios per backend. Quality evaluations use matching model artifacts on CPU or GPU, with OpenVINO and ONNX INT8 evaluated on CPU. The CPU `torch-fp16` and `torch-bf16` quality bars use GPU scores relative to matching GPU FP32 scores.\n\nFor llama.cpp in the GPU figure, quality is evaluated on MiniLM and BGE-base, while throughput also covers mxbai-large and BGE-M3. BGE-M3 Q4 is excluded because its embeddings failed the agreement check against FP32."
+        ]
+      }
+    ],
+    "warnings": null,
+    "usage": [
+      {
+        "name": "sku_search",
+        "count": 1
+      }
+    ],
+    "metadata": null,
+    "session_id": "session_5d4c5197d03fb620335ca518ee423ea5"
+  }
+}

@@ -1,0 +1,274 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/fhBX2jTxzCgl4HXWou8tHXPzgGQ</id>
+  <title>arXiv Query: search_query=(all:feed OR all:fetch OR all:timeout OR all:slow OR all:servers OR all:Node.js)&amp;id_list=&amp;start=0&amp;max_results=10</title>
+  <updated>2026-11-29T03:03:30Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:feed+OR+(all:fetch+OR+(all:timeout+OR+(all:slow+OR+(all:servers+OR+all:Node.js))))&amp;start=0&amp;max_results=10&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>70840</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/1607.00269v2</id>
+    <title>Does Your DNS Recursion Really Time Out as Intended? A Timeout Vulnerability of DNS Recursive Servers</title>
+    <updated>2017-02-14T02:54:21Z</updated>
+    <link href="https://arxiv.org/abs/1607.00269v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1607.00269v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Parallelization is featured by DNS recursive servers to do time-consuming recursions on behalf on clients. As common DNS configurations, recursive servers should allow a reasonable timeout for each recursion which may take as long as several seconds. However, it is proposed in this paper that recursion parallelization may be exploited by attackers to compromise the recursion timeout mechanism for the purpose of DoS or DDoS attacks. Attackers can have recursive servers drop early existing recursions in service by saturating recursion parallelization. The key of the proposed attack model is to reliably prolong service times for any attacking queries. As means of prolong service times, serval techniques are proposed to effectively avoiding cache hit and prolonging overall latency of external DNS lookups respectively. The impacts of saturated recursion parallelization on timeout are analytically provided. The testing on BIND servers demonstrates that with carefully crafted queries, an attacker can use a low or moderate level of query load to successfully overwhelm a target recursive server from serving the legitimate clients.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-06-30T18:36:22Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Zheng Wang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1002.1195v1</id>
+    <title>Stochastic Model Based Proxy Servers Architecture for VoD to Achieve Reduced Client Waiting Time</title>
+    <updated>2010-02-05T10:54:05Z</updated>
+    <link href="https://arxiv.org/abs/1002.1195v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1002.1195v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  In a video on demand system, the main video repository may be far away from the user and generally has limited streaming capacities. Since a high quality video's size is huge, it requires high bandwidth for streaming over the internet. In order to achieve a higher video hit ratio, reduced client waiting time, distributed server's architecture can be used, in which multiple local servers are placed close to clients and, based on their regional demands video contents are cached dynamically from the main server. As the cost of proxy server is decreasing and demand for reduced waiting time is increasing day by day, newer architectures are explored, innovative schemes are arrived at. In this paper we present novel 3 layer architecture, includes main multimedia server, a Tracker and Proxy servers. This architecture targets to optimize the client waiting time. We also propose an efficient prefix caching and load sharing algorithm at the proxy server to allocate the cache according to regional popularity of the video. The simulation results demonstrate that it achieves significantly lower client's waiting time, when compared to the other existing algorithms.</summary>
+    <category term="cs.MM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2010-02-05T10:54:05Z</published>
+    <arxiv:comment>International Journal of Computer Science Issues, IJCSI, Vol. 7, Issue 1, No. 3, January 2010, http://ijcsi.org/articles/Stochastic-Model-Based-Proxy-Servers-Architecture-for-VoD-to-Achieve-Reduced-Client-Waiting-Time.php</arxiv:comment>
+    <arxiv:primary_category term="cs.MM"/>
+    <arxiv:journal_ref>International Journal of Computer Science Issues, IJCSI, Vol. 7, Issue 1, No. 3, January 2010, http://ijcsi.org/articles/Stochastic-Model-Based-Proxy-Servers-Architecture-for-VoD-to-Achieve-Reduced-Client-Waiting-Time.php</arxiv:journal_ref>
+    <author>
+      <name>T. R. GopalaKrishnan Nair</name>
+    </author>
+    <author>
+      <name>M. Dakshayini</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2311.15382v1</id>
+    <title>Evaluating Multi-Global Server Architecture for Federated Learning</title>
+    <updated>2023-11-26T18:55:46Z</updated>
+    <link href="https://arxiv.org/abs/2311.15382v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2311.15382v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Federated learning (FL) with a single global server framework is currently a popular approach for training machine learning models on decentralized environment, such as mobile devices and edge devices. However, the centralized server architecture poses a risk as any challenge on the central/global server would result in the failure of the entire system. To minimize this risk, we propose a novel federated learning framework that leverages the deployment of multiple global servers. We posit that implementing multiple global servers in federated learning can enhance efficiency by capitalizing on local collaborations and aggregating knowledge, and the error tolerance in regard to communication failure in the single server framework would be handled. We therefore propose a novel framework that leverages the deployment of multiple global servers. We conducted a series of experiments using a dataset containing the event history of electric vehicle (EV) charging at numerous stations. We deployed a federated learning setup with multiple global servers and client servers, where each client-server strategically represented a different region and a global server was responsible for aggregating local updates from those devices. Our preliminary results of the global models demonstrate that the difference in performance attributed to multiple servers is less than 1%. While the hypothesis of enhanced model efficiency was not as expected, the rule for handling communication challenges added to the algorithm could resolve the error tolerance issue. Future research can focus on identifying specific uses for the deployment of multiple global servers.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-11-26T18:55:46Z</published>
+    <arxiv:comment>Key words: Federated Learning, Edge AI, Multiple global servers, EV energy consumption</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Asfia Kawnine</name>
+    </author>
+    <author>
+      <name>Hung Cao</name>
+    </author>
+    <author>
+      <name>Atah Nuh Mih</name>
+    </author>
+    <author>
+      <name>Monica Wachowicz</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1911.04078v3</id>
+    <title>Cost-Effective Data Feeds to Blockchains via Workload-Adaptive Data Replication</title>
+    <updated>2020-09-14T23:10:55Z</updated>
+    <link href="https://arxiv.org/abs/1911.04078v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1911.04078v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Feeding external data to a blockchain, a.k.a. data feed, is an essential task to enable blockchain interoperability and support emerging cross-domain applications, notably stablecoins. Given the data-intensive feeds in real life (e.g., high-frequency price updates) and the high cost in using blockchain, namely Gas, it is imperative to reduce the Gas cost of data feeds. Motivated by the constant-changing workloads in finance and other applications, this work focuses on designing a dynamic, workload-aware approach for cost effectiveness in Gas. This design space is understudied in the existing blockchain research which has so far focused on static data placement.
+  This work presents GRuB, a cost-effective data feed that dynamically replicates data between the blockchain and an off-chain cloud storage. GRuB's data replication is workload-adaptive by monitoring the current workload and making online decisions w.r.t. data replication. A series of online algorithms are proposed that achieve the bounded worst-case cost in blockchain's Gas. GRuB runs the decision-making components on the untrusted cloud off-chain for lower Gas costs, and employs a security protocol to authenticate the data transferred between the blockchain and cloud. The overall GRuB system can autonomously achieve low Gas costs with changing workloads.
+  We built a GRuB prototype functional with Ethereum and Google LevelDB, and supported real applications in stablecoins. Under real workloads collected from the Ethereum contract-call history and mixed workloads of YCSB, we systematically evaluate GRuB's cost which shows a saving of Gas by 10% ~ 74%, with comparison to the baselines of static data-placement.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-11-11T05:08:41Z</published>
+    <arxiv:comment>Blockchain storage replication, Data feed, GRuB, 20 pages, Middleware 2020</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Kai Li</name>
+    </author>
+    <author>
+      <name>Yuzhe Tang</name>
+    </author>
+    <author>
+      <name>Jiaqi Chen</name>
+    </author>
+    <author>
+      <name>Zhehu Yuan</name>
+    </author>
+    <author>
+      <name>Cheng Xu</name>
+    </author>
+    <author>
+      <name>Jianliang Xu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.15541v1</id>
+    <title>Fetch Me If You Can: A Comprehensive Analysis of Fetch Metadata</title>
+    <updated>2026-10-11T11:32:40Z</updated>
+    <link href="https://arxiv.org/abs/2610.15541v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.15541v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Effective server-side defenses against cross-site attacks depend on understanding the context in which browser requests are generated. However, servers often lack the information needed to distinguish legitimate requests from potentially malicious cross-site interactions. Fetch Metadata, a security mechanism introduced in 2019, addresses this limitation by adding a set of HTTP headers to outgoing browser requests. These headers provide servers with information about a request's context and provenance, enabling them to enforce request isolation policies accordingly. However, the extent of Fetch Metadata's real-world adoption and its interaction with existing security mechanisms remain largely unexplored. In this paper, we present the first large-scale measurement study of Fetch Metadata adoption. We analyze the top 1M websites in the Tranco list to detect deployments of Fetch Metadata isolation policies and identify custom policies used in the wild. We then examine how these policies address cross-site threats and assess their security coverage. Finally, we provide the first systematic comparison of Fetch Metadata with existing client-side security mechanisms, revealing security gaps that arise from differences between client-side and server-side enforcement.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-11T11:32:40Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Pedro Bernardo</name>
+    </author>
+    <author>
+      <name>Alex Ploner</name>
+    </author>
+    <author>
+      <name>Marco Squarcina</name>
+    </author>
+    <author>
+      <name>Mauro Tempesta</name>
+    </author>
+    <author>
+      <name>Matteo Maffei</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1704.07887v1</id>
+    <title>RootJS: Node.js Bindings for ROOT 6</title>
+    <updated>2017-03-28T15:09:19Z</updated>
+    <link href="https://arxiv.org/abs/1704.07887v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1704.07887v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present rootJS, an interface making it possible to seamlessly integrate ROOT 6 into applications written for Node.js, the JavaScript runtime platform increasingly commonly used to create high-performance Web applications. ROOT features can be called both directly from Node.js code and by JIT-compiling C++ macros. All rootJS methods are invoked asynchronously and support callback functions, allowing non-blocking operation of Node.js applications using them. Last but not least, our bindings have been designed to platform-independent and should therefore work on all systems supporting both ROOT 6 and Node.js.
+  Thanks to rootJS it is now possible to create ROOT-aware Web applications taking full advantage of the high performance and extensive capabilities of Node.js. Examples include platforms for the quality assurance of acquired, reconstructed or simulated data, book-keeping and e-log systems, and even Web browser-based data visualisation and analysis.</summary>
+    <category term="cs.OH" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-03-28T15:09:19Z</published>
+    <arxiv:comment>7 pages, 1 figure. To appear in the Proceedings of the 22nd International Conference on Computing in High Energy and Nuclear Physics (CHEP 2016)</arxiv:comment>
+    <arxiv:primary_category term="cs.OH"/>
+    <author>
+      <name>Theo Beffart</name>
+    </author>
+    <author>
+      <name>Maximilian Früh</name>
+    </author>
+    <author>
+      <name>Christoph Haas</name>
+    </author>
+    <author>
+      <name>Sachin Rajgopal</name>
+    </author>
+    <author>
+      <name>Jonas Schwabe</name>
+    </author>
+    <author>
+      <name>Christoph Wolff</name>
+    </author>
+    <author>
+      <name>Marek Szuba</name>
+    </author>
+    <arxiv:doi>10.1088/1742-6596/898/7/072028</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1088/1742-6596/898/7/072028" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2301.05097v1</id>
+    <title>Study of JavaScript Static Analysis Tools for Vulnerability Detection in Node.js Packages</title>
+    <updated>2023-01-12T15:55:01Z</updated>
+    <link href="https://arxiv.org/abs/2301.05097v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2301.05097v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>With the emergence of the Node.js ecosystem, JavaScript has become a widely-used programming language for implementing server-side web applications. In this paper, we present the first empirical study of static code analysis tools for detecting vulnerabilities in Node.js code. To conduct a comprehensive tool evaluation, we created the largest known curated dataset of Node.js code vulnerabilities. We characterized and annotated a set of 957 vulnerabilities by analyzing information contained in npm advisory reports. We tested nine different tools and found that many important vulnerabilities appearing in the OWASP Top-10 are not detected by any tool. The three best performing tools combined only detect up to 57.6% of all vulnerabilities in the dataset, but at a very low precision of 0.11%. Our curated dataset offers a new benchmark to help characterize existing Node.js code vulnerabilities and foster the development of better vulnerability detection tools for Node.js code.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-01-12T15:55:01Z</published>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Tiago Brito</name>
+    </author>
+    <author>
+      <name>Mafalda Ferreira</name>
+    </author>
+    <author>
+      <name>Miguel Monteiro</name>
+    </author>
+    <author>
+      <name>Pedro Lopes</name>
+    </author>
+    <author>
+      <name>Miguel Barros</name>
+    </author>
+    <author>
+      <name>José Fragoso Santos</name>
+    </author>
+    <author>
+      <name>Nuno Santos</name>
+    </author>
+    <arxiv:doi>10.1109/TR.2023.3286301</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/TR.2023.3286301" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2207.11171v2</id>
+    <title>Silent Spring: Prototype Pollution Leads to Remote Code Execution in Node.js</title>
+    <updated>2022-11-10T21:04:36Z</updated>
+    <link href="https://arxiv.org/abs/2207.11171v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2207.11171v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Prototype pollution is a dangerous vulnerability affecting prototype-based languages like JavaScript and the Node.js platform. It refers to the ability of an attacker to inject properties into an object's root prototype at runtime and subsequently trigger the execution of legitimate code gadgets that access these properties on the object's prototype, leading to attacks such as Denial of Service (DoS), privilege escalation, and Remote Code Execution (RCE). While there is anecdotal evidence that prototype pollution leads to RCE, current research does not tackle the challenge of gadget detection, thus only showing feasibility of DoS attacks, mainly against Node.js libraries.
+  In this paper, we set out to study the problem in a holistic way, from the detection of prototype pollution to detection of gadgets, with the ambitious goal of finding end-to-end exploits beyond DoS, in full-fledged Node.js applications. We build the first multi-staged framework that uses multi-label static taint analysis to identify prototype pollution in Node.js libraries and applications, as well as a hybrid approach to detect universal gadgets, notably, by analyzing the Node.js source code. We implement our framework on top of GitHub's static analysis framework CodeQL to find 11 universal gadgets in core Node.js APIs, leading to code execution. Furthermore, we use our methodology in a study of 15 popular Node.js applications to identify prototype pollutions and gadgets. We manually exploit eight RCE vulnerabilities in three high-profile applications such as NPM CLI, Parse Server, and Rocket.Chat. Our results provide alarming evidence that prototype pollution in combination with powerful universal gadgets lead to RCE in Node.js.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.PL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-07-22T16:16:28Z</published>
+    <arxiv:comment>USENIX Security'23</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Mikhail Shcherbakov</name>
+    </author>
+    <author>
+      <name>Musard Balliu</name>
+    </author>
+    <author>
+      <name>Cristian-Alexandru Staicu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2508.13750v2</id>
+    <title>NodeShield: Runtime Enforcement of Security-Enhanced SBOMs for Node.js</title>
+    <updated>2025-09-02T10:11:45Z</updated>
+    <link href="https://arxiv.org/abs/2508.13750v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2508.13750v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The software supply chain is an increasingly common attack vector for malicious actors. The Node.js ecosystem has been subject to a wide array of attacks, likely due to its size and prevalence. To counter such attacks, the research community and practitioners have proposed a range of static and dynamic mechanisms, including process- and language-level sandboxing, permission systems, and taint tracking. Drawing on valuable insight from these works, this paper studies a runtime protection mechanism for (the supply chain of) Node.js applications with the ambitious goals of compatibility, automation, minimal overhead, and policy conciseness.
+  Specifically, we design, implement and evaluate NodeShield, a protection mechanism for Node.js that enforces an application's dependency hierarchy and controls access to system resources at runtime. We leverage the up-and-coming SBOM standard as the source of truth for the dependency hierarchy of the application, thus preventing components from stealthily abusing undeclared components. We propose to enhance the SBOM with a notion of capabilities that represents a set of related system resources a component may access. Our proposed SBOM extension, the Capability Bill of Materials or CBOM, records the required capabilities of each component, providing valuable insight into the potential privileged behavior. NodeShield enforces the SBOM and CBOM at runtime via code outlining (as opposed to inlining) with no modifications to the original code or Node.js runtime, thus preventing unexpected, potentially malicious behavior. Our evaluation shows that NodeShield can prevent over 98% out of 67 known supply chain attacks while incurring minimal overhead on servers at less than 1ms per request. We achieve this while maintaining broad compatibility with vanilla Node.js and a concise policy language that consists of at most 7 entries per dependency.</summary>
+    <category term="cs.CR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-08-19T11:43:06Z</published>
+    <arxiv:comment>15 pages, 3 figures, 9 tables</arxiv:comment>
+    <arxiv:primary_category term="cs.CR"/>
+    <author>
+      <name>Eric Cornelissen</name>
+    </author>
+    <author>
+      <name>Musard Balliu</name>
+    </author>
+    <arxiv:doi>10.1145/3719027.3765136</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/3719027.3765136" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2607.22580v1</id>
+    <title>Optimality of a Threshold Policy for a Queueing System with One Fast Server and Two Identical Slow Servers</title>
+    <updated>2026-06-08T01:23:51Z</updated>
+    <link href="https://arxiv.org/abs/2607.22580v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.22580v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper studies the optimal control problem of a queueing system with three servers: one fast server and two identical slow servers. The two-server version of this problem, with one fast server and one slow server, was introduced by Lin and Kumar (1984), and the optimal policy has been shown to be of threshold type. However, generalizing this result beyond the two-server setting has been considered an open problem. In this paper, we resolve the first nontrivial case by proving that a threshold policy is optimal for the three-server system considered.
+  The core technical ideas in this paper are generated by GPT-5.5 Pro. We have included a short report describing the authors' interactions with GPT-5.5 Pro. The authors verified the proofs and rewrote the paper for better rigor, clarity, and exposition. In addition, three key lemmas have also been verified in Lean 4.</summary>
+    <category term="math.OC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.PF" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.PR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-06-08T01:23:51Z</published>
+    <arxiv:primary_category term="math.OC"/>
+    <author>
+      <name>Weina Wang</name>
+    </author>
+    <author>
+      <name>Taha Ameen</name>
+    </author>
+    <author>
+      <name>Yudong Chen</name>
+    </author>
+    <author>
+      <name>Yige Hong</name>
+    </author>
+    <author>
+      <name>Josh Nichols</name>
+    </author>
+    <author>
+      <name>Matthew Zurek</name>
+    </author>
+  </entry>
+</feed>

@@ -1,0 +1,274 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/b/pJDbwbYgNp5kX2JlZLnQ59dQs</id>
+  <title>arXiv Query: search_query=(all:SQLite OR all:FTS5 OR all:vector OR all:search OR all:new)&amp;id_list=&amp;start=0&amp;max_results=10</title>
+  <updated>2026-11-29T02:57:33Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:SQLite+OR+(all:FTS5+OR+(all:vector+OR+(all:search+OR+all:new)))&amp;start=0&amp;max_results=10&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>778654</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2608.24060v1</id>
+    <title>SQLite is Enough. Lexical, Semantic, and Hybrid Search with scrydb</title>
+    <updated>2026-08-25T04:42:54Z</updated>
+    <link href="https://arxiv.org/abs/2608.24060v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2608.24060v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This work introduces scrydb, a Python library that enables lexical, semantic, and hybrid search within SQLite. For lexical search, scrydb leverages SQLite's full-text search extension FTS5. Semantic search builds on sqlite-vec, a SQLite extension for vector search. Furthermore, the library allows users to rerank and fuse retrieval results to combine both lexical and semantic approaches, providing a lightweight solution for downstream tasks in information retrieval (IR) or agentic search. We evaluate scrydb on various IR benchmark datasets and demonstrate its effectiveness in text retrieval based on keyword matching, semantic similarity, and rank fusion. In addition, we provide insights into query latency and the trade-off between efficiency and effectiveness. scrydb is available under the MIT license.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-08-25T04:42:54Z</published>
+    <arxiv:comment>Software available at https://github.com/breuert/scrydb</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Timo Breuer</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2301.00073v2</id>
+    <title>Fluid Antenna System: New Insights on Outage Probability and Diversity Gain</title>
+    <updated>2023-05-11T16:27:51Z</updated>
+    <link href="https://arxiv.org/abs/2301.00073v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2301.00073v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>To enable innovative applications and services, both industry and academia are exploring new technologies for sixth generation (6G) communications. One of the promising candidates is fluid antenna system (FAS). Unlike existing systems, FAS is a novel communication technology where its antenna can freely change its position and shape within a given space. Compared to the traditional systems, this unique capability has the potential of providing higher diversity and interference-free communications. Nevertheless, the performance limits of FAS remain unclear as its system properties are difficult to analyze. To address this, we approximate the outage probability and diversity gain of FAS in closed-form expressions. We then propose a suboptimal FAS with $N^{*}$ ports, where a significant gain can be obtained over FAS with $N^{*}-1$ ports whilst FAS with $N^{*}+1$ ports only yields marginal improvement over the proposed suboptimal FAS. In this paper, we also provide analytical and simulation results to unfold the key factors that affect the performance of FAS. Limited to systems with one active radio frequency (RF)-chain, we show that the proposed suboptimal FAS outperforms single-antenna (SISO) system and selection combining (SC) system in terms of outage probability. Interestingly, when the given space is $\fracλ{2}$, the outage probability of the proposed suboptimal FAS with one active RF-chain achieves near to that of the maximal ratio combining (MRC) system with multiple active RF-chains.</summary>
+    <category term="cs.IT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-12-30T23:52:51Z</published>
+    <arxiv:comment>25 pages, 12 figures. Accepted by IEEE Transactions on Wireless Communications</arxiv:comment>
+    <arxiv:primary_category term="cs.IT"/>
+    <author>
+      <name>Wee Kiat New</name>
+    </author>
+    <author>
+      <name>Kai-Kit Wong</name>
+    </author>
+    <author>
+      <name>Hao Xu</name>
+    </author>
+    <author>
+      <name>Kin-Fai Tong</name>
+    </author>
+    <author>
+      <name>Chan-Byoung Chae</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2509.05750v1</id>
+    <title>Toward Efficient and Scalable Design of In-Memory Graph-Based Vector Search</title>
+    <updated>2025-09-06T15:43:36Z</updated>
+    <link href="https://arxiv.org/abs/2509.05750v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2509.05750v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Vector data is prevalent across business and scientific applications, and its popularity is growing with the proliferation of learned embeddings. Vector data collections often reach billions of vectors with thousands of dimensions, thus, increasing the complexity of their analysis. Vector search is the backbone of many critical analytical tasks, and graph-based methods have become the best choice for analytical tasks that do not require guarantees on the quality of the answers. Although several paradigms (seed selection, incremental insertion, neighborhood propagation, neighborhood diversification, and divide-and-conquer) have been employed to design in-memory graph-based vector search algorithms, a systematic comparison of the key algorithmic advances is still missing. We conduct an exhaustive experimental evaluation of twelve state-of-the-art methods on seven real data collections, with sizes up to 1 billion vectors. We share key insights about the strengths and limitations of these methods; e.g., the best approaches are typically based on incremental insertion and neighborhood diversification, and the choice of the base graph can hurt scalability. Finally, we discuss open research directions, such as the importance of devising more sophisticated data adaptive seed selection and diversification strategies.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.DS" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.PF" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-09-06T15:43:36Z</published>
+    <arxiv:comment>Presented at ICML 2025 VecDB Workshop; an extended version appeared in ACM SIGMOD 2025 ('Graph-Based Vector Search: An Experimental Evaluation of the State-of-the-Art')</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Ilias Azizi</name>
+    </author>
+    <author>
+      <name>Karima Echihab</name>
+    </author>
+    <author>
+      <name>Themis Palpanas</name>
+    </author>
+    <author>
+      <name>Vassilis Christophides</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.05991v1</id>
+    <title>A Case-Driven Multi-Agent Framework for E-Commerce Search Relevance</title>
+    <updated>2026-05-07T10:41:50Z</updated>
+    <link href="https://arxiv.org/abs/2605.05991v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.05991v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Relevance is a foundation of user experience in e-commerce search. We view relevance optimization as a closed-loop ecosystem involving multiple human roles: users who provide feedback, product managers who define standards, annotators who label data, algorithm engineers who optimize models, and evaluators who assess performance. Because improving relevance in practice means systematically resolving user-perceived bad cases, we ask a system-level question: can this ecosystem be reimagined by replacing its human roles with autonomous agents? To answer this question, we propose a case-driven multi-agent framework that automates the pipeline from bad-case identification to resolution. The framework instantiates an Annotator Agent for multi-turn annotation, an Optimizer Agent for autonomous bad-case analysis and resolution, and a User Agent that identifies bad cases through conversational interaction, together forming an autonomous and continually evolving system. To make the framework practical in production, we further adopt a harness-engineering paradigm and build a unified retrieval-and-ranking relevance model for efficient training, an instruction-following relevance model for real-time case resolution, Global Memory to reduce information asymmetry across agents, a Deep Search Agent to target underestimation failures, and an agent-based chatbot for human--agent collaboration. Extensive human evaluation shows that the framework performs relevance-related tasks effectively, improves annotation accuracy, and enables more timely and generalizable bad-case resolution, indicating a practical paradigm for industrial search relevance optimization.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-07T10:41:50Z</published>
+    <arxiv:comment>Tech Report</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Global E-Commerce Search Relevance Team</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1104.5355v1</id>
+    <title>A new efficient method for determining weighted power spectra: detection of low-frequency solar p-modes by analysis of BiSON data</title>
+    <updated>2011-04-28T10:54:03Z</updated>
+    <link href="https://arxiv.org/abs/1104.5355v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1104.5355v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present a new and highly efficient algorithm for computing a power spectrum made from evenly spaced data which combines the noise-reducing advantages of the weighted fit with the computational advantages of the Fast Fourier Transform (FFT). We apply this method to a 10-year data set of the solar p-mode oscillations obtained by the Birmingham Solar Oscillations Network (BiSON) and thereby uncover three new low-frequency modes. These are the l=2, n=5 and n=7 modes and the l=3, n=7 mode. In the case of the l=2, n=5 modes, this is believed to be the first such identification of this mode in the literature. The statistical weights needed for the method are derived from a combination of the real data and a sophisticated simulation of the instrument performance. Variations in the weights are due mainly to the differences in the noise characteristics of the various BiSON instruments, the change in those characteristics over time and the changing line-of-sight velocity between the stations and the Sun. It should be noted that a weighted data set will have a more time-dependent signal than an unweighted set and that, consequently, its frequency spectrum will be more susceptible to aliasing.</summary>
+    <category term="astro-ph.SR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2011-04-28T10:54:03Z</published>
+    <arxiv:comment>11 pages, 7 Figures, accepted for publication in MNRAS, Figure 6 had to be reduced in size to upload and so may be difficult to view on screen in .ps version</arxiv:comment>
+    <arxiv:primary_category term="astro-ph.SR"/>
+    <author>
+      <name>S. T. Fletcher</name>
+    </author>
+    <author>
+      <name>A. -M. Broomhall</name>
+    </author>
+    <author>
+      <name>W. J. Chaplin</name>
+    </author>
+    <author>
+      <name>Y. Elsworth</name>
+    </author>
+    <author>
+      <name>R. New</name>
+    </author>
+    <arxiv:doi>10.1111/j.1365-2966.2011.18779.x</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1111/j.1365-2966.2011.18779.x" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2003.01224v1</id>
+    <title>Photometry of Kuiper Belt Object (486958) Arrokoth from New Horizons LORRI</title>
+    <updated>2020-03-02T22:21:58Z</updated>
+    <link href="https://arxiv.org/abs/2003.01224v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2003.01224v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>On January 1st 2019, the New Horizons spacecraft flew by the classical Kuiper belt object (486958) Arrokoth (provisionally designated 2014 MU69), possibly the most primitive object ever explored by a spacecraft. The I/F of Arrokoth is analyzed and fit with a photometric function that is a linear combination of the Lommel-Seeliger (lunar) and Lambert photometric functions. Arrokoth has a geometric albedo of p_V = 0.21_(-0.04)^(+0.05) at a wavelength of 550 nm and ~0.24 at 610 nm. Arrokoth's geometric albedo is greater than the median but consistent with a distribution of cold classical Kuiper belt objects whose geometric albedos were determined by fitting a thermal model to radiometric observations. Thus, Arrokoth's geometric albedo adds to the orbital and spectral evidence that it is a cold classical Kuiper belt object. Maps of the normal reflectance and hemispherical albedo of Arrokoth are presented. The normal reflectance of Arrokoth's surface varies with location, ranging from ~0.10-0.40 at 610 nm with an approximately Gaussian distribution. Both Arrokoth's extrema dark and extrema bright surfaces are correlated to topographic depressions. Arrokoth has a bilobate shape and the two lobes have similar normal reflectance distributions: both are approximately Gaussian, peak at ~0.25 at 610 nm, and range from ~0.10-0.40, which is consistent with co-formation and co-evolution of the two lobes. The hemispherical albedo of Arrokoth varies substantially with both incidence angle and location, the average hemispherical albedo at 610 nm is 0.063 +/- 0.015. The Bond albedo of Arrokoth at 610 nm is 0.062 +/- 0.015.</summary>
+    <category term="astro-ph.EP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-03-02T22:21:58Z</published>
+    <arxiv:comment>In press in Icarus</arxiv:comment>
+    <arxiv:primary_category term="astro-ph.EP"/>
+    <author>
+      <name>Jason D. Hofgartner</name>
+    </author>
+    <author>
+      <name>Bonnie J. Buratti</name>
+    </author>
+    <author>
+      <name>Susan D. Benecchi</name>
+    </author>
+    <author>
+      <name>Ross A. Beyer</name>
+    </author>
+    <author>
+      <name>Andrew Cheng</name>
+    </author>
+    <author>
+      <name>James T. Keane</name>
+    </author>
+    <author>
+      <name>Tod R. Lauer</name>
+    </author>
+    <author>
+      <name>Catherine B. Olkin</name>
+    </author>
+    <author>
+      <name>Joel W. Parker</name>
+    </author>
+    <author>
+      <name>Kelsi N. Singer</name>
+    </author>
+    <author>
+      <name>John R. Spencer</name>
+    </author>
+    <author>
+      <name>S. Alan Stern</name>
+    </author>
+    <author>
+      <name>Anne J. Verbiscer</name>
+    </author>
+    <author>
+      <name>Harold A. Weaver</name>
+    </author>
+    <author>
+      <name>New Horizons Geology</name>
+    </author>
+    <author>
+      <name>Geophysics Team</name>
+    </author>
+    <author>
+      <name>New Horizons LORRI Team</name>
+    </author>
+    <arxiv:doi>10.1016/j.icarus.2020.113723</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.icarus.2020.113723" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2201.05940v1</id>
+    <title>High Resolution Search for KBO Binaries from New Horizons</title>
+    <updated>2022-01-16T00:54:03Z</updated>
+    <link href="https://arxiv.org/abs/2201.05940v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2201.05940v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Using the New Horizons LORRI camera, we searched for satellites near five Kuiper belt objects (KBOs): four cold classicals (CCs: 2011 JY31, 2014 OS393, 2014 PN70, 2011 HZ102) and one scattered disk object (SD: 2011 HK103). These objects were observed at distances of 0.092-0.290 au from the New Horizons spacecraft, achieving spatial resolutions of 136-430 km (resolution is ~2 camera pixels), much higher than possible from any other facilities. Here we report that CC 2011 JY31 is a binary system with roughly equal brightness components, CC 2014 OS393 is likely an equal brightness binary system, while the three other KBOs did not show any evidence of binarity. The 2011 JY31 binary has a semi-major axis of 198.6 +/- 2.9 km, an orbital inclination of 61.34 +/- 1.34 deg, and an orbital period of 1.940 +/- 0.002 d. The 2014 OS393 binary objects have an apparent separation of ~150 km, making 2011 JY31 and 2014 OS393 the tightest KBO binary systems ever resolved. Both 2011 HK103 and 2011 HZ102 were detected with SNR~10, and our observations rule out equal brightness binaries with separations larger than ~430 km and ~260 km, respectively. The spatial resolution for 2014 PN70 was ~200 km, but this object had SNR~2.5-3, which limited our ability to probe its binarity. The binary frequency for the CC binaries probed in our small survey (67%, not including 2014 PN70) is consistent with the high binary frequency suggested by larger surveys of CCs (Fraser et al. 2017, Noll et al. 2020) and recent planetesimal formation models (Nesvorny et al. 2021), but we extend the results to smaller orbit semi-major axes and smaller objects than previously possible.</summary>
+    <category term="astro-ph.EP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-01-16T00:54:03Z</published>
+    <arxiv:comment>30 pages, 15 figures</arxiv:comment>
+    <arxiv:primary_category term="astro-ph.EP"/>
+    <author>
+      <name>H. A. Weaver</name>
+    </author>
+    <author>
+      <name>S. B. Porter</name>
+    </author>
+    <author>
+      <name>J. R. Spencer</name>
+    </author>
+    <author>
+      <name>The New Horizons Science Team</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2408.17271v1</id>
+    <title>Equation identification for fluid flows via physics-informed neural networks</title>
+    <updated>2024-08-30T13:17:57Z</updated>
+    <link href="https://arxiv.org/abs/2408.17271v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2408.17271v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Scientific machine learning (SciML) methods such as physics-informed neural networks (PINNs) are used to estimate parameters of interest from governing equations and small quantities of data. However, there has been little work in assessing how well PINNs perform for inverse problems across wide ranges of governing equations across the mathematical sciences. We present a new and challenging benchmark problem for inverse PINNs based on a parametric sweep of the 2D Burgers' equation with rotational flow. We show that a novel strategy that alternates between first- and second-order optimization proves superior to typical first-order strategies for estimating parameters. In addition, we propose a novel data-driven method to characterize PINN effectiveness in the inverse setting. PINNs' physics-informed regularization enables them to leverage small quantities of data more efficiently than the data-driven baseline. However, both PINNs and the baseline can fail to recover parameters for highly inviscid flows, motivating the need for further development of PINN methods.</summary>
+    <category term="physics.flu-dyn" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-08-30T13:17:57Z</published>
+    <arxiv:comment>Published at ICML 2024 AI4Science: https://openreview.net/forum?id=XsvCLEYH3O</arxiv:comment>
+    <arxiv:primary_category term="physics.flu-dyn"/>
+    <author>
+      <name>Alexander New</name>
+    </author>
+    <author>
+      <name>Marisel Villafañe-Delgado</name>
+    </author>
+    <author>
+      <name>Charles Shugert</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1802.00061v6</id>
+    <title>Call-by-name Gradual Type Theory</title>
+    <updated>2020-01-29T19:50:44Z</updated>
+    <link href="https://arxiv.org/abs/1802.00061v6" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1802.00061v6" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We present gradual type theory, a logic and type theory for call-by-name gradual typing. We define the central constructions of gradual typing (the dynamic type, type casts and type error) in a novel way, by universal properties relative to new judgments for gradual type and term dynamism, which were developed in blame calculi and to state the "gradual guarantee" theorem of gradual typing. Combined with the ordinary extensionality ($η$) principles that type theory provides, we show that most of the standard operational behavior of casts is uniquely determined by the gradual guarantee. This provides a semantic justification for the definitions of casts, and shows that non-standard definitions of casts must violate these principles. Our type theory is the internal language of a certain class of preorder categories called equipments. We give a general construction of an equipment interpreting gradual type theory from a 2-category representing non-gradual types and programs, which is a semantic analogue of Findler and Felleisen's definitions of contracts, and use it to build some concrete domain-theoretic models of gradual typing.</summary>
+    <category term="cs.PL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-01-31T20:48:35Z</published>
+    <arxiv:primary_category term="cs.PL"/>
+    <arxiv:journal_ref>Logical Methods in Computer Science, Volume 16, Issue 1 (January 31, 2020) lmcs:5154</arxiv:journal_ref>
+    <author>
+      <name>Max S. New</name>
+    </author>
+    <author>
+      <name>Daniel R. Licata</name>
+    </author>
+    <arxiv:doi>10.23638/LMCS-16(1:7)2020</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.23638/LMCS-16(1:7)2020" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1812.01848v2</id>
+    <title>A note on free vector balleans</title>
+    <updated>2019-01-01T10:55:37Z</updated>
+    <link href="https://arxiv.org/abs/1812.01848v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1812.01848v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A vector balleans is a vector space over $\mathbb{R}$ endowed with a coarse structure in such a way that the vector operations are coarse mappings. We prove that, for every ballean $(X, \mathcal{E})$, there exists the unique free vector ballean $\mathbb{V}(X, \mathcal{E})$ and describe the coarse structure of $\mathbb{V}(X, \mathcal{E})$. It is shown that normality of $\mathbb{V}(X, \mathcal{E})$ is equivalent to metrizability of $(X, \mathcal{E})$.</summary>
+    <category term="math.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-12-05T08:14:54Z</published>
+    <arxiv:comment>coarse structure, ballean, vector ballean, free vector ballean</arxiv:comment>
+    <arxiv:primary_category term="math.GN"/>
+    <author>
+      <name>Igor Protasov</name>
+    </author>
+    <author>
+      <name>Ksenia Protasova</name>
+    </author>
+  </entry>
+</feed>

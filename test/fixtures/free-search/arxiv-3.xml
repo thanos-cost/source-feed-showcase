@@ -1,0 +1,258 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/RildsOfbflyxL3FkV90vwhba5Ms</id>
+  <title>arXiv Query: search_query=(all:small OR all:sentence OR all:embedding OR all:models OR all:CPU OR all:benchmark)&amp;id_list=&amp;start=0&amp;max_results=10</title>
+  <updated>2026-11-29T02:57:20Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:small+OR+(all:sentence+OR+(all:embedding+OR+(all:models+OR+(all:CPU+OR+all:benchmark))))&amp;start=0&amp;max_results=10&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>1526147</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2505.22202v2</id>
+    <title>Latent Reasoning via Sentence Embedding Prediction</title>
+    <updated>2025-10-11T06:55:53Z</updated>
+    <link href="https://arxiv.org/abs/2505.22202v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2505.22202v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Autoregressive language models (LMs) generate one token at a time, yet human reasoning operates over higher-level abstractions - sentences, propositions, and concepts. This contrast raises a central question- Can LMs likewise learn to reason over structured semantic units rather than raw token sequences? In this work, we investigate whether pretrained LMs can be lifted into such abstract reasoning spaces by building on their learned representations. We present a framework that adapts a pretrained token-level LM to operate in sentence space by autoregressively predicting continuous embeddings of next sentences. We explore two embedding paradigms inspired by classical representation learning: 1) semantic embeddings, learned via autoencoding to preserve surface meaning; and 2) contextual embeddings, trained via next-sentence prediction to encode anticipatory structure. We evaluate both under two inference regimes: Discretized, which decodes each predicted embedding into text before re-encoding; and Continuous, which reasons entirely in embedding space for improved efficiency. Across four domains - mathematics, logic, commonsense, and planning - contextual embeddings under continuous inference show competitive performance with Chain-of-Thought (CoT) while reducing inference-time FLOPs on average by half. We also present early signs of scalability and modular adaptation. Finally, to visualize latent trajectories, we introduce SentenceLens, a diagnostic tool that decodes intermediate model states into interpretable sentences. Together, our results indicate that pretrained LMs can effectively transition to abstract, structured reasoning within latent embedding spaces.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-05-28T10:28:35Z</published>
+    <arxiv:comment>Previously titled "Let's Predict Sentence by Sentence"; Presented @ COLM RAM 2 Workshop (Oral)</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Hyeonbin Hwang</name>
+    </author>
+    <author>
+      <name>Byeongguk Jeon</name>
+    </author>
+    <author>
+      <name>Seungone Kim</name>
+    </author>
+    <author>
+      <name>Jiyeon Kim</name>
+    </author>
+    <author>
+      <name>Hoyeon Chang</name>
+    </author>
+    <author>
+      <name>Sohee Yang</name>
+    </author>
+    <author>
+      <name>Seungpil Won</name>
+    </author>
+    <author>
+      <name>Dohaeng Lee</name>
+    </author>
+    <author>
+      <name>Youbin Ahn</name>
+    </author>
+    <author>
+      <name>Minjoon Seo</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2507.21500v1</id>
+    <title>VN-MTEB: Vietnamese Massive Text Embedding Benchmark</title>
+    <updated>2025-07-29T04:48:55Z</updated>
+    <link href="https://arxiv.org/abs/2507.21500v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2507.21500v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Vietnam ranks among the top countries in terms of both internet traffic and online toxicity. As a result, implementing embedding models for recommendation and content control duties in applications is crucial. However, a lack of large-scale test datasets, both in volume and task diversity, makes it tricky for scientists to effectively evaluate AI models before deploying them in real-world, large-scale projects. To solve this important problem, we introduce a Vietnamese benchmark, VN-MTEB for embedding models, which we created by translating a large number of English samples from the Massive Text Embedding Benchmark using our new automated framework. We leverage the strengths of large language models (LLMs) and cutting-edge embedding models to conduct translation and filtering processes to retain high-quality samples, guaranteeing a natural flow of language and semantic fidelity while preserving named entity recognition (NER) and code snippets. Our comprehensive benchmark consists of 41 datasets from six tasks specifically designed for Vietnamese text embeddings. In our analysis, we find that bigger and more complex models using Rotary Positional Embedding outperform those using Absolute Positional Embedding in embedding tasks. Datasets are available at HuggingFace: https://huggingface.co/collections/GreenNode/vn-mteb-68871433f0f7573b8e1a6686</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-07-29T04:48:55Z</published>
+    <arxiv:comment>19 pages (including reference, appendix) 41 datasets from 6 tasks (retrieval, classification, pair-classification, clustering, rerank, sts) 7 figures, 16 tables, benchmark 18 text embedding models</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Loc Pham</name>
+    </author>
+    <author>
+      <name>Tung Luu</name>
+    </author>
+    <author>
+      <name>Thu Vo</name>
+    </author>
+    <author>
+      <name>Minh Nguyen</name>
+    </author>
+    <author>
+      <name>Viet Hoang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2508.15478v2</id>
+    <title>SLM-Bench: A Comprehensive Benchmark of Small Language Models on Environmental Impacts--Extended Version</title>
+    <updated>2025-09-04T11:23:22Z</updated>
+    <link href="https://arxiv.org/abs/2508.15478v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2508.15478v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Small Language Models (SLMs) offer computational efficiency and accessibility, yet a systematic evaluation of their performance and environmental impact remains lacking. We introduce SLM-Bench, the first benchmark specifically designed to assess SLMs across multiple dimensions, including accuracy, computational efficiency, and sustainability metrics. SLM-Bench evaluates 15 SLMs on 9 NLP tasks using 23 datasets spanning 14 domains. The evaluation is conducted on 4 hardware configurations, providing a rigorous comparison of their effectiveness. Unlike prior benchmarks, SLM-Bench quantifies 11 metrics across correctness, computation, and consumption, enabling a holistic assessment of efficiency trade-offs. Our evaluation considers controlled hardware conditions, ensuring fair comparisons across models. We develop an open-source benchmarking pipeline with standardized evaluation protocols to facilitate reproducibility and further research. Our findings highlight the diverse trade-offs among SLMs, where some models excel in accuracy while others achieve superior energy efficiency. SLM-Bench sets a new standard for SLM evaluation, bridging the gap between resource efficiency and real-world applicability.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CY" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.PF" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-08-21T11:56:05Z</published>
+    <arxiv:comment>24 pages. An extended version of "SLM-Bench: A Comprehensive Benchmark of Small Language Models on Environmental Impacts" accepted at EMNLP 2025</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Nghiem Thanh Pham</name>
+    </author>
+    <author>
+      <name>Tung Kieu</name>
+    </author>
+    <author>
+      <name>Duc-Manh Nguyen</name>
+    </author>
+    <author>
+      <name>Son Ha Xuan</name>
+    </author>
+    <author>
+      <name>Nghia Duong-Trung</name>
+    </author>
+    <author>
+      <name>Danh Le-Phuoc</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2505.00014v1</id>
+    <title>Manifold-Constrained Sentence Embeddings via Triplet Loss: Projecting Semantics onto Spheres, Tori, and Möbius Strips</title>
+    <updated>2025-04-22T19:20:53Z</updated>
+    <link href="https://arxiv.org/abs/2505.00014v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2505.00014v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recent advances in representation learning have emphasized the role of embedding geometry in capturing semantic structure. Traditional sentence embeddings typically reside in unconstrained Euclidean spaces, which may limit their ability to reflect complex relationships in language. In this work, we introduce a novel framework that constrains sentence embeddings to lie on continuous manifolds -- specifically the unit sphere, torus, and Möbius strip -- using triplet loss as the core training objective. By enforcing differential geometric constraints on the output space, our approach encourages the learning of embeddings that are both discriminative and topologically structured.
+  We evaluate our method on benchmark datasets (AG News and MBTI) and compare it to classical baselines including TF-IDF, Word2Vec, and unconstrained Keras-derived embeddings. Our results demonstrate that manifold-constrained embeddings, particularly those projected onto spheres and Möbius strips, significantly outperform traditional approaches in both clustering quality (Silhouette Score) and classification performance (Accuracy). These findings highlight the value of embedding in manifold space -- where topological structure complements semantic separation -- offering a new and mathematically grounded direction for geometric representation learning in NLP.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-04-22T19:20:53Z</published>
+    <arxiv:comment>10 pages, 6 figures. Code available at https://github.com/vinitchavan/manifold-embedding-nlp</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Vinit K. Chavan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2208.02402v2</id>
+    <title>Fusing Sentence Embeddings Into LSTM-based Autoregressive Language Models</title>
+    <updated>2022-08-05T05:26:13Z</updated>
+    <link href="https://arxiv.org/abs/2208.02402v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2208.02402v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Although masked language models are highly performant and widely adopted by NLP practitioners, they can not be easily used for autoregressive language modelling (next word prediction and sequence probability estimation). We present an LSTM-based autoregressive language model which uses prefix embeddings (from a pretrained masked language model) via fusion (e.g. concatenation) to obtain a richer context representation for language modelling. We find that fusion helps reliably in lowering the perplexity (16.74 $\rightarrow$ 15.80), which is even preserved after a transfer to a dataset from a different domain than the training data. We also evaluate the best-performing fusion model by correlating its next word surprisal estimates with human reading times. Contradicting our expectation, and despite the improvement in perplexity overall, the correlation remains the same as for the baseline model. Lastly, while we focus on language models pre-trained on text as the sources for the fusion, our approach can be possibly extended to fuse any information represented as a fixed-size vector into an auto-regressive language model. These include e.g. sentence external information retrieved for a knowledge base or representations of multi-modal encoders.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-08-04T02:13:03Z</published>
+    <arxiv:comment>Submitted to PBML. Code &amp; experiment repository: https://github.com/zouharvi/sentence-embd-fusion</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Vilém Zouhar</name>
+    </author>
+    <author>
+      <name>Marius Mosbach</name>
+    </author>
+    <author>
+      <name>Dietrich Klakow</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2409.06857v9</id>
+    <title>What is the Role of Small Models in the LLM Era: A Survey</title>
+    <updated>2026-09-21T09:04:48Z</updated>
+    <link href="https://arxiv.org/abs/2409.06857v9" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2409.06857v9" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large Language Models (LLMs) have demonstrated remarkable capabilities in various reasoning tasks, which leads to the development of increasingly large models. However, scaling up model sizes results in significantly higher computational costs and energy consumption, which makes these models impractical for academic researchers and businesses with limited resources. At the same time, Small Models (SMs) are frequently used in practical settings, although their significance is currently underestimated. This raises important questions about the role of small models in the era of LLMs, a topic that has received limited attention in prior surveys. In this work, we systematically examine the relationship between LLMs and SMs from two key perspectives: Collaboration and Competition (or Complementarity). We hope this survey provides valuable insights for practitioners, fostering a deeper understanding of the contribution of small models and promoting more efficient use of computational resources.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-09-10T20:45:43Z</published>
+    <arxiv:comment>a survey paper of small models</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Lihu Chen</name>
+    </author>
+    <author>
+      <name>Gaël Varoquaux</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/q-bio/0312029v1</id>
+    <title>Plausible models for propagation of the SARS virus</title>
+    <updated>2003-12-19T07:49:30Z</updated>
+    <link href="https://arxiv.org/abs/q-bio/0312029v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/q-bio/0312029v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  Using daily infection data for Hong Kong we explore the validity of a variety of models of disease propagation when applied to the SARS epidemic. Surrogate data methods show that simple random models are insufficient and that the standard epidemic susceptible-infected-removed model does not fully account for the underlying variability in the observed data. As an alternative, we consider a more complex small world network model and show that such a structure can be applied to reliably produce simulations quantitative similar to the true data. The small world network model not only captures the apparently random fluctuation in the reported data, but can also reproduces mini-outbreaks such as those caused by so-called ``super-spreaders'' and in the Hong Kong housing estate Amoy Gardens.</summary>
+    <category term="q-bio.PE" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2003-12-19T07:49:30Z</published>
+    <arxiv:primary_category term="q-bio.PE"/>
+    <author>
+      <name>Michael Small</name>
+    </author>
+    <author>
+      <name>Pengliang Shi</name>
+    </author>
+    <author>
+      <name>Chi Kong Tse</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1908.05161v3</id>
+    <title>Scalable Attentive Sentence-Pair Modeling via Distilled Sentence Embedding</title>
+    <updated>2019-11-21T06:38:18Z</updated>
+    <link href="https://arxiv.org/abs/1908.05161v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1908.05161v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recent state-of-the-art natural language understanding models, such as BERT and XLNet, score a pair of sentences (A and B) using multiple cross-attention operations - a process in which each word in sentence A attends to all words in sentence B and vice versa. As a result, computing the similarity between a query sentence and a set of candidate sentences, requires the propagation of all query-candidate sentence-pairs throughout a stack of cross-attention layers. This exhaustive process becomes computationally prohibitive when the number of candidate sentences is large. In contrast, sentence embedding techniques learn a sentence-to-vector mapping and compute the similarity between the sentence vectors via simple elementary operations. In this paper, we introduce Distilled Sentence Embedding (DSE) - a model that is based on knowledge distillation from cross-attentive models, focusing on sentence-pair tasks. The outline of DSE is as follows: Given a cross-attentive teacher model (e.g. a fine-tuned BERT), we train a sentence embedding based student model to reconstruct the sentence-pair scores obtained by the teacher model. We empirically demonstrate the effectiveness of DSE on five GLUE sentence-pair tasks. DSE significantly outperforms several ELMO variants and other sentence embedding methods, while accelerating computation of the query-candidate sentence-pairs similarities by several orders of magnitude, with an average relative degradation of 4.6% compared to BERT. Furthermore, we show that DSE produces sentence embeddings that reach state-of-the-art performance on universal sentence representation benchmarks. Our code is made publicly available at https://github.com/microsoft/Distilled-Sentence-Embedding.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-08-14T15:06:48Z</published>
+    <arxiv:comment>In Proceedings of AAAI 2020</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Oren Barkan</name>
+    </author>
+    <author>
+      <name>Noam Razin</name>
+    </author>
+    <author>
+      <name>Itzik Malkiel</name>
+    </author>
+    <author>
+      <name>Ori Katz</name>
+    </author>
+    <author>
+      <name>Avi Caciularu</name>
+    </author>
+    <author>
+      <name>Noam Koenigstein</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2302.08387v2</id>
+    <title>LEALLA: Learning Lightweight Language-agnostic Sentence Embeddings with Knowledge Distillation</title>
+    <updated>2023-12-26T08:11:37Z</updated>
+    <link href="https://arxiv.org/abs/2302.08387v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2302.08387v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large-scale language-agnostic sentence embedding models such as LaBSE (Feng et al., 2022) obtain state-of-the-art performance for parallel sentence alignment. However, these large-scale models can suffer from inference speed and computation overhead. This study systematically explores learning language-agnostic sentence embeddings with lightweight models. We demonstrate that a thin-deep encoder can construct robust low-dimensional sentence embeddings for 109 languages. With our proposed distillation methods, we achieve further improvements by incorporating knowledge from a teacher model. Empirical results on Tatoeba, United Nations, and BUCC show the effectiveness of our lightweight models. We release our lightweight language-agnostic sentence embedding models LEALLA on TensorFlow Hub.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-02-16T16:05:34Z</published>
+    <arxiv:comment>EACL 2023 main conference; LEALLA models: https://www.kaggle.com/models/google/lealla (modified url in v2 of this paper)</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Zhuoyuan Mao</name>
+    </author>
+    <author>
+      <name>Tetsuji Nakagawa</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2607.05571v1</id>
+    <title>CSTutorBench: Benchmarking Small Language Models as Tutors for Block-Based Programming</title>
+    <updated>2026-07-06T19:15:07Z</updated>
+    <link href="https://arxiv.org/abs/2607.05571v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.05571v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language models are increasingly explored as AI tutors, yet deploying them in K-12 settings raises concerns around privacy, cost, and reliance on proprietary models. Small language models (SLMs) offer a promising alternative, but selecting the right model for a specific educational context remains difficult, particularly when the target domain, such as block-based programming, is largely absent from model training data. We introduce CSTutorBench, a benchmark for evaluating language models as CS tutors in VEX VR, a block-based robotics environment. The benchmark comprises 17 scenario-based questions scored against a pedagogical rubric grounded in established tutoring and feedback research, with a human-in-the-loop LLM-as-judge pipeline for evaluation. Preliminary findings across 11 models (4B-120B parameters) reveal that models perform well on surface-level criteria such as vocabulary and tone but struggle with deeper pedagogical behaviors, particularly avoiding answer leakage and engaging with student debugging histories. In our sample, model family and instruction-tuning approach appear to be better predictors of tutoring quality than parameter count alone, though the small number of models limits the strength of this conclusion. A targeted prompt revision grounded in recent educational prompt engineering research improved scores for 10 of 11 models. These results underscore the value of context-specific, pedagogically grounded benchmarks for SLM selection in educational deployment.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.HC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-07-06T19:15:07Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <arxiv:journal_ref>SLM4ED'26: The 1st Workshop of Small Language Models for Education (SLM4ED). AIED 2026. Seoul, Republic of Korea</arxiv:journal_ref>
+    <author>
+      <name>H. Chad Lane</name>
+    </author>
+    <author>
+      <name>Bryson Kageler</name>
+    </author>
+  </entry>
+</feed>

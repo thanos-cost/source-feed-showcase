@@ -1,0 +1,252 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/Z5kL7sJyWDOEtP1Az6sOVtrlPjc</id>
+  <title>arXiv Query: search_query=(all:RSS OR all:reader OR all:semantic OR all:ranking OR all:local OR all:embeddings)&amp;id_list=&amp;start=0&amp;max_results=10</title>
+  <updated>2026-11-29T02:57:25Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:RSS+OR+(all:reader+OR+(all:semantic+OR+(all:ranking+OR+(all:local+OR+all:embeddings))))&amp;start=0&amp;max_results=10&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>572998</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/1809.09924v4</id>
+    <title>Hierarchy-based Image Embeddings for Semantic Image Retrieval</title>
+    <updated>2019-03-19T15:13:18Z</updated>
+    <link href="https://arxiv.org/abs/1809.09924v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1809.09924v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Deep neural networks trained for classification have been found to learn powerful image representations, which are also often used for other tasks such as comparing images w.r.t. their visual similarity. However, visual similarity does not imply semantic similarity. In order to learn semantically discriminative features, we propose to map images onto class embeddings whose pair-wise dot products correspond to a measure of semantic similarity between classes. Such an embedding does not only improve image retrieval results, but could also facilitate integrating semantics for other tasks, e.g., novelty detection or few-shot learning. We introduce a deterministic algorithm for computing the class centroids directly based on prior world-knowledge encoded in a hierarchy of classes such as WordNet. Experiments on CIFAR-100, NABirds, and ImageNet show that our learned semantic image embeddings improve the semantic consistency of image retrieval results by a large margin.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-09-26T11:58:19Z</published>
+    <arxiv:comment>Accepted at WACV 2019. Source code: https://github.com/cvjena/semantic-embeddings</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <arxiv:journal_ref>2019 IEEE Winter Conference on Applications of Computer Vision (WACV), Waikoloa Village, HI, USA, 2019, pp. 638-647</arxiv:journal_ref>
+    <author>
+      <name>Björn Barz</name>
+    </author>
+    <author>
+      <name>Joachim Denzler</name>
+    </author>
+    <arxiv:doi>10.1109/WACV.2019.00073</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/WACV.2019.00073" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1911.08743v1</id>
+    <title>SemanticZ at SemEval-2016 Task 3: Ranking Relevant Answers in Community Question Answering Using Semantic Similarity Based on Fine-tuned Word Embeddings</title>
+    <updated>2019-11-20T07:16:16Z</updated>
+    <link href="https://arxiv.org/abs/1911.08743v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1911.08743v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We describe our system for finding good answers in a community forum, as defined in SemEval-2016, Task 3 on Community Question Answering. Our approach relies on several semantic similarity features based on fine-tuned word embeddings and topics similarities. In the main Subtask C, our primary submission was ranked third, with a MAP of 51.68 and accuracy of 69.94. In Subtask A, our primary submission was also third, with MAP of 77.58 and accuracy of 73.39.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-11-20T07:16:16Z</published>
+    <arxiv:comment>community question answering, semantic similarity</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <arxiv:journal_ref>SemEval-2016</arxiv:journal_ref>
+    <author>
+      <name>Todor Mihaylov</name>
+    </author>
+    <author>
+      <name>Preslav Nakov</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2306.04335v3</id>
+    <title>Semantic web technologies in sensor-based personal health monitoring systems: A systematic mapping study</title>
+    <updated>2025-09-20T11:42:31Z</updated>
+    <link href="https://arxiv.org/abs/2306.04335v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2306.04335v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In recent years, there has been an increased focus on early detection, prevention, and prediction of diseases. This, together with advances in sensor technology and the Internet of Things, has led to accelerated efforts in the development of personal health monitoring systems. This study analyses the state of the art in the use of Semantic Web technologies in sensor-based personal health monitoring systems. Using a systematic approach, a total of 48 systems are selected as representative of the current state of the art. We critically analyse the extent to which the selected systems address seven key challenges: interoperability, situation detection, situation prediction, decision support, context awareness, explainability, and uncertainty handling. We discuss the role and limitations of Semantic Web technologies in managing each challenge. We then conduct a quality assessment of the selected systems based on the data and devices used, system and components development, rigour of evaluation, and accessibility of research outputs. Finally, we propose a reference architecture to provide guidance for the design and development of new systems. This study provides a comprehensive mapping of the field, identifies inadequacies in the state of the art, and provides recommendations for future research.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-06-07T11:02:35Z</published>
+    <arxiv:comment>Under review at the Semantic Web Journal (SWJ)</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <arxiv:journal_ref>Semantic Web Volume 17, Issue 3 (2026)</arxiv:journal_ref>
+    <author>
+      <name>Mbithe Nzomo</name>
+    </author>
+    <author>
+      <name>Deshendran Moodley</name>
+    </author>
+    <arxiv:doi>10.1177/22104968261431426</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1177/22104968261431426" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1711.00331v3</id>
+    <title>Semantic Structure and Interpretability of Word Embeddings</title>
+    <updated>2018-05-16T07:10:55Z</updated>
+    <link href="https://arxiv.org/abs/1711.00331v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1711.00331v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Dense word embeddings, which encode semantic meanings of words to low dimensional vector spaces have become very popular in natural language processing (NLP) research due to their state-of-the-art performances in many NLP tasks. Word embeddings are substantially successful in capturing semantic relations among words, so a meaningful semantic structure must be present in the respective vector spaces. However, in many cases, this semantic structure is broadly and heterogeneously distributed across the embedding dimensions, which makes interpretation a big challenge. In this study, we propose a statistical method to uncover the latent semantic structure in the dense word embeddings. To perform our analysis we introduce a new dataset (SEMCAT) that contains more than 6500 words semantically grouped under 110 categories. We further propose a method to quantify the interpretability of the word embeddings; the proposed method is a practical alternative to the classical word intrusion test that requires human intervention.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-11-01T13:22:02Z</published>
+    <arxiv:comment>11 Pages, 8 Figures, accepted by IEEE/ACM Transactions on Audio, Speech, and Language Processing</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <arxiv:journal_ref>L. K. Şenel, İ. Utlu, V. Yücesoy, A. Koç and T. Çukur, "Semantic Structure and Interpretability of Word Embeddings," in IEEE/ACM Transactions on Audio, Speech, and Language Processing, vol. 26, no. 10, pp. 1769-1779, Oct. 2018</arxiv:journal_ref>
+    <author>
+      <name>Lutfi Kerem Senel</name>
+    </author>
+    <author>
+      <name>Ihsan Utlu</name>
+    </author>
+    <author>
+      <name>Veysel Yucesoy</name>
+    </author>
+    <author>
+      <name>Aykut Koc</name>
+    </author>
+    <author>
+      <name>Tolga Cukur</name>
+    </author>
+    <arxiv:doi>10.1109/TASLP.2018.2837384</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/TASLP.2018.2837384" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1704.03639v1</id>
+    <title>Joint Semi-supervised RSS Dimensionality Reduction and Fingerprint Based Algorithm for Indoor Localization</title>
+    <updated>2017-04-12T06:35:18Z</updated>
+    <link href="https://arxiv.org/abs/1704.03639v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1704.03639v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>With the recent development in mobile computing devices and as the ubiquitous deployment of access points(APs) of Wireless Local Area Networks(WLANs), WLAN based indoor localization systems(WILSs) are of mounting concentration and are becoming more and more prevalent for they do not require additional infrastructure. As to the localization methods in WILSs, for the approaches used to localization in satellite based global position systems are difficult to achieve in indoor environments, fingerprint based localization algorithms(FLAs) are predominant in the RSS based schemes. However, the performance of FLAs has close relationship with the number of APs and the number of reference points(RPs) in WILSs, especially as the redundant deployment of APs and RPs in the system. There are two fatal problems, curse of dimensionality (CoD) and asymmetric matching(AM), caused by increasing number of APs and breaking down APs during online stage. In this paper, a semi-supervised RSS dimensionality reduction algorithm is proposed to solve these two dilemmas at the same time and there are numerous analyses about the theoretical realization of the proposed method. Another significant innovation of this paper is jointing the fingerprint based algorithm with CM-SDE algorithm to improve the localization accuracy of indoor localization.</summary>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="stat.ME" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-04-12T06:35:18Z</published>
+    <arxiv:comment>14 figures. Institute of Navigation (ION GNSS+ 2014), 27th International Technical Meeting of The Satellite Division Conference on</arxiv:comment>
+    <arxiv:primary_category term="stat.ML"/>
+    <arxiv:journal_ref>Zhou, C.F. et al., 2016. Joint Semi-supervised RSS Dimensionality Reduction and Fingerprint Based Algorithm for Indoor Localization. , (SEPTEMBER 2014)</arxiv:journal_ref>
+    <author>
+      <name>Caifa Zhou</name>
+    </author>
+    <author>
+      <name>Lin Ma</name>
+    </author>
+    <author>
+      <name>Xuezhi Tan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2205.04917v1</id>
+    <title>Rich Screen Reader Experiences for Accessible Data Visualization</title>
+    <updated>2022-05-10T14:20:17Z</updated>
+    <link href="https://arxiv.org/abs/2205.04917v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2205.04917v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Current web accessibility guidelines ask visualization designers to support screen readers via basic non-visual alternatives like textual descriptions and access to raw data tables. But charts do more than summarize data or reproduce tables; they afford interactive data exploration at varying levels of granularity -- from fine-grained datum-by-datum reading to skimming and surfacing high-level trends. In response to the lack of comparable non-visual affordances, we present a set of rich screen reader experiences for accessible data visualization and exploration. Through an iterative co-design process, we identify three key design dimensions for expressive screen reader accessibility: structure, or how chart entities should be organized for a screen reader to traverse; navigation, or the structural, spatial, and targeted operations a user might perform to step through the structure; and, description, or the semantic content, composition, and verbosity of the screen reader's narration. We operationalize these dimensions to prototype screen-reader-accessible visualizations that cover a diverse range of chart types and combinations of our design dimensions. We evaluate a subset of these prototypes in a mixed-methods study with 13 blind and low vision readers. Our findings demonstrate that these designs help users conceptualize data spatially, selectively attend to data of interest at different levels of granularity, and experience control and agency over their data analysis process. An accessible HTML version of this paper is available at: http://vis.csail.mit.edu/pubs/rich-screen-reader-vis-experiences.</summary>
+    <category term="cs.HC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-05-10T14:20:17Z</published>
+    <arxiv:comment>An accessible HTML version of this paper is available at: http://vis.csail.mit.edu/pubs/rich-screen-reader-vis-experiences</arxiv:comment>
+    <arxiv:primary_category term="cs.HC"/>
+    <arxiv:journal_ref>Computer Graphics Forum (Proc. EuroVis), 2022</arxiv:journal_ref>
+    <author>
+      <name>Jonathan Zong</name>
+    </author>
+    <author>
+      <name>Crystal Lee</name>
+    </author>
+    <author>
+      <name>Alan Lundgard</name>
+    </author>
+    <author>
+      <name>JiWoong Jang</name>
+    </author>
+    <author>
+      <name>Daniel Hajas</name>
+    </author>
+    <author>
+      <name>Arvind Satyanarayan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2605.08360v2</id>
+    <title>Embeddings for Preferences, Not Semantics</title>
+    <updated>2026-11-06T00:11:16Z</updated>
+    <link href="https://arxiv.org/abs/2605.08360v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2605.08360v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Modern AI is opening the door to collective decision-making in which participants express their views as free-form text rather than voting on a fixed set of candidates. A natural idea is to embed these opinions in a vector space so that the substantial literature on facility location problems and fair clustering can be brought to bear. But standard text embeddings measure semantic similarity, whereas distances in facility location problems and fair clustering require what we call preferential similarity: a participant's agreement with a piece of text should be inversely related to their distance from it. Off-the-shelf embeddings inherit a coarse preference signal through a correlation between semantic and preferential similarity, but fail to capture preferences when the correlation breaks. We formalize this as an invariance problem: text embedding models encode both a preference-relevant signal (stance and values) and semantic nuisance (style and wording), and the two are observationally correlated, so a geometry that relies on nuisance can appear preference-correct even when it is not. We show that synthetic training data designed to break this correlation provably shifts the optimal scorer away from nuisance-dominated cosine and significantly improves preference prediction across 11 online deliberation datasets.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-05-08T18:15:14Z</published>
+    <arxiv:comment>Accepted at NeurIPS 2026. Model: https://huggingface.co/cartgr/embeddings-for-preferences-st5-xl</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Carter Blair</name>
+    </author>
+    <author>
+      <name>Ariel D. Procaccia</name>
+    </author>
+    <author>
+      <name>Milind Tambe</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2006.07180v1</id>
+    <title>High-Level ETL for Semantic Data Warehouses -- Full Version</title>
+    <updated>2020-06-12T13:35:24Z</updated>
+    <link href="https://arxiv.org/abs/2006.07180v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2006.07180v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The popularity of the Semantic Web (SW) encourages organizations to organize and publish semantic data using the RDF model. This growth poses new requirements to Business Intelligence (BI) technologies to enable On-Line Analytical Processing (OLAP)-like analysis over semantic data. The incorporation of semantic data into a Data Warehouse (DW) is not supported by the traditional Extract-Transform-Load (ETL) tools because they do not consider semantic issues in the integration process. In this paper, we propose a layer-based integration process and a set of high-level RDF-based ETL constructs required to define, map, extract, process, transform, integrate, update, and load (multidimensional) semantic data. Different to other ETL tools, we automate the ETL data flows by creating metadata at the schema level. Therefore, it relieves ETL developers from the burden of manual mapping at the ETL operation level. We create a prototype, named Semantic ETL Construct (SETLCONSTRUCT), based on the innovative ETL constructs proposed here. To evaluate SETLCONSTRUCT, we create a multidimensional semantic DW by integrating a Danish Business dataset and an EU Subsidy dataset using it and compare it with the previous programmable framework SETLPROG in terms of productivity, development time and performance. The evaluation shows that 1) SETLCONSTRUCT uses 92% fewer Number of Typed Characters (NOTC) than SETLPROG, and SETLAUTO (the extension of SETLCONSTRUCT for generating ETL execution flow automatically) further reduces the Number of Used Concepts (NOUC) by another 25%; 2) using SETLCONSTRUCT, the development time is almost cut in half compared to SETLPROG, and is cut by another 27% using SETLAUTO; 3) SETLCONSTRUCT is scalable and has similar performance compared to SETLPROG.</summary>
+    <category term="cs.DB" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-06-12T13:35:24Z</published>
+    <arxiv:comment>44 pages including reference, 13 figures and 4 tables. This paper is submitted to Semantic Web Journal and now it is under review</arxiv:comment>
+    <arxiv:primary_category term="cs.DB"/>
+    <arxiv:journal_ref>Semantic Web, vol. 13, no. 1, pp. 85-132, 2022</arxiv:journal_ref>
+    <author>
+      <name>Rudra Pratap Deb Nath</name>
+    </author>
+    <author>
+      <name>Oscar Romero</name>
+    </author>
+    <author>
+      <name>Torben Bach Pedersen</name>
+    </author>
+    <author>
+      <name>Katja Hose</name>
+    </author>
+    <arxiv:doi>10.3233/SW-210429</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.3233/SW-210429" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1312.5150v1</id>
+    <title>Semantic Jira - Semantic Expert Finder in the Bug Tracking Tool Jira</title>
+    <updated>2013-12-18T14:20:04Z</updated>
+    <link href="https://arxiv.org/abs/1312.5150v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1312.5150v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The semantic expert recommender extension for the Jira bug tracking system semantically searches for similar tickets in Jira and recommends experts and links to existing organizational (Wiki) knowledge for each ticket. This helps to avoid redundant work and supports the search and collaboration with experts in the project management and maintenance phase based on semantically enriched tickets in Jira.</summary>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2013-12-18T14:20:04Z</published>
+    <arxiv:comment>published in proceedings of the 9th International Workshop on Semantic Web Enabled Software Engineering (SWESE2013), Berlin, Germany, December 2-5, 2013</arxiv:comment>
+    <arxiv:primary_category term="cs.SE"/>
+    <arxiv:journal_ref>in Proceedings of the 9th International Workshop on Semantic Web Enabled Software Engineering (SWESE2013), Berlin, Germany, December 2-5, 2013</arxiv:journal_ref>
+    <author>
+      <name>Velten Heyn</name>
+    </author>
+    <author>
+      <name>Adrian Paschke</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/cs/0610019v1</id>
+    <title>NectaRSS, an RSS feed ranking system that implicitly learns user preferences</title>
+    <updated>2006-10-04T15:13:55Z</updated>
+    <link href="https://arxiv.org/abs/cs/0610019v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/cs/0610019v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>  In this paper a new RSS feed ranking method called NectaRSS is introduced. The system recommends information to a user based on his/her past choices. User preferences are automatically acquired, avoiding explicit feedback, and ranking is based on those preferences distilled to a user profile. NectaRSS uses the well-known vector space model for user profiles and new documents, and compares them using information-retrieval techniques, but introduces a novel method for user profile creation and adaptation from users' past choices. The efficiency of the proposed method has been tested by embedding it into an intelligent aggregator (RSS feed reader), which has been used by different and heterogeneous users. Besides, this paper proves that the ranking of newsitems yielded by NectaRSS improves its quality with user's choices, and its superiority over other algorithms that use a different information representation method.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.HC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2006-10-04T15:13:55Z</published>
+    <arxiv:comment>Submitted to First Monday. 16 pages</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Juan J. Samper</name>
+    </author>
+    <author>
+      <name>Pedro A. Castillo</name>
+    </author>
+    <author>
+      <name>Lourdes Araujo</name>
+    </author>
+    <author>
+      <name>J. J. Merelo</name>
+    </author>
+  </entry>
+</feed>

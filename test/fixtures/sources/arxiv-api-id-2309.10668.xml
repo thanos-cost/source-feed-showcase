@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/kEsYquZHL0Sd4R9hVIyabEj5vAA</id>
+  <title>arXiv Query: search_query=&amp;id_list=2309.10668&amp;start=0&amp;max_results=10</title>
+  <updated>2026-11-29T02:00:31Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=&amp;start=0&amp;max_results=10&amp;id_list=2309.10668" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2309.10668v2</id>
+    <title>Language Modeling Is Compression</title>
+    <updated>2024-03-18T23:15:47Z</updated>
+    <link href="https://arxiv.org/abs/2309.10668v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2309.10668v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>It has long been established that predictive models can be transformed into lossless compressors and vice versa. Incidentally, in recent years, the machine learning community has focused on training increasingly large and powerful self-supervised (language) models. Since these large language models exhibit impressive predictive capabilities, they are well-positioned to be strong compressors. In this work, we advocate for viewing the prediction problem through the lens of compression and evaluate the compression capabilities of large (foundation) models. We show that large language models are powerful general-purpose predictors and that the compression viewpoint provides novel insights into scaling laws, tokenization, and in-context learning. For example, Chinchilla 70B, while trained primarily on text, compresses ImageNet patches to 43.4% and LibriSpeech samples to 16.4% of their raw size, beating domain-specific compressors like PNG (58.5%) or FLAC (30.3%), respectively. Finally, we show that the prediction-compression equivalence allows us to use any compressor (like gzip) to build a conditional generative model.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.IT" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-09-19T14:50:38Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Grégoire Delétang</name>
+    </author>
+    <author>
+      <name>Anian Ruoss</name>
+    </author>
+    <author>
+      <name>Paul-Ambroise Duquenne</name>
+    </author>
+    <author>
+      <name>Elliot Catt</name>
+    </author>
+    <author>
+      <name>Tim Genewein</name>
+    </author>
+    <author>
+      <name>Christopher Mattern</name>
+    </author>
+    <author>
+      <name>Jordi Grau-Moya</name>
+    </author>
+    <author>
+      <name>Li Kevin Wenliang</name>
+    </author>
+    <author>
+      <name>Matthew Aitchison</name>
+    </author>
+    <author>
+      <name>Laurent Orseau</name>
+    </author>
+    <author>
+      <name>Marcus Hutter</name>
+    </author>
+    <author>
+      <name>Joel Veness</name>
+    </author>
+  </entry>
+</feed>

@@ -1,0 +1,314 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/WtlLlJ7fy8JzJ6VDU2v45ZDJL20</id>
+  <title>arXiv Query: search_query=(all:reduce OR all:embedding OR all:model OR all:cold OR all:start OR all:Node.js OR all:ONNX)&amp;id_list=&amp;start=0&amp;max_results=10</title>
+  <updated>2026-11-29T02:57:15Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:reduce+OR+(all:embedding+OR+(all:model+OR+(all:cold+OR+(all:start+OR+(all:Node.js+OR+all:ONNX)))))&amp;start=0&amp;max_results=10&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>1517986</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2309.05127v1</id>
+    <title>Learning Personalized User Preference from Cold Start in Multi-turn Conversations</title>
+    <updated>2023-09-10T20:22:56Z</updated>
+    <link href="https://arxiv.org/abs/2309.05127v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2309.05127v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper presents a novel teachable conversation interaction system that is capable of learning users preferences from cold start by gradually adapting to personal preferences. In particular, the TAI system is able to automatically identify and label user preference in live interactions, manage dialogue flows for interactive teaching sessions, and reuse learned preference for preference elicitation. We develop the TAI system by leveraging BERT encoder models to encode both dialogue and relevant context information, and build action prediction (AP), argument filling (AF) and named entity recognition (NER) models to understand the teaching session. We adopt a seeker-provider interaction loop mechanism to generate diverse dialogues from cold-start. TAI is capable of learning user preference, which achieves 0.9122 turn level accuracy on out-of-sample dataset, and has been successfully adopted in production.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-09-10T20:22:56Z</published>
+    <arxiv:comment>preference, personalization, cold-start, dialogue, LLM. embedding</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Deguang Kong</name>
+    </author>
+    <author>
+      <name>Abhay Jha</name>
+    </author>
+    <author>
+      <name>Lei Yun</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2411.09065v1</id>
+    <title>Language-Model Prior Overcomes Cold-Start Items</title>
+    <updated>2024-11-13T22:45:52Z</updated>
+    <link href="https://arxiv.org/abs/2411.09065v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2411.09065v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The growth of recommender systems (RecSys) is driven by digitization and the need for personalized content in areas such as e-commerce and video streaming. The content in these systems often changes rapidly and therefore they constantly face the ongoing cold-start problem, where new items lack interaction data and are hard to value. Existing solutions for the cold-start problem, such as content-based recommenders and hybrid methods, leverage item metadata to determine item similarities. The main challenge with these methods is their reliance on structured and informative metadata to capture detailed item similarities, which may not always be available. This paper introduces a novel approach for cold-start item recommendation that utilizes the language model (LM) to estimate item similarities, which are further integrated as a Bayesian prior with classic recommender systems. This approach is generic and able to boost the performance of various recommenders. Specifically, our experiments integrate it with both sequential and collaborative filtering-based recommender and evaluate it on two real-world datasets, demonstrating the enhanced performance of the proposed approach.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-11-13T22:45:52Z</published>
+    <arxiv:comment>This paper is dedicated to cold-start item recommendation using language-model priors</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Shiyu Wang</name>
+    </author>
+    <author>
+      <name>Hao Ding</name>
+    </author>
+    <author>
+      <name>Yupeng Gu</name>
+    </author>
+    <author>
+      <name>Sergul Aydore</name>
+    </author>
+    <author>
+      <name>Kousha Kalantari</name>
+    </author>
+    <author>
+      <name>Branislav Kveton</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.14146v2</id>
+    <title>When Faster VLA Deployment Changes Closed-Loop Behavior: Task Success-Latency Analysis of SmolVLA Across PyTorch and ONNX Variants</title>
+    <updated>2026-09-16T19:41:07Z</updated>
+    <link href="https://arxiv.org/abs/2609.14146v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.14146v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Vision-language-action (VLA) deployment can reduce inference latency while changing closed-loop task behavior. We evaluate HuggingFaceVLA/smolvla_libero on an RTX 2060 (6 GB) in LIBERO Spatial and Object (MuJoCo 3.3.2, LeRobot 0.6.1, seed 42), comparing PyTorch+AMP with ONNX Runtime CUDA Execution Provider (CUDA EP). The main evaluation uses 100 episodes/suite; a paired rollout uses 300 episodes/suite. PyTorch+AMP reaches 70.0%/88.0% Spatial/Object success at 1181 ms p99. Requested-FP16 and requested-INT8 ONNX reduce tether-inspect p99 to 601 ms and 532 ms, while Spatial success falls to 41.0% and 40.0% and Object remains at 89.0%. A graph audit shows those artifacts are byte-identical FP32 graphs, so the requested-INT8 row is not operator-level INT8 quantization. A static language-width ablation (16/24/32 tokens) yields Spatial success of 41.0%, 75.0%, and 71.0%; widths 24 and 32 recover much of the Spatial drop while Object success and uniform-bench latency stay approximately stable. Width-24 ONNX Spatial success is comparable to the PyTorch+AMP baseline at roughly half the latency (Wilson intervals overlap; two-proportion chi-squared p=0.53). Context width is an important contributor in this stack; it does not account for every PyTorch-vs-ONNX difference. Deployment evaluation should jointly report latency, artifact inspection, interface constraints, and closed-loop success. Code: https://github.com/rafiqul713/smolvla-libero-onnx.</summary>
+    <category term="cs.RO" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-12T20:56:31Z</published>
+    <arxiv:comment>6 pages. Code: https://github.com/rafiqul713/smolvla-libero-onnx</arxiv:comment>
+    <arxiv:primary_category term="cs.RO"/>
+    <author>
+      <name>Rafiqul Islam</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2204.12651v1</id>
+    <title>Generating Self-Serendipity Preference in Recommender Systems for Addressing Cold Start Problems</title>
+    <updated>2022-04-27T01:29:47Z</updated>
+    <link href="https://arxiv.org/abs/2204.12651v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2204.12651v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Classical accuracy-oriented Recommender Systems (RSs) typically face the cold-start problem and the filter-bubble problem when users suffer the familiar, repeated, and even predictable recommendations, making them boring and unsatisfied. To address the above issues, serendipity-oriented RSs are proposed to recommend appealing and valuable items significantly deviating from users' historical interactions and thus satisfying them by introducing unexplored but relevant candidate items to them. In this paper, we devise a novel serendipity-oriented recommender system (\textbf{G}enerative \textbf{S}elf-\textbf{S}erendipity \textbf{R}ecommender \textbf{S}ystem, \textbf{GS$^2$-RS}) that generates users' self-serendipity preferences to enhance the recommendation performance. Specifically, this model extracts users' interest and satisfaction preferences, generates virtual but convincible neighbors' preferences from themselves, and achieves their self-serendipity preference. Then these preferences are injected into the rating matrix as additional information for RS models. Note that GS$^2$-RS can not only tackle the cold-start problem but also provides diverse but relevant recommendations to relieve the filter-bubble problem. Extensive experiments on benchmark datasets illustrate that the proposed GS$^2$-RS model can significantly outperform the state-of-the-art baseline approaches in serendipity measures with a stable accuracy performance.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-04-27T01:29:47Z</published>
+    <arxiv:comment>This paper is an original work for tackling filter bubble and cold start problem in a uniform framework</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Yuanbo Xu</name>
+    </author>
+    <author>
+      <name>Yongjian Yang</name>
+    </author>
+    <author>
+      <name>En Wang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2510.04938v2</id>
+    <title>ONNX-Net: Towards Universal Representations and Instant Performance Prediction for Neural Architectures</title>
+    <updated>2026-08-26T15:15:29Z</updated>
+    <link href="https://arxiv.org/abs/2510.04938v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2510.04938v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Neural architecture search (NAS) automates the design process of high-performing architectures, but remains bottlenecked by expensive performance evaluation. Most existing studies that achieve faster evaluation are mostly tied to cell-based search spaces and graph encodings tailored to those individual search spaces, limiting their flexibility and scalability when applied to more expressive search spaces. In this work, we aim to close the gap of individual search space restrictions and search space dependent network representations. We present ONNX-Bench, a benchmark consisting of a collection of neural networks in a unified format based on ONNX files. ONNX-Bench includes all open-source NAS-bench-based neural networks, resulting in a total size of more than 600k {architecture, accuracy} pairs. This benchmark allows creating a shared neural network representation, ONNX-Net, able to represent any neural architecture using natural language descriptions acting as an input to a performance predictor. This text-based encoding can accommodate arbitrary layer types, operation parameters, and heterogeneous topologies, enabling a single surrogate to generalise across all neural architectures rather than being confined to cell-based search spaces. Experiments show strong zero-shot performance across disparate search spaces using only a small amount of pretraining samples, enabling the unprecedented ability to evaluate any neural network architecture instantly.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-10-06T15:43:36Z</published>
+    <arxiv:comment>Accepted at AutoML 26,Our code is available at: https://github.com/shiwenqin/ONNX-Net</arxiv:comment>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Shiwen Qin</name>
+    </author>
+    <author>
+      <name>Alexander Auras</name>
+    </author>
+    <author>
+      <name>Shay B. Cohen</name>
+    </author>
+    <author>
+      <name>Elliot J. Crowley</name>
+    </author>
+    <author>
+      <name>Michael Moeller</name>
+    </author>
+    <author>
+      <name>Linus Ericsson</name>
+    </author>
+    <author>
+      <name>Jovita Lukasik</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2604.16318v1</id>
+    <title>Diagnosing LLM-based Rerankers in Cold-Start Recommender Systems: Coverage, Exposure and Practical Mitigations</title>
+    <updated>2026-02-09T16:44:42Z</updated>
+    <link href="https://arxiv.org/abs/2604.16318v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.16318v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Large language models (LLMs) and cross-encoder rerankers have gained attention for improving recommender systems, particularly in cold-start scenarios where user interaction history is limited. However, practical deployment reveals significant performance gaps between LLM-based approaches and simple baselines. This paper presents a systematic diagnostic study of cross-encoder rerankers in cold-start movie recommendation using the Serendipity-2018 dataset. Through controlled experiments with 500 users across multiple random seeds, we identify three critical failure modes: (1) low retrieval coverage in candidate generation (recall@200 = 0.109 vs. 0.609 for baselines), (2) severe exposure bias with rerankers concentrating recommendations on 3 unique items versus 497 for random baseline, and (3) minimal score discrimination between relevant and irrelevant items (mean difference = 0.098, Cohen's d = 0.13). We demonstrate that popularity-based ranking substantially outperforms LLM reranking (HR@10: 0.268 vs. 0.008, p &lt; 0.001), with the performance gap primarily attributable to retrieval stage limitations rather than reranker capacity. Based on these findings, we provide actionable recommendations including hybrid retrieval strategies, candidate pool size optimization, and score calibration techniques. All code, configurations, and experimental results are made available for reproducibility.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-02-09T16:44:42Z</published>
+    <arxiv:comment>12 pages, 7 figures. Code and data available at https://github.com/nikita-zmanovskiy/cold-start-algorithm</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Ekaterina Lemdiasova</name>
+    </author>
+    <author>
+      <name>Nikita Zmanovskii</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2105.04790v1</id>
+    <title>Learning to Warm Up Cold Item Embeddings for Cold-start Recommendation with Meta Scaling and Shifting Networks</title>
+    <updated>2021-05-11T05:22:06Z</updated>
+    <link href="https://arxiv.org/abs/2105.04790v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2105.04790v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Recently, embedding techniques have achieved impressive success in recommender systems. However, the embedding techniques are data demanding and suffer from the cold-start problem. Especially, for the cold-start item which only has limited interactions, it is hard to train a reasonable item ID embedding, called cold ID embedding, which is a major challenge for the embedding techniques. The cold item ID embedding has two main problems: (1) A gap is existing between the cold ID embedding and the deep model. (2) Cold ID embedding would be seriously affected by noisy interaction. However, most existing methods do not consider both two issues in the cold-start problem, simultaneously. To address these problems, we adopt two key ideas: (1) Speed up the model fitting for the cold item ID embedding (fast adaptation). (2) Alleviate the influence of noise. Along this line, we propose Meta Scaling and Shifting Networks to generate scaling and shifting functions for each item, respectively. The scaling function can directly transform cold item ID embeddings into warm feature space which can fit the model better, and the shifting function is able to produce stable embeddings from the noisy embeddings. With the two meta networks, we propose Meta Warm Up Framework (MWUF) which learns to warm up cold ID embeddings. Moreover, MWUF is a general framework that can be applied upon various existing deep recommendation models. The proposed model is evaluated on three popular benchmarks, including both recommendation and advertising datasets. The evaluation results demonstrate its superior performance and compatibility.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-05-11T05:22:06Z</published>
+    <arxiv:comment>10 pages, accepted by SIGIR2021</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Yongchun Zhu</name>
+    </author>
+    <author>
+      <name>Ruobing Xie</name>
+    </author>
+    <author>
+      <name>Fuzhen Zhuang</name>
+    </author>
+    <author>
+      <name>Kaikai Ge</name>
+    </author>
+    <author>
+      <name>Ying Sun</name>
+    </author>
+    <author>
+      <name>Xu Zhang</name>
+    </author>
+    <author>
+      <name>Leyu Lin</name>
+    </author>
+    <author>
+      <name>Juan Cao</name>
+    </author>
+    <arxiv:doi>10.1145/3404835.3462843</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/3404835.3462843" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2201.10980v1</id>
+    <title>Alleviating Cold-start Problem in CTR Prediction with A Variational Embedding Learning Framework</title>
+    <updated>2022-01-17T10:01:06Z</updated>
+    <link href="https://arxiv.org/abs/2201.10980v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2201.10980v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We propose a general Variational Embedding Learning Framework (VELF) for alleviating the severe cold-start problem in CTR prediction. VELF addresses the cold start problem via alleviating over-fits caused by data-sparsity in two ways: learning probabilistic embedding, and incorporating trainable and regularized priors which utilize the rich side information of cold start users and advertisements (Ads). The two techniques are naturally integrated into a variational inference framework, forming an end-to-end training process. Abundant empirical tests on benchmark datasets well demonstrate the advantages of our proposed VELF. Besides, extended experiments confirmed that our parameterized and regularized priors provide more generalization capability than traditional fixed priors.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2022-01-17T10:01:06Z</published>
+    <arxiv:comment>In Proceedings of the Web Conference 2022 (WWW 2022), April 25-29, 2022, Lyon, France. 9 pages</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Xiaoxiao Xu</name>
+    </author>
+    <author>
+      <name>Chen Yang</name>
+    </author>
+    <author>
+      <name>Qian Yu</name>
+    </author>
+    <author>
+      <name>Zhiwei Fang</name>
+    </author>
+    <author>
+      <name>Jiaxing Wang</name>
+    </author>
+    <author>
+      <name>Chaosheng Fan</name>
+    </author>
+    <author>
+      <name>Yang He</name>
+    </author>
+    <author>
+      <name>Changping Peng</name>
+    </author>
+    <author>
+      <name>Zhangang Lin</name>
+    </author>
+    <author>
+      <name>Jingping Shao</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2008.08272v2</id>
+    <title>Compiling ONNX Neural Network Models Using MLIR</title>
+    <updated>2020-10-01T01:15:28Z</updated>
+    <link href="https://arxiv.org/abs/2008.08272v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2008.08272v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Deep neural network models are becoming increasingly popular and have been used in various tasks such as computer vision, speech recognition, and natural language processing. Machine learning models are commonly trained in a resource-rich environment and then deployed in a distinct environment such as high availability machines or edge devices. To assist the portability of models, the open-source community has proposed the Open Neural Network Exchange (ONNX) standard. In this paper, we present a high-level, preliminary report on our onnx-mlir compiler, which generates code for the inference of deep neural network models described in the ONNX format. Onnx-mlir is an open-source compiler implemented using the Multi-Level Intermediate Representation (MLIR) infrastructure recently integrated in the LLVM project. Onnx-mlir relies on the MLIR concept of dialects to implement its functionality. We propose here two new dialects: (1) an ONNX specific dialect that encodes the ONNX standard semantics, and (2) a loop-based dialect to provide for a common lowering point for all ONNX dialect operations. Each intermediate representation facilitates its own characteristic set of graph-level and loop-based optimizations respectively. We illustrate our approach by following several models through the proposed representations and we include some early optimization work and performance results.</summary>
+    <category term="cs.PL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-08-19T05:28:08Z</published>
+    <arxiv:comment>8 pages</arxiv:comment>
+    <arxiv:primary_category term="cs.PL"/>
+    <author>
+      <name>Tian Jin</name>
+    </author>
+    <author>
+      <name>Gheorghe-Teodor Bercea</name>
+    </author>
+    <author>
+      <name>Tung D. Le</name>
+    </author>
+    <author>
+      <name>Tong Chen</name>
+    </author>
+    <author>
+      <name>Gong Su</name>
+    </author>
+    <author>
+      <name>Haruki Imai</name>
+    </author>
+    <author>
+      <name>Yasushi Negishi</name>
+    </author>
+    <author>
+      <name>Anh Leu</name>
+    </author>
+    <author>
+      <name>Kevin O'Brien</name>
+    </author>
+    <author>
+      <name>Kiyokuni Kawachiya</name>
+    </author>
+    <author>
+      <name>Alexandre E. Eichenberger</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2409.17864v1</id>
+    <title>A Multimodal Single-Branch Embedding Network for Recommendation in Cold-Start and Missing Modality Scenarios</title>
+    <updated>2024-09-26T14:12:23Z</updated>
+    <link href="https://arxiv.org/abs/2409.17864v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2409.17864v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Most recommender systems adopt collaborative filtering (CF) and provide recommendations based on past collective interactions. Therefore, the performance of CF algorithms degrades when few or no interactions are available, a scenario referred to as cold-start. To address this issue, previous work relies on models leveraging both collaborative data and side information on the users or items. Similar to multimodal learning, these models aim at combining collaborative and content representations in a shared embedding space. In this work we propose a novel technique for multimodal recommendation, relying on a multimodal Single-Branch embedding network for Recommendation (SiBraR). Leveraging weight-sharing, SiBraR encodes interaction data as well as multimodal side information using the same single-branch embedding network on different modalities. This makes SiBraR effective in scenarios of missing modality, including cold start. Our extensive experiments on large-scale recommendation datasets from three different recommendation domains (music, movie, and e-commerce) and providing multimodal content information (audio, text, image, labels, and interactions) show that SiBraR significantly outperforms CF as well as state-of-the-art content-based RSs in cold-start scenarios, and is competitive in warm scenarios. We show that SiBraR's recommendations are accurate in missing modality scenarios, and that the model is able to map different modalities to the same region of the shared embedding space, hence reducing the modality gap.</summary>
+    <category term="cs.IR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.MM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-09-26T14:12:23Z</published>
+    <arxiv:comment>Accepted at 18th ACM Conference on Recommender Systems (RecSys '24)</arxiv:comment>
+    <arxiv:primary_category term="cs.IR"/>
+    <author>
+      <name>Christian Ganhör</name>
+    </author>
+    <author>
+      <name>Marta Moscati</name>
+    </author>
+    <author>
+      <name>Anna Hausberger</name>
+    </author>
+    <author>
+      <name>Shah Nawaz</name>
+    </author>
+    <author>
+      <name>Markus Schedl</name>
+    </author>
+    <arxiv:doi>10.1145/3640457.3688009</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1145/3640457.3688009" title="doi"/>
+  </entry>
+</feed>

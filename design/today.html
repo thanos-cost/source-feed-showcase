@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Today · Source Feed</title>
+<style>
+@font-face{font-family:Tinos;font-style:normal;font-weight:400;font-display:swap;src:url("assets/fonts/tinos-400-latin.woff2") format("woff2")}
+@font-face{font-family:Tinos;font-style:normal;font-weight:700;font-display:swap;src:url("assets/fonts/tinos-700-latin.woff2") format("woff2")}
+@font-face{font-family:"Courier Prime";font-style:normal;font-weight:400;font-display:swap;src:url("assets/fonts/courier-prime-400-latin.woff2") format("woff2")}
+
+:root{
+  --oak:#3B2A1E; --oak-2:#4A3627; --oak-ink:#EADBC8; --oak-muted:#C2AB91;
+  --ground:#EEE5D3; --tab:#E2D6C0; --card:#FFFDF7; --card-focus:#FBF3E2;
+  --ink:#1F1A16; --ink-2:#3A3029; --muted:#6A5D4F; --faint:#8A7D70;
+  --red:#B8342B; --line:#DDD0BB; --line-2:#ECE3D2;
+  --serif:Tinos,"Times New Roman",Times,serif; --mono:"Courier Prime","Courier New",monospace;
+  --step--1:.8125rem; --step-0:1rem; --step-1:1.1875rem; --step-2:1.375rem; --step-3:2.125rem;
+  --radius:4px;
+}
+*{box-sizing:border-box}
+html{background:var(--ground);color:var(--ink);font-family:var(--serif);font-size:16px;-webkit-font-smoothing:antialiased}
+body{margin:0;min-height:100vh;display:grid;grid-template-columns:232px minmax(0,1fr);background:linear-gradient(90deg,var(--oak) 232px,var(--ground) 232px)}
+::selection{background:#E9C9B5;color:var(--ink)}
+:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+html{scrollbar-color:#C9B89E var(--ground)}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+p,h1,h2,h3{margin:0}
+
+/* Rail */
+.rail{position:sticky;top:0;height:100vh;background:var(--oak);color:var(--oak-ink);padding:28px 18px 24px;display:flex;flex-direction:column;gap:28px}
+.brand{font-size:var(--step-2);font-weight:700;color:#fff;padding:0 10px;letter-spacing:.005em}
+.rail nav ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px}
+.rail nav a{display:flex;justify-content:space-between;align-items:baseline;padding:9px 10px;border-radius:var(--radius);text-decoration:none;font-size:1.0625rem;color:var(--oak-ink)}
+.rail nav a:hover{background:var(--oak-2)}
+.rail nav a[aria-current="page"]{background:rgba(255,255,255,.1);color:#fff;font-weight:700}
+.rail nav .count{font-size:var(--step--1);color:var(--oak-muted);font-weight:400}
+.rail .when{margin-top:auto;padding:0 10px;font-size:.875rem;line-height:1.5;color:var(--oak-muted)}
+.rail .when strong{display:block;color:var(--oak-ink);font-weight:400}
+.keys{padding:0 10px;font-size:var(--step--1);line-height:1.7;color:var(--oak-muted)}
+.keys kbd{font-family:var(--mono);font-size:.75rem;color:var(--oak-ink);border:1px solid #6A5442;border-radius:3px;padding:0 4px}
+
+/* Main */
+main{padding:36px clamp(20px,4vw,56px) 64px;max-width:1180px}
+.page-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 18px;margin-bottom:28px}
+h1{font-size:var(--step-3);font-weight:400;letter-spacing:-.01em}
+.summary{color:var(--muted);font-size:var(--step-0)}
+.sample{font-size:var(--step--1);color:var(--muted);border:1px solid var(--line);border-radius:3px;padding:1px 6px}
+
+/* Drawer */
+.drawer{margin-bottom:40px}
+.tab{display:inline-flex;align-items:baseline;gap:12px;background:var(--card);border:1px solid var(--line);border-bottom:0;border-radius:8px 8px 0 0;padding:10px 20px 8px;position:relative;top:1px}
+.tab h2{font-size:var(--step-1);font-weight:700}
+section.drawer:nth-of-type(3n+2) .tab{margin-left:33%}
+section.drawer:nth-of-type(3n+3) .tab{margin-left:66%}
+@media (max-width:1100px){section.drawer .tab{margin-left:0!important}}
+.tab .left{font-size:.875rem;color:var(--muted)}
+.cards{background:var(--card);border:1px solid var(--line);border-radius:0 6px 6px 6px;padding:4px 24px 6px;box-shadow:0 1px 2px rgba(59,42,30,.06)}
+.cols,.card{display:grid;grid-template-columns:96px minmax(0,1fr) 84px 248px;gap:0 24px}
+.cols{font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);padding:12px 0 7px;border-bottom:2px solid var(--red)}
+.card{padding:16px 0 15px;border-bottom:1px solid var(--line-2);align-items:start;position:relative}
+.card:last-child{border-bottom:0}
+.card:focus{outline:none}
+.card:focus-visible::before,.card.is-current::before{content:"";position:absolute;inset:0 -24px;background:var(--card-focus);z-index:-1}
+.card:focus-visible::before{box-shadow:inset 0 0 0 2px var(--red)}
+.cards{position:relative;z-index:0}
+.callno{font-family:var(--mono);font-size:.875rem;color:var(--red);padding-top:3px}
+.title{font-size:var(--step-1);line-height:1.3;font-weight:400;text-wrap:balance}
+.title a{text-decoration:none}
+.title a:hover{text-decoration:underline;text-decoration-color:#C9A99B;text-underline-offset:3px}
+.facts{font-size:.875rem;color:var(--muted);margin-top:3px}
+.facts .earlier{color:var(--ink);font-weight:700}
+.note{font-size:1rem;line-height:1.5;color:var(--ink-2);margin-top:7px;max-width:68ch}
+.more{display:flex;gap:18px;margin-top:6px}
+.link{background:none;border:0;padding:0;font-size:.9375rem;color:var(--red);text-decoration:underline;text-decoration-color:#D9B2A7;text-underline-offset:3px}
+.link:hover{text-decoration-color:var(--red)}
+.link.quiet{color:var(--muted);text-decoration-color:var(--line)}
+.link.oak{color:var(--oak);text-decoration-color:#B9A58C}
+.link.oak:hover{text-decoration-color:var(--oak)}
+.age{font-size:1rem;color:var(--muted);padding-top:2px;font-variant-numeric:tabular-nums}
+.view{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:5px;height:32px;padding:0 10px;border:1px solid var(--line);border-radius:var(--radius);background:#fff;font-size:.875rem;color:var(--ink-2);transition:background-color .15s ease,border-color .15s ease}
+.btn svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.btn:hover{border-color:#C7B79E;background:#FFFBF2}
+.btn[aria-pressed="true"]{background:var(--oak);border-color:var(--oak);color:#fff}
+.btn.save{margin-left:8px}
+.btn.save[aria-pressed="true"]{background:#F3EADB;color:var(--oak);border-color:var(--oak)}
+.btn.save[aria-pressed="true"] svg{fill:var(--oak)}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.undo{font-size:.875rem;flex-basis:100%;text-align:left;margin-top:2px}
+
+/* Reacted */
+.card.reacted .title,.card.reacted .note{color:var(--muted)}
+.card.reacted .callno{color:var(--muted)}
+.stamps{display:flex;flex-direction:column;gap:3px;margin-top:8px}
+.stamp{font-family:var(--mono);font-size:.6875rem;letter-spacing:.06em;color:var(--oak);border:1px solid #B9A58C;border-radius:2px;padding:1px 4px;width:max-content}
+
+/* Expanded panels */
+.panel{margin-top:12px;padding:12px 0 2px;border-top:1px solid var(--line);max-width:72ch}
+.panel .status{font-size:.9688rem;line-height:1.55;color:var(--ink-2)}
+.panel .status .cost{color:var(--muted)}
+.panel .actions{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;margin-top:10px}
+.btn.write{height:30px}
+.panel .err{color:var(--ink)}
+.panel[hidden]{display:none}
+.panel h3{font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:400;margin:12px 0 3px}
+.panel h3:first-child{margin-top:0}
+.panel p{font-size:.9688rem;line-height:1.55;color:var(--ink-2)}
+.panel .panel-foot{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline;margin-top:14px;padding-top:10px;border-top:1px solid var(--line-2);font-size:.875rem;color:var(--muted)}
+.score{width:100%;border-collapse:collapse;font-size:.9375rem;font-variant-numeric:tabular-nums}
+.score td{padding:5px 0;border-bottom:1px solid var(--line-2)}
+.score td:last-child{text-align:right;font-family:var(--mono);font-size:.875rem}
+.score tr:last-child td{border-bottom:0;font-weight:700}
+
+/* Drawer notes and end */
+.drawer-note{font-size:.9375rem;color:var(--muted);padding:12px 0 6px;border-top:1px solid var(--line-2)}
+.done-line{display:none;font-size:.9375rem;color:var(--muted);padding:6px 0 4px}
+.drawer.is-done .done-line{display:block}
+.end{border-top:2px solid var(--oak);padding-top:18px;margin-top:8px;max-width:68ch}
+.end h2{font-size:var(--step-2);font-weight:400}
+.end p{color:var(--muted);margin-top:6px;line-height:1.5}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+@media (max-width:1100px){
+  .cols{display:none}
+  .card{grid-template-columns:84px minmax(0,1fr) 72px;row-gap:12px}
+  .view{grid-column:2/-1;flex-wrap:wrap}
+  .cols+.card{border-top:2px solid var(--red)}
+}
+@media (max-width:760px){
+  body{grid-template-columns:1fr;background:var(--ground)}
+  .rail{position:static;height:auto;flex-direction:row;flex-wrap:wrap;align-items:center;gap:10px 18px;padding:14px 16px}
+  .rail nav ul{flex-direction:row;gap:0}
+  .rail nav a{padding:6px 8px;font-size:.9375rem}
+  .rail nav .count,.rail .when,.keys{display:none}
+  main{padding:24px 16px 48px}
+  .cards{padding:4px 14px 6px}
+  .card{grid-template-columns:1fr auto;gap:4px 12px}
+  .callno{grid-column:1}
+  .age{grid-column:2;grid-row:1;text-align:right}
+  .card>div:nth-child(2),.view{grid-column:1/-1}
+  .card:focus-visible::before,.card.is-current::before{inset:0 -14px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<aside class="rail" aria-label="Source Feed">
+  <div class="brand">Source Feed</div>
+  <nav aria-label="Pages"><ul>
+    <li><a href="#" aria-current="page">Today <span class="count">14</span></a></li>
+    <li><a href="#">Saved <span class="count" id="saved-count">8</span></a></li>
+    <li><a href="#">Sources</a></li>
+    <li><a href="#">Profiles</a></li>
+  </ul></nav>
+  <p class="when"><strong>Sunday 29 November</strong>Next edition tomorrow, 07:30<br><span id="spend">Paid use this month: $0.84 <span class="sr-sample">(sample)</span> of $5.00 limit</span></p>
+  <p class="keys"><kbd>j</kbd> <kbd>k</kbd> move · <kbd>u</kbd> up · <kbd>d</kbd> down<br><kbd>s</kbd> save · <kbd>o</kbd> read more<br><kbd>z</kbd> undo the last reaction</p>
+</aside>
+
+<main id="today">
+  <header class="page-head">
+    <h1>Today</h1>
+    <p class="summary">3 drawers, 14 cards, about 11 minutes</p>
+    <span class="sample">Sample items for design reference</span>
+  </header>
+
+  <section class="drawer" aria-labelledby="d1">
+    <div class="tab"><h2 id="d1">SynthesisKB</h2><span class="left" data-left>5 left</span></div>
+    <div class="cards">
+      <div class="cols" aria-hidden="true"><span>Call no.</span><span>Item</span><span>Age</span><span>Your view</span></div>
+      <article class="card" tabindex="0" data-callno="SKB 118">
+        <div><span class="callno">SKB 118</span><div class="stamps"></div></div>
+        <div>
+          <h3 class="title"><a href="#">Citation-faithful summarisation for personal knowledge bases</a></h3>
+          <p class="facts">Paper · arXiv</p>
+          <p class="note">Measures how often generated wiki pages cite the wrong source. Its test set could check the Update wiki step before release.</p>
+          <div class="more"><button class="link" data-toggle="brief" aria-expanded="false">Read more</button><button class="link quiet" data-toggle="why" aria-expanded="false">Why shown</button></div>
+          <div class="panel" data-panel="brief" data-state="none" hidden>
+            <div data-when="none"><p class="status">No briefing yet. One is written only when you ask: it reads the item and its public discussion. <span class="cost">About 1¢, from this month’s $5.00 limit.</span></p><div class="actions"><button class="btn write" data-write>Write briefing</button></div></div>
+            <div data-when="loading" hidden><p class="status" role="status">Writing the briefing… this usually takes under half a minute.</p></div>
+            <div data-when="failed" hidden><p class="status err" role="alert">The briefing could not be written: the item’s page did not load. Nothing was charged.</p><div class="actions"><button class="btn write" data-write>Try again</button></div></div>
+            <div data-when="written" hidden>
+            <h3>What it would solve</h3><p>A repeatable way to catch wiki pages that cite a Source which does not support the sentence.</p>
+            <h3>How to try it</h3><p>Run its 200-question set against one Topic’s generated Wiki and count mismatched citations.</p>
+            <h3>What the community says</h3><p>Discussion is small so far; one reply questions how the questions were chosen.</p>
+            <h3>Evidence</h3><p>Results on three public corpora; no personal knowledge bases in the test.</p>
+            <h3>Risks</h3><p>English-only test set; grading uses a model, so results can drift.</p>
+            <div class="panel-foot"><span>Written on request by the small model · cost 1¢</span><button class="link oak">Rewrite with the stronger model · about 4¢</button></div>
+          </div></div>
+          <div class="panel" data-panel="why" hidden>
+            <table class="score"><tbody>
+              <tr><td>Closeness to profile</td><td>0.71</td></tr><tr><td>Usefulness score</td><td>0.84</td></tr><tr><td>Your past reactions</td><td>+0.05</td></tr><tr><td>Rank in today’s pool</td><td>1 of 212</td></tr>
+            </tbody></table>
+          </div>
+        </div>
+        <span class="age">2 days</span>
+        <div class="view" role="group" aria-label="Your view">
+          <button class="btn" data-react="up" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 7v7H2.5V7H5Zm0 0 3-5c1 0 1.8.8 1.6 1.8L9.2 6.5h3.6c.9 0 1.5.8 1.3 1.6l-1.2 4.8c-.2.6-.7 1.1-1.4 1.1H5"/></svg>Up</button>
+          <button class="btn" data-react="down" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M11 9V2h2.5v7H11Zm0 0-3 5c-1 0-1.8-.8-1.6-1.8l.4-2.7H3.2c-.9 0-1.5-.8-1.3-1.6l1.2-4.8C3.3 2.5 3.8 2 4.5 2H11"/></svg>Down</button>
+          <button class="btn save" data-save aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2h8v12l-4-3-4 3V2Z"/></svg>Save</button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <footer class="end" aria-live="polite">
+    <h2>That is everything for today.</h2>
+    <p>Each drawer holds up to five of the best finds and nothing more. The next edition arrives tomorrow at 07:30; earlier days stay under Saved and each project’s history.</p>
+  </footer>
+</main>
+
+<template id="card-tpl"></template>
+<script>
+/* Sample content for the design reference. Not real items. */
+const DRAWERS = [
+  {id:"d1", items:[
+    ["SKB 119","Building a local search index with SQLite FTS5","Article · Blog","Walks through ranking options for full-text search; a cheap path to better Sources search on Mac.","5 days"],
+    ["SKB 120","swift-markdown 0.6 adds incremental parsing","Release · GitHub","Could cut re-render time for long Sources on iPhone; the release notes include a migration guide.","1 day"],
+    ["SKB 121","Practical limits of iCloud Drive file coordination on iPadOS","Discussion · Swift Forums","A thread on conflict handling that matches your offline-recovery issue; two maintainers reply.","3 days"],
+    ["SKB 122","Designing review-before-send flows for AI features","Talk · Conference video","Patterns for showing exactly what leaves the device before a model call; close to your disclosure rule.","9 days"]]},
+  {id:"d2", name:"SoulSync", items:[
+    ["SSY 071","Chromaprint matching for mislabelled FLAC rips","Article · Blog","An approach to the wrong-track downloads in your open issues: fingerprint before moving into the library.","4 days"],
+    ["SSY 072","Playlist endpoint changes in a major streaming API","Docs · Changelog","Affects the playlist import your sync depends on; the old field is removed next quarter.","1 day"],
+    ["SSY 073","Rate-limit etiquette on peer-to-peer music networks","Discussion · Forum","Community norms on search frequency worth matching in the daily run.","6 days"],
+    ["SSY 074","Picking the best of several FLAC copies by spectral check","Repository · GitHub","A small tool that flags upsampled files; could feed your quality-first ranking.","2 days"],
+    ["SSY 075","Scheduling reliable nightly jobs on macOS with launchd","Article · Blog","Covers missed runs after sleep, which matches the gap in your autopilot logs.","12 days"]]},
+  {id:"d3", name:"Source Feed", thin:"Only 3 new finds today, so one unshown card from an earlier day joins them, marked above. Nothing weaker was added to reach five.", items:[
+    ["SRF 031","Evaluating rankers with replayed user feedback","Paper · arXiv","Offline replay of past reactions to compare rankers, close to your planned replay measure.","3 days"],
+    ["SRF 032","Embedding models small enough for a laptop","Article · Blog","Speed and quality numbers for small local models on Apple silicon.","1 day"],
+    ["SRF 033","Exploration slots in recommender feeds","Discussion · Hacker News","Debate on how much to show outside a user’s known tastes; relevant to your one exploration slot.","2 days"],
+    ["SRF 027","Readability-style extraction of article text","Repository · GitHub","Kept from Thursday: an extractor for full text before writing a briefing.","4 days","earlier"]]}
+];
+
+const first = document.querySelector('.card');
+function build(drawer){
+  return drawer.items.map(([no,title,facts,note,age,earlier])=>{
+    const c = first.cloneNode(true);
+    c.dataset.callno = no;
+    c.querySelector('.callno').textContent = no; c.querySelector('.stamps').innerHTML='';
+    c.querySelector('.title a').textContent = title;
+    c.querySelector('.facts').innerHTML = facts + (earlier ? ' · <span class="earlier">from an earlier day</span>' : '');
+    c.querySelector('.note').textContent = note;
+    c.querySelector('.age').textContent = age;
+    return c;
+  });
+}
+const d1cards = first.parentElement;
+build(DRAWERS[0]).forEach(c=>d1cards.appendChild(c));
+const tplDrawer = document.querySelector('.drawer');
+DRAWERS.slice(1).forEach(d=>{
+  const s = tplDrawer.cloneNode(false); s.setAttribute('aria-labelledby', d.id);
+  s.innerHTML = `<div class="tab"><h2 id="${d.id}">${d.name}</h2><span class="left" data-left></span></div><div class="cards"><div class="cols" aria-hidden="true"><span>Call no.</span><span>Item</span><span>Age</span><span>Your view</span></div></div>`;
+  const cards = s.querySelector('.cards');
+  build(d).forEach(c=>cards.appendChild(c));
+  if(d.thin){const n=document.createElement('p');n.className='drawer-note';n.textContent=d.thin;cards.appendChild(n);}
+  document.querySelector('.end').before(s);
+});
+document.querySelectorAll('.cards').forEach(c=>{const p=document.createElement('p');p.className='done-line';p.textContent='Drawer done. Your reactions shape tomorrow’s cards.';c.appendChild(p);});
+
+let lastUndo = null;
+function refresh(drawer){
+  const all = drawer.querySelectorAll('.card'), left = [...all].filter(c=>!c.classList.contains('reacted')).length;
+  drawer.querySelector('[data-left]').textContent = left ? `${left} left` : 'done';
+  drawer.classList.toggle('is-done', left===0);
+}
+function react(card, kind){
+  const btns = card.querySelectorAll('[data-react]');
+  const already = card.querySelector(`[data-react="${kind}"]`).getAttribute('aria-pressed')==='true';
+  btns.forEach(b=>b.setAttribute('aria-pressed', String(!already && b.dataset.react===kind)));
+  card.classList.toggle('reacted', !already);
+  card.querySelector('.undo')?.remove();
+  if(!already){
+    const u=document.createElement('button');u.className='link oak undo';u.textContent='Undo';
+    u.addEventListener('click',()=>react(card,kind));
+    card.querySelector('.view').appendChild(u); lastUndo=[card,kind];
+  }
+  const st=card.querySelector('.stamps'); st.querySelector('[data-r]')?.remove();
+  if(!already){const m=document.createElement('span');m.className='stamp';m.dataset.r='';m.textContent=(kind==='up'?'UP':'DOWN')+' · 29 NOV';st.prepend(m);}
+  refresh(card.closest('.drawer'));
+}
+function save(card){
+  const b=card.querySelector('[data-save]'), on=b.getAttribute('aria-pressed')!=='true';
+  b.setAttribute('aria-pressed',String(on)); b.lastChild.textContent = on?'Saved':'Save';
+  const st=card.querySelector('.stamps'); st.querySelector('[data-s]')?.remove();
+  if(on){const m=document.createElement('span');m.className='stamp';m.dataset.s='';m.textContent='SAVED';st.appendChild(m);}
+  const sc=document.getElementById('saved-count'); sc.textContent = +sc.textContent + (on?1:-1);
+}
+function setBrief(card,state){
+  const p=card.querySelector('[data-panel="brief"]'); p.dataset.state=state;
+  p.querySelectorAll('[data-when]').forEach(el=>el.hidden=el.dataset.when!==state);
+}
+function write(card){
+  setBrief(card,'loading');
+  setTimeout(()=>setBrief(card, card.dataset.fail ? 'failed' : 'written'), 1400);
+  delete card.dataset.fail;
+}
+function toggle(card, which){
+  const btn=card.querySelector(`[data-toggle="${which}"]`), p=card.querySelector(`[data-panel="${which}"]`);
+  const open = btn.getAttribute('aria-expanded')!=='true';
+  btn.setAttribute('aria-expanded',String(open)); p.hidden=!open;
+  if(which==='brief') btn.textContent = open?'Show less':'Read more';
+}
+document.addEventListener('click',e=>{
+  const card=e.target.closest('.card'); if(!card) return;
+  const r=e.target.closest('[data-react]'), s=e.target.closest('[data-save]'), t=e.target.closest('[data-toggle]');
+  const w=e.target.closest('[data-write]');
+  if(r) react(card,r.dataset.react); else if(s) save(card); else if(w) write(card); else if(t) toggle(card,t.dataset.toggle);
+});
+const cards=()=>[...document.querySelectorAll('.card')];
+document.addEventListener('keydown',e=>{
+  if(e.metaKey||e.ctrlKey||e.altKey||/INPUT|TEXTAREA/.test(e.target.tagName)) return;
+  const list=cards(), cur=document.activeElement.closest?.('.card'), i=list.indexOf(cur);
+  const go=n=>{const c=list[Math.max(0,Math.min(list.length-1,n))]; c.focus(); c.scrollIntoView({block:'nearest'});};
+  if(e.key==='j'){e.preventDefault();go(i+1);} else if(e.key==='k'){e.preventDefault();go(i<0?0:i-1);}
+  else if(cur&&e.key==='u') react(cur,'up'); else if(cur&&e.key==='d') react(cur,'down');
+  else if(cur&&e.key==='s') save(cur); else if(cur&&e.key==='o') toggle(cur,'brief');
+  else if(e.key==='z'&&lastUndo){const [c,k]=lastUndo;lastUndo=null;react(c,k);}
+});
+document.querySelectorAll('.drawer').forEach(refresh);
+
+/* Reference states shown at rest: one card reacted, one card's briefing open. */
+const list=cards(); react(list[1],'up'); lastUndo=null;
+const ssy=list.find(c=>c.dataset.callno==='SSY 071');
+const BRIEF_SSY=["Wrong-track downloads: files whose tags say one song but whose audio is another.","Fingerprint each finished download and compare it with the expected track before moving it into the music folder.","Collectors in the thread report it catches most mislabelled rips; slow on very large libraries.","The author's own library of about 40,000 files; no independent test.","Needs the fingerprint tool installed; lookups depend on a free public database."];
+ssy.querySelectorAll('[data-when="written"] p').forEach((p,i)=>{if(i<5)p.textContent=BRIEF_SSY[i];});
+setBrief(ssy,'written');
+const srf=list.find(c=>c.dataset.callno==='SRF 032'); toggle(srf,'brief'); setBrief(srf,'failed'); srf.dataset.fail='1';
+const skb=list.find(c=>c.dataset.callno==='SKB 122'); toggle(skb,'brief');
+const ssy3=list.find(c=>c.dataset.callno==='SSY 073'); save(ssy3);
+toggle(ssy,'brief'); list[0].classList.add('is-current');
+</script>
+</body>
+</html>

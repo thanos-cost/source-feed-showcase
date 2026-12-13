@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/MdVjYADXGMN7tkQ6842bGnqNPkY</id>
+  <title>arXiv Query: search_query=&amp;id_list=2611.33885&amp;start=0&amp;max_results=10</title>
+  <updated>2026-11-29T01:51:40Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=&amp;start=0&amp;max_results=10&amp;id_list=2611.33885" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2611.33885v1</id>
+    <title>LayoutRecall: Preserving Appearance in Multi-Round 3D Layout-Controlled Image Editing</title>
+    <updated>2026-11-25T07:00:51Z</updated>
+    <link href="https://arxiv.org/abs/2611.33885v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2611.33885v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>3D layout-controlled image editing gives users explicit control over object placement and camera viewpoint. In a sequence of edits, however, the latest image can lose the appearance of an object when it is occluded or leaves view. The target layout specifies where the object should reappear, while its appearance must be recovered from earlier observations. We introduce LayoutRecall, a multi-round editor that stores and reuses appearance in the local coordinate systems of 3D boxes. Box-Surface Latent Memory retains image latents on box faces and retrieves them along rays in the target view. Geometry-Aligned Memory Conditioning supplies the retrieved tokens to a FLUX.2 editor using target-view positions, shared box-local embeddings, and object-wise attention. A correspondence loss encourages the editor to attend to matching observations during denoising. We also introduce LayoutLoop, a multi-round 3D layout-controlled image editing benchmark with calibrated layouts and designed revisits. We conduct extensive experiments on LayoutLoop and real-scene data to verify the ability of our method. The project page is at https://ykchizs.github.io/layoutrecall.github.io/.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-11-25T07:00:51Z</published>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Yankuan Chi</name>
+    </author>
+    <author>
+      <name>Xin Lin</name>
+    </author>
+    <author>
+      <name>Baihan Yang</name>
+    </author>
+    <author>
+      <name>Yuheng Liu</name>
+    </author>
+    <author>
+      <name>Jason Li</name>
+    </author>
+    <author>
+      <name>Truong Nguyen</name>
+    </author>
+  </entry>
+</feed>

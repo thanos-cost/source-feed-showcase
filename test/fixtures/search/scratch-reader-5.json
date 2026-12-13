@@ -1,0 +1,108 @@
+{
+  "recordedAt": "2026-11-29T02:31:25.855Z",
+  "request": {
+    "objective": "Find recent developments in SQLite full-text and vector search that could help store and query items locally.",
+    "search_queries": [
+      "SQLite FTS5 vector search new"
+    ],
+    "mode": "fast",
+    "max_chars_total": 6000,
+    "advanced_settings": {
+      "max_results": 10
+    }
+  },
+  "reply": {
+    "search_id": "search_b366e51a9b959173d08fffd3ea1042bc",
+    "results": [
+      {
+        "url": "https://arxiv.org/html/2608.24060",
+        "title": "SQLite is Enough. Lexical, Semantic, and Hybrid Search with scrydb",
+        "publish_date": "2026-08-25",
+        "excerpts": [
+          "Abstract\n\nThis work introduces scrydb , a Python library that enables lexical, semantic, and hybrid search within SQLite. For lexical search, scrydb leverages SQLite’s full-text search extension FTS5. Semantic search builds on sqlite-vec , a SQLite extension for vector search. Furthermore, the library allows users to rerank and fuse retrieval results to combine both lexical and semantic approaches, providing a lightweight solution for downstream tasks in information retrieval (IR) or agentic search. We evaluate scrydb on various IR benchmark datasets and demonstrate its effectiveness in text retrieval based on keyword matching, semantic similarity, and rank fusion. In addition, we provide insights into query latency and the trade-off between efficiency and effectiveness. scrydb is available under the MIT license.\ngithub.com/breuert/scrydb/\n\n...\n\nscrydb is built around the idea of packaging an entire small-to-medium-scale search pipeline and the corresponding resources, i.e., documents, lexical index, and embeddings, into an artifact that is as easy to share, archive, and rerun as a single file. It is a minimalist library for lexical, semantic, and hybrid search that stores everything a text retrieval component needs inside a single SQLite database file, with no server process, no external index, and no separate vector store to keep in sync. Lexical search is provided by SQLite’s FTS5 extension and its BM25 ranking function [ 19 ] ."
+        ]
+      },
+      {
+        "url": "http://bastiaan.dev/blog/hybrid-document-search-fts5-vectors",
+        "title": "Fast Hybrid Document Search with FTS5 and Vectors",
+        "publish_date": null,
+        "excerpts": [
+          "Pairing vector search with BM25 in SQLite\n\nVector embeddings work well when someone searches for \"how to handle server outages\" and the document calls it \"Incident Recovery Procedures.\" They struggle when someone types an exact error code or SKU, often returning vaguely related paragraphs instead of the literal match.\nSQLite's built-in FTS5 extension covers that gap using the BM25 ranking algorithm."
+        ]
+      },
+      {
+        "url": "https://layerbase.com/blog/libsql-relational-and-vector-database",
+        "title": "libSQL vector search: one database for rows and embeddings | Layerbase",
+        "publish_date": "2026-11-14",
+        "excerpts": [
+          "By Bob Bass November 14, 2026 · 8 min read LibSQL Vector Search SQLite Databases\nShort version: libSQL can store your normal tables and your embeddings side by side, and it searches the embeddings with plain SQL. There is no extension to install. Postgres needs pgvector for this and stock SQLite needs sqlite-vec , but in libSQL the vector column type, the distance functions and an approximate nearest neighbor index are part of the engine. You can create a libSQL database on Layerbase and run every query in this post against it.\n\n...\n\n* Column types | F32_BLOB(n) for 32-bit float vectors, plus F64_BLOB , F16_BLOB , FB16_BLOB , F8_BLOB and F1BIT_BLOB for other precisions\n* Functions | vector32() to build a vector from a JSON-style array, vector_extract() to read one back, vector_distance_cos() and vector_distance_l2() for distance"
+        ]
+      },
+      {
+        "url": "https://slowbench.com/blog/retrieval/sqlite-fts5-replaced-vector-search",
+        "title": "SQLite FTS5 replaced my vector search, and the engine was the smaller finding | slowbench",
+        "publish_date": "2026-10-14",
+        "excerpts": [
+          "[Retrieval](slowbench.com/blog/retrieval) Oct 14, 2026 17 min 3,303 words\n\n# SQLite FTS5 replaced my vector search, and the engine was the smaller finding\n\nBM25 vs embeddings: a plain SQLite FTS5 table matched or beat my hybrid vector engine on four gold sets, at 28 ms instead of 750. The bigger finding was 170 files nobody indexed.\n\nContents\n\n1. 1 The measurement that said do not switch\n2. 2 The hybrid that was vector-only, again\n3. 3 Four gold sets\n4. 4 The larger finding: files nobody indexed\n5. 5 What it costs\n6. 6 What moved and what stayed"
+        ]
+      },
+      {
+        "url": "https://aifrontierpost.com/articles/sqlite-vec-semantic-search-tutorial/",
+        "title": "Semantic search in a single SQLite file: build a local document search engine with sqlite-vec — AI Frontier Post",
+        "publish_date": "2026-11-10",
+        "excerpts": [
+          "MD Marcus Doyle Senior Technology Writer · November 10, 2026 · 16 min read\nTL;DR: Install sqlite-vec and FastEmbed, embed your documents with the local all-MiniLM-L6-v2 model (384 dimensions, no key, no GPU), store the vectors in a vec0 table beside an FTS5 keyword index, and query with WHERE embedding MATCH ? AND k = 5 . Five test questions all returned the right document first; over 500 documents a query takes 1.46 ms."
+        ]
+      },
+      {
+        "url": "https://jasperfx.net/news/full-text-vector-hybrid-search-across-the-critter-stack.html",
+        "title": "Full-Text, Vector, and Hybrid Search in Polecat, Fisher, and Marten | JasperFX - The Critter Stack",
+        "publish_date": "2026-09-16",
+        "excerpts": [
+          "Fisher (SQLite) ​\n\nFisher is the newest member of the family: a document and event store in a single SQLite file. It fits local-first tools, embedded apps, and anything that shouldn't need a database server. The search features have been arriving over the past week, and Fisher 1.11.0 brings them onto the shared surface.\n\nFull-text search: FTS5, with relevance, snippets, and highlights ​"
+        ]
+      },
+      {
+        "url": "https://github.com/sqliteai/sqlite-vector",
+        "title": "GitHub - sqliteai/sqlite-vector: SQLite-Vector is a cross-platform, ultra-efficient SQLite extension that brings vector search capabilities to your embedded database. · GitHub",
+        "publish_date": "2025-04-07",
+        "excerpts": [
+          "# SQLite Vector\n\n**SQLite Vector** is a cross-platform, ultra-efficient SQLite extension that brings vector search capabilities to your embedded database. It works seamlessly on **iOS, Android, Windows, Linux, and macOS** , using just **30MB of memory** by default. With support for **Float32, Float16, BFloat16, Int8, UInt8, 1Bit, and TurboQuant 2/3/4-bit quantization** , plus **highly optimized distance functions** , it's the ideal solution for **Edge AI** applications.\n\n...\n\n### Hardware"
+        ]
+      },
+      {
+        "url": "https://www.sqlite.ai/sqlite-vector",
+        "title": "SQLite-Vector - Fast vector search for embedded SQLite",
+        "publish_date": null,
+        "excerpts": [
+          "What it is\n\nSQLite-Vector is a cross-platform SQLite extension for vector search in embedded databases. Vectors live in ordinary SQLite tables as BLOBs instead of special virtual tables.\nIt supports multiple vector formats, optimized distance functions, quantization, and a default low-memory profile for edge AI applications.\nWhy it matters\n\nSemantic search,"
+        ]
+      },
+      {
+        "url": "https://peritissimus.com/blog/markdown-notes-sqlite-search-index",
+        "title": "Hybrid Search in SQLite: FTS5, Embeddings, and Rank Fusion",
+        "publish_date": "2026-09-26",
+        "excerpts": [
+          "What is reciprocal rank fusion?\n\nIt combines ranked lists by giving each item 1 / (k + rank) points in every list where it appears, then adding those points. Because it uses positions rather than raw scores, it needs no score normalization.\n\nCan SQLite do hybrid search?\n\nYes. Use an FTS5 table for keyword search and store embeddings alongside the rows for vector similarity. Run both searches and merge their rankings with reciprocal rank fusion. You do not need a separate search service."
+        ]
+      },
+      {
+        "url": "https://nirmalhk7.com/blog/sqlite-fts5-agent-memory",
+        "title": "I Gave Coding Agents a Search Engine with SQLite FTS5 and MCP | Nirmal Khedkar",
+        "publish_date": "2026-10-21",
+        "excerpts": [
+          "My answer was to put retrieval in the Go backend. Search the notebook first, deliver a small selection, and let the agent ask for another search when the task reveals something unexpected. That became a SQLite FTS5 index, a ranking policy, and an MCP tool called search_lessons .\nThe search function was only part of the work. I also had to decide which project a search could see, whether an old fix still applied, and whether restarting an agent should replenish its reading allowance. That last one is a surprisingly good way to turn a small context budget into an unlimited one."
+        ]
+      }
+    ],
+    "warnings": null,
+    "usage": [
+      {
+        "name": "sku_search",
+        "count": 1
+      }
+    ],
+    "metadata": null,
+    "session_id": "session_b366e51a9b959173d08fffd3ea1042bc"
+  }
+}

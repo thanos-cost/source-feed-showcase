@@ -1,0 +1,108 @@
+{
+  "recordedAt": "2026-11-29T02:31:23.974Z",
+  "request": {
+    "objective": "Find techniques to cut model load time on first run in Node, such as quantized models, caching, lazy loading or a persistent process.",
+    "search_queries": [
+      "reduce embedding model cold start Node.js ONNX"
+    ],
+    "mode": "fast",
+    "max_chars_total": 6000,
+    "advanced_settings": {
+      "max_results": 10
+    }
+  },
+  "reply": {
+    "search_id": "search_d794338ebc8654af50006f3f468fa62a",
+    "results": [
+      {
+        "url": "https://ajendra.info/blog/onnx-runtime-in-node-js-exporting-hugging-face-models-for-inference",
+        "title": "ONNX Runtime Node.js: Hugging Face Models Guide — Ajendra",
+        "publish_date": "2026-11-17",
+        "excerpts": [
+          "Memory management is critical: dispose of tensors after use with tensor.dispose() when using the web build, though the Node.js build handles this automatically.\nWhen deploying to Vercel, note the 1.5s cold start limit for Serverless Functions. Pre-warm the model by calling a health check endpoint that loads the session during container initialization. For longer warm-up times, consider using Railway or self-hosted servers with persistent processes.\n\nError Handling, Input Validation and Monitoring\n\n...\n\nModel versioning should follow semantic conventions. Store the ONNX file, tokenizer configuration, and expected input shapes together in a registry. Use content-addressable storage (SHA-256 of the model file) to guarantee the exact binary is used in production.\n\nAdvanced Session Management and Caching\n\nFor applications serving multiple models (for example, one per customer in a multi-tenant SaaS), implement a session cache with LRU eviction. Keep at most 3-4 models in memory simultaneously to stay within RAM limits.\nconst LRU = require('lru-cache');\nconst modelCache = new LRU({\n  max: 3,\n  ttl: 1000 * 60 * 60 * 2, // 2 hours\n  dispose: (session) => session.release()\n});\nPreload the most common models during application startup to reduce first-request latency. For cold-start sensitive environments, use a sidecar container that keeps models warm or switch to edge inference where appropriate.\nWhen using CUDA, monitor GPU memory fragmentation. The arena_extend_strategy option set to kNextPowerOfTwo often yields better allocation patterns for transformer workloads."
+        ]
+      },
+      {
+        "url": "https://www.grizzlypeaksoftware.com/library/embedding-caching-and-pre-computation-72ym7lpv",
+        "title": "Embedding Caching and Pre-Computation - Library",
+        "publish_date": "2026-02-13",
+        "excerpts": [
+          "* Warm your cache on application start, ordered by hit count. Load the top 5,000 most-accessed embeddings into memory before accepting traffic. This eliminates the cold-start latency penalty after deployments.\n* Set generous TTLs on embedding caches. Embeddings are deterministic — same input and model always produce the same output. There is no reason to expire them after an hour. Use 7-30 day TTLs and save the API calls."
+        ]
+      },
+      {
+        "url": "https://github.com/zircote/subcog/blob/main/docs/adrs/adr_0033.md",
+        "title": "subcog/docs/adrs/adr_0033.md at main · zircote/subcog · GitHub",
+        "publish_date": null,
+        "excerpts": [
+          "Options Comparison Summary\n\n* Option | Cold Start | First Embed | Complexity | Resource Usage\n* Lazy (OnceLock) | <10ms | ~1.8s | Low | On-demand\n* Eager | ~2s | ~30ms | Low | Always loaded\n* Background | <10ms | Varies* | High | Always loading\n* Pre-compiled | ~500ms | ~30ms | Medium | +90MB binary\n* Daemon | <10ms | ~30ms | Very High | Separate process\n* Background loading may complete before first embed if there's sufficient delay between startup and first embed request."
+        ]
+      },
+      {
+        "url": "https://huggingface.co/blog/stephen-solka/embedding-model-in-the-browser",
+        "title": "Run a fine-tuned embedding model entirely in the browser - Hugging Face",
+        "publish_date": "2026-05-28",
+        "excerpts": [
+          "# int8 dynamic: ~a quarter the size \nquantize_dynamic( \"onnx/model.onnx\" ,  \"onnx/model_quantized.onnx\" , weight_type=QuantType.QInt8)\nFor e5-large that's roughly 1.3 GB → 670 MB (fp16) → 336 MB (int8) .\nGotcha #1 — the filename mapping. transformers.js maps the dtype option to a filename : dtype: 'fp16' looks for onnx/model_fp16.onnx , and dtype: 'q8' looks for onnx/model_quantized.onnx (not model_q8.onnx )."
+        ]
+      },
+      {
+        "url": "https://jonlu.ca/posts/optimizing-model-load-times",
+        "title": "Optimizing AI Model Load Times | JonLuca's Blog",
+        "publish_date": "2025-05-03",
+        "excerpts": [
+          "# Optimizing PyTorch Model Loading\n\nBeyond storage improvements, we optimized PyTorch loading methods:\n1. Safetensors : Using sft for memory-mapped loading in Rust, resulting in a ~2x speed improvement .\n2. Lazy Loading : Deferred loading of model components until necessary.\n3. Compilation and Quantization : Leveraged PyTorch’s compile functionality and experimented with quantization to shrink models.\n4."
+        ]
+      },
+      {
+        "url": "https://theneuralbase.com/onnx/learn/intermediate/first-load-optimization",
+        "title": "First-load optimization | Onnx Intermediate Course | The Neural Base",
+        "publish_date": "2026-04-01",
+        "excerpts": [
+          "Mechanically: the first time you call ort.InferenceSession() , ONNX Runtime parses the model file, validates the graph, allocates GPU/CPU memory pools, and JIT-compiles operator kernels. This happens every call if you recreate the session. By creating it once at module load time or via a singleton pattern, you pay that cost exactly once, then reuse the compiled session across thousands of inferences.\nThe pattern works because an InferenceSession is stateless: it doesn't store input history or model weights in user-mutable state."
+        ]
+      },
+      {
+        "url": "https://docs.amazonaws.cn/en_us/eks/latest/userguide/ml-inference-fast-model-loading.html",
+        "title": "Accelerate model loading on Amazon EKS",
+        "publish_date": null,
+        "excerpts": [
+          "The torch.compile cold start problem\n\nThe tradeoff of torch.compile is that the first inference Pod must compile before it can serve requests. This compilation can take as long as several minutes depending on model size. The compiled artifacts are small (~15 MB for a 60 GB model) but significantly increase the cold start time. Because the artifacts are small and deterministic for a given configuration, you can cache and reuse them to eliminate the cold start penalty on subsequent Pod and node start.\nThe artifacts consist of:\n\n...\n\n- name: compile-cache\n  hostPath:\n    path: /mnt/k8s-disks/0/compile-cache\n    type: DirectoryOrCreate"
+        ]
+      },
+      {
+        "url": "https://kindatechnical.com/serverless-architecture/how-to-reduce-lambda-cold-starts-production-strategies.html",
+        "title": "kindatechnical() - Reducing Cold Starts in Production: Init Code, Package Size, and Lazy Loading",
+        "publish_date": "2026-11-16",
+        "excerpts": [
+          "Step 6: Decide Whether to Pay for Warm Capacity\n\n...\n\nKey Takeaways\n\n* Find cold starts with @initDuration from REPORT lines in Logs Insights and track both the cold start rate and p99 init duration.\n* Init is billed for on-demand invocations since August 2025, so slow init costs money as well as latency.\n* Put shared, durable setup in init; keep optional or rarely used work out of it.\n* Shrink what loads at startup by bundling, using modular SDK clients and auditing heavy dependencies.\n* Lazy-load dependencies used by rare code paths with function-level imports in Python or dynamic import() in Node.js."
+        ]
+      },
+      {
+        "url": "https://medium.com/@arunangshudas/5-tips-for-optimizing-cold-and-warm-starts-in-node-js-f37c77bd44a5",
+        "title": "5 Tips for Optimizing Cold and Warm Starts in Node.js | by Arunangshu Das | Oct, 2025 | Medium",
+        "publish_date": "2025-10-21",
+        "excerpts": [
+          "Tip 1: Reduce Initialization Overhead\n\nThe first place to look is your application startup sequence . The heavier your initialization, the slower your cold starts.\n\n1.1 Lazy Load Dependencies\n\nAvoid loading everything upfront. Instead, load modules only when needed .\nExample:\n// Bad: Loading everything at startup  \nconst  mongoose =  require ( 'mongoose' );  \nconst  aws =  require ( 'aws-sdk' );  \nconst  stripe =  require ( 'stripe' )( 'secret' );  \nconst  sharp =  require ( 'sharp' );"
+        ]
+      },
+      {
+        "url": "https://dev.to/gabrielanhaia/caching-embeddings-in-node-a-60-line-layer-that-cuts-the-bill-2j10",
+        "title": "Caching Embeddings in Node: A 60-Line Layer That Cuts the Bill - DEV Community",
+        "publish_date": "2026-08-06",
+        "excerpts": [
+          "export function cached ( embed : ( texts : string []) => Promise < number [][] > , cache : VectorCache , model : string , ) { return async function embedCached ( texts : string []) { const keys = texts . map (( t ) => cacheKey ( t , model )); const hits = await cache . getMany ([... new Set ( keys )]); const missIdx : number [] = []; texts . forEach (( _ , i ) => { if  ( ! hits ."
+        ]
+      }
+    ],
+    "warnings": null,
+    "usage": [
+      {
+        "name": "sku_search",
+        "count": 1
+      }
+    ],
+    "metadata": null,
+    "session_id": "session_d794338ebc8654af50006f3f468fa62a"
+  }
+}
